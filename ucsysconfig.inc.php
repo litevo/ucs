@@ -27,7 +27,7 @@ if (basename($_SERVER['PHP_SELF']) == basename(__FILE__)) {
 
 
 // turn off all error messages for security reason
-@ini_set('display_errors', false);
+@ini_set('display_errors', true);
 
 // set default timezone
 // for a list of timezone, please see PHP Manual at "List of Supported Timezones" section

@@ -74,7 +74,7 @@ define('SENAYAN_WEB_ROOT_DIR', UCS_WEB_ROOT_DIR);
 
 /* GUI Template config */
 $sysconf['template']['dir'] = 'themes';
-$sysconf['template']['theme'] = 'default';
+$sysconf['template']['theme'] = 'litevo';
 $sysconf['template']['theme_folder'] = UCS_BASE_URL.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'];
 $sysconf['template']['css'] = UCS_BASE_URL.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/style.css';
 
@@ -119,7 +119,7 @@ define('DB_PASSWORD', 'mypassword');
 require 'dbc.inc.php';
 
 // themes
-$sysconf['themes'] = 'default';
+$sysconf['themes'] = 'litevo';
 
 // compability with slims
 $sysconf['template']['dir'] = 'themes';

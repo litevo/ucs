@@ -25,32 +25,16 @@ if (basename($_SERVER['PHP_SELF']) == basename(__FILE__)) {
     die();
 }
 
-// be sure that magic quote is off
-@ini_set('magic_quotes_gpc', false);
-@ini_set('magic_quotes_runtime', false);
-@ini_set('magic_quotes_sybase', false);
-// force disabling magic quotes
-if (get_magic_quotes_gpc()) {
-  function stripslashes_deep($value)
-  {
-    $value = is_array($value)?array_map('stripslashes_deep', $value):stripslashes($value);
-    return $value;
-  }
 
-  $_POST = array_map('stripslashes_deep', $_POST);
-  $_GET = array_map('stripslashes_deep', $_GET);
-  $_COOKIE = array_map('stripslashes_deep', $_COOKIE);
-  $_REQUEST = array_map('stripslashes_deep', $_REQUEST);
-}
 // turn off all error messages for security reason
 @ini_set('display_errors', false);
 
 // set default timezone
 // for a list of timezone, please see PHP Manual at "List of Supported Timezones" section
-@date_default_timezone_set('Asia/Jakarta');
+@date_default_timezone_set('Asia/Tehran');
 
 // ucs version
-define('UCS_VERSION', 'ucs-2.0');
+define('UCS_VERSION', '26.12');
 
 // redefine directory separator
 define('DSEP', DIRECTORY_SEPARATOR);

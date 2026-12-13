@@ -98,7 +98,7 @@ class gettext_reader {
    * @param object Reader the StreamReader object
    * @param boolean enable_cache Enable or disable caching of strings (default on)
    */
-  function gettext_reader($Reader, $enable_cache = true) {
+  public function __construct($Reader, $enable_cache = true) {
     // If there isn't a StreamReader, turn on short circuit mode.
     if (! $Reader || isset($Reader->error) ) {
       $this->short_circuit = true;
@@ -128,6 +128,15 @@ class gettext_reader {
     $this->total = $this->readint();
     $this->originals = $this->readint();
     $this->translations = $this->readint();
+    if ($this->total < 0 || $this->total > 10000000 || $this->originals < 0 || $this->translations < 0) {
+      $this->error = 1;
+      $this->short_circuit = true;
+    }
+  }
+
+  /** Backwards-compatible constructor for legacy instantiation. */
+  public function gettext_reader($Reader, $enable_cache = true) {
+    $this->__construct($Reader, $enable_cache);
   }
 
   /**
@@ -210,6 +219,7 @@ class gettext_reader {
    * @return int string number (offset in originals table)
    */
   function find_string($string, $start = -1, $end = -1) {
+    if ($this->total === 0) return -1;
     if (($start == -1) or ($end == -1)) {
       // find_string is called with only one parameter, set start end end
       $start = 0;
@@ -332,7 +342,7 @@ class gettext_reader {
     // cache header field for plural forms
     if (! is_string($this->pluralheader)) {
       if ($this->enable_cache) {
-        $header = $this->cache_translations[""];
+        $header = isset($this->cache_translations[""]) ? $this->cache_translations[""] : '';
       } else {
         $header = $this->get_translation_string(0);
       }
@@ -393,7 +403,7 @@ class gettext_reader {
       } else {
         $result = $this->cache_translations[$key];
         $list = explode(chr(0), $result);
-        return $list[$select];
+        return isset($list[$select]) ? $list[$select] : (($number != 1) ? $plural : $single);
       }
     } else {
       $num = $this->find_string($key);

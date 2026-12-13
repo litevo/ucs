@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="saha-blue" x1="120" y1="110" x2="390" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20D9E8"/>
+      <stop offset="0.48" stop-color="#168BFA"/>
+      <stop offset="1" stop-color="#3038E8"/>
+    </linearGradient>
+  </defs>
+  <path d="M256 64C225 64 198 82 183 109C168 136 170 169 188 194C202 213 222 224 246 234L289 253C311 263 325 279 325 300C325 324 306 341 281 351L256 361L291 383C339 367 372 336 372 296C372 259 350 231 311 213L261 190C239 180 228 166 228 148C228 128 243 112 264 112C284 112 301 122 313 139L350 111C328 81 295 64 256 64Z" fill="url(#saha-blue)"/>
+  <path d="M256 361L145 298C126 287 105 283 84 287L56 293L56 354L145 339L256 405L367 339L456 354L456 293L428 287C407 283 386 287 367 298L256 361Z" fill="url(#saha-blue)"/>
+  <path d="M56 293C99 282 137 291 174 313L256 361L338 313C375 291 413 282 456 293" stroke="#20D9E8" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56 354L145 339L256 405L367 339L456 354" stroke="#168BFA" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

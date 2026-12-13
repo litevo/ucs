@@ -41,19 +41,10 @@ $sysconf['server'] = array(
 // nodes configuration
 $sysconf['node']['node01'] = array(
     'id' => 'node01', // node id (must be UNIQUE, lowercase and not containing any spaces!)
-    'name' => 'Perpustakaan Kosong Satu', // node name
-    'password' => 'yourucsconnectpassword', // this hash created with SHA1 algoritm
-    'baseurl' => 'http://localhost/slims_01', // node base URL
-    'ip' => '' // IP address of node
-    );
-
-// another nodes configuration
-$sysconf['node']['node02'] = array(
-    'id' => 'node02', // node id (must be UNIQUE, lowercase and not containing any spaces!)
-    'name' => 'Perpustakaan Kosong Dua', // node name
-    'password' => 'youranotherucsconnectpassword', // this hash created with SHA1 algoritm
-    'baseurl' => 'http://localhost/slims_02', // node base URL
-    'ip' => '' // IP address of node
+    'name' => 'کتابخانه نمونه',
+    'password' => 'samplelibrarypassword', // replace with the matching SHA1 password when configuring the node
+    'baseurl' => 'http://localhost/slims',
+    'ip' => ''
     );
 
 ?>

@@ -121,7 +121,7 @@ define('DB_PASSWORD', 'mypassword');
 require 'dbc.inc.php';
 
 // themes
-$sysconf['themes'] = 'default';
+$sysconf['themes'] = 'litevo';
 
 // compability with slims
 $sysconf['template']['dir'] = 'themes';

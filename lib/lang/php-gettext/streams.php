@@ -15,6 +15,7 @@ class StringReader extends StreamReader
 {
     protected $_pos = 0;
     protected $_str = '';
+    public $error = 0;
 
     public function __construct($str = '')
     {

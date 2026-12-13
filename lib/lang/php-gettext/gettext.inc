@@ -38,8 +38,8 @@ if (!defined('LC_MESSAGES')) {
   define('LC_MESSAGES',	5);
 }
 
-require('streams.php');
-require('gettext.php');
+require_once __DIR__ . '/streams.php';
+require_once __DIR__ . '/gettext.php';
 
 
 // Variables
@@ -88,18 +88,18 @@ function get_list_of_locales($locale) {
       if ($modifier) {
         if ($country) {
           if ($charset)
-            array_push($locale_names, "${lang}_$country.$charset@$modifier");
-          array_push($locale_names, "${lang}_$country@$modifier");
+            array_push($locale_names, "{$lang}_{$country}.{$charset}@{$modifier}");
+          array_push($locale_names, "{$lang}_{$country}@{$modifier}");
         } elseif ($charset)
-            array_push($locale_names, "${lang}.$charset@$modifier");
+            array_push($locale_names, "{$lang}.{$charset}@{$modifier}");
         array_push($locale_names, "$lang@$modifier");
       }
       if ($country) {
         if ($charset)
-          array_push($locale_names, "${lang}_$country.$charset");
-        array_push($locale_names, "${lang}_$country");
+          array_push($locale_names, "{$lang}_{$country}.{$charset}");
+        array_push($locale_names, "{$lang}_{$country}");
       } elseif ($charset)
-          array_push($locale_names, "${lang}.$charset");
+          array_push($locale_names, "{$lang}.{$charset}");
       array_push($locale_names, $lang);
     }
 
@@ -174,14 +174,14 @@ function _get_codeset($domain=null) {
  * Convert the given string to the encoding set by bind_textdomain_codeset.
  */
 function _encode($text) {
-    $source_encoding = mb_detect_encoding($text);
     $target_encoding = _get_codeset();
-    if ($source_encoding != $target_encoding) {
+    if (!$target_encoding || !function_exists('mb_convert_encoding')) return $text;
+    $source_encoding = function_exists('mb_detect_encoding')
+        ? mb_detect_encoding($text, mb_detect_order(), true) : false;
+    if ($source_encoding && strcasecmp($source_encoding, $target_encoding) !== 0) {
         return mb_convert_encoding($text, $target_encoding, $source_encoding);
     }
-    else {
-        return $text;
-    }
+    return $text;
 }
 
 
@@ -240,12 +240,14 @@ function _setlocale($category, $locale) {
  */
 function _bindtextdomain($domain, $path) {
     global $text_domains;
-    // ensure $path ends with a slash ('/' should work for both, but lets still play nice)
+    // Ensure the domain path ends with a directory separator.
+    $path = (string) $path;
+    if ($path === '') $path = './';
     if (substr(php_uname(), 0, 7) == "Windows") {
-      if ($path[strlen($path)-1] != '\\' and $path[strlen($path)-1] != '/')
+      if (substr($path, -1) !== '\\' and substr($path, -1) !== '/')
         $path .= '\\';
     } else {
-      if ($path[strlen($path)-1] != '/')
+      if (substr($path, -1) !== '/')
         $path .= '/';
     }
     if (!array_key_exists($domain, $text_domains)) {
@@ -260,6 +262,7 @@ function _bindtextdomain($domain, $path) {
  */
 function _bind_textdomain_codeset($domain, $codeset) {
     global $text_domains;
+    if (!isset($text_domains[$domain])) $text_domains[$domain] = new domain();
     $text_domains[$domain]->codeset = $codeset;
 }
 

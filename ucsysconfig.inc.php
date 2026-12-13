@@ -25,23 +25,9 @@ if (basename($_SERVER['PHP_SELF']) == basename(__FILE__)) {
     die();
 }
 
-// be sure that magic quote is off
-@ini_set('magic_quotes_gpc', false);
-@ini_set('magic_quotes_runtime', false);
-@ini_set('magic_quotes_sybase', false);
-// force disabling magic quotes
-if (get_magic_quotes_gpc()) {
-  function stripslashes_deep($value)
-  {
-    $value = is_array($value)?array_map('stripslashes_deep', $value):stripslashes($value);
-    return $value;
-  }
+// PHP 5.4+ removed magic quotes; do not call the removed get_magic_quotes_gpc()
+// function or attempt to change the removed magic_quotes INI directives.
 
-  $_POST = array_map('stripslashes_deep', $_POST);
-  $_GET = array_map('stripslashes_deep', $_GET);
-  $_COOKIE = array_map('stripslashes_deep', $_COOKIE);
-  $_REQUEST = array_map('stripslashes_deep', $_REQUEST);
-}
 // turn off all error messages for security reason
 @ini_set('display_errors', false);
 
@@ -297,7 +283,6 @@ if (defined('SESSION_AUTO_STARTED')) { @session_destroy(); }
 
 /* Force UTF-8 for MySQL connection and HTTP header */
 header('Content-type: text/html; charset=UTF-8');
-$dbs->query('SET NAMES \'utf8\'');
 
 // redirect to mobile template on mobile mode
 if (defined('LIGHTWEIGHT_MODE') OR isset($_COOKIE['LIGHTWEIGHT_MODE'])) {

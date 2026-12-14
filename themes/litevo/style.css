@@ -508,3 +508,39 @@ body.modal-open { overflow: hidden; }
   .menu-toggle { flex-basis: 34px; width: 34px; height: 34px; }
   .advanced-dialog .advanced-grid { grid-template-columns: 1fr; }
 }
+
+
+/* Autocomplete lists used by the author and subject AJAX fields. */
+.ajaxDDlist {
+  position: fixed;
+  z-index: 2100;
+  display: none;
+  max-height: 220px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: 0 0 9px 9px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 10px 24px rgba(13, 30, 52, .18);
+}
+.ajaxDDlist li { margin: 0; padding: 0; }
+.ajaxDDlist .DDlink {
+  display: block;
+  width: 100%;
+  padding: 7px 9px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  text-align: start;
+  font-size: 13px;
+  cursor: pointer;
+}
+.ajaxDDlist .DDlink:hover, .ajaxDDlist .DDlink:focus-visible {
+  outline: 0;
+  background: var(--surface-2);
+  color: var(--primary);
+}

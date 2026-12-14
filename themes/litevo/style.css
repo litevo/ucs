@@ -544,3 +544,154 @@ body.modal-open { overflow: hidden; }
   background: var(--surface-2);
   color: var(--primary);
 }
+
+
+/* Visual refinement pass: consistent catalog components and small-screen controls. */
+.login-page .brand span { display: grid; }
+.login-page .brand img { width: 42px; height: 42px; }
+.login-page .header-inner { justify-content: space-between; }
+
+#main-content { min-width: 0; }
+#main-content > h1, #main-content > h2, #main-content > h3 {
+  color: var(--text);
+  letter-spacing: -.02em;
+}
+#main-content > h1 { margin: 8px 0 20px; font-size: clamp(24px, 3vw, 32px); }
+#main-content > h2 { margin: 22px 0 14px; font-size: clamp(19px, 2.4vw, 24px); }
+#main-content p { line-height: 1.7; }
+#main-content img { max-width: 100%; height: auto; }
+
+.results table,
+#main-content table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.results th, .results td,
+#main-content table th, #main-content table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: middle;
+}
+.results th, #main-content table th {
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 750;
+}
+.results tr:last-child td,
+#main-content table tr:last-child td { border-bottom: 0; }
+.results tbody tr:hover,
+#main-content table tbody tr:hover { background: color-mix(in srgb, var(--primary) 5%, var(--surface)); }
+
+#main-content input:not([type="checkbox"]):not([type="radio"]),
+#main-content select,
+#main-content textarea {
+  max-width: 100%;
+  min-height: 40px;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--text);
+}
+#main-content textarea { min-height: 110px; resize: vertical; }
+#main-content input[type="checkbox"],
+#main-content input[type="radio"] { accent-color: var(--primary); }
+#main-content button,
+#main-content input[type="submit"],
+#main-content input[type="button"],
+#main-content .button,
+#main-content .btn {
+  min-height: 38px;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface-2);
+  color: var(--text);
+  cursor: pointer;
+}
+#main-content button:hover,
+#main-content input[type="submit"]:hover,
+#main-content input[type="button"]:hover,
+#main-content .button:hover,
+#main-content .btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+#main-content a:focus-visible,
+#main-content button:focus-visible,
+#main-content input:focus-visible,
+#main-content select:focus-visible,
+#main-content textarea:focus-visible,
+.header-inner button:focus-visible,
+.header-inner a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+#main-content .pagination,
+#main-content .pagingList,
+#main-content .paging,
+#main-content .pagination a,
+#main-content .pagingList a {
+  line-height: 1.5;
+}
+#main-content .pagination a,
+#main-content .pagingList a,
+#main-content .paging a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  min-height: 34px;
+  margin: 2px;
+  padding: 5px 9px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+#main-content .pagination a:hover,
+#main-content .pagingList a:hover,
+#main-content .paging a:hover {
+  border-color: var(--primary);
+  background: var(--surface-2);
+  text-decoration: none;
+}
+
+#main-content .record-detail { margin-top: 8px; }
+#main-content .record-detail dl { grid-template-columns: minmax(150px, .7fr) minmax(0, 2fr); }
+#main-content .record-detail dd { overflow-wrap: anywhere; }
+#main-content hr { border: 0; border-top: 1px solid var(--border); margin-block: 22px; }
+
+.login-page { background: radial-gradient(circle at 50% 0, color-mix(in srgb, var(--accent) 10%, transparent), transparent 38%), var(--bg); }
+.login-page .login-shell { width: min(460px, calc(100% - 32px)); }
+.login-card { border-radius: 18px; }
+.login-card .eyebrow { display: inline-block; margin-bottom: 5px; }
+.login-card form { display: grid; gap: 8px; }
+.login-card form input[type="submit"],
+.login-card form button { width: 100%; min-height: 42px; border-radius: 9px; }
+
+@media (max-width: 720px) {
+  .results { overflow-x: auto; }
+  .results table, #main-content table { min-width: 560px; }
+  #main-content .record-detail dl { grid-template-columns: 1fr; }
+  #main-content .record-detail dt { padding-bottom: 2px; border-bottom: 0; }
+  #main-content .record-detail dd { padding-top: 2px; }
+}
+@media (max-width: 420px) {
+  .theme-toggle { display: grid; flex: 0 0 32px; width: 32px; height: 32px; margin: 0; font-size: 17px; }
+  .header-inner { gap: 6px; }
+  .brand img { width: 30px; height: 30px; }
+  .header-search { min-width: 0; }
+  .header-search input { padding-inline: 6px; }
+  .header-search-submit, .advanced-trigger { flex-basis: 30px; width: 30px; }
+  .menu-toggle { flex-basis: 32px; width: 32px; height: 32px; }
+  .page-shell { width: calc(100% - 20px); }
+  .advanced-dialog { max-height: 90vh; padding: 13px; }
+}

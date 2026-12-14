@@ -85,6 +85,8 @@
     <form name="langSelect" action="index.php" method="get"><label for="select-lang"><?php echo __('Language'); ?></label><select id="select-lang" name="select_lang" onchange="this.form.submit()"><?php echo $language_select; ?></select></form>
   </div>
 </footer>
+<script src="<?php echo JS_WEB_ROOT_DIR; ?>jquery.js"></script>
+<script src="<?php echo JS_WEB_ROOT_DIR; ?>form.js"></script>
 <script>
 (function () {
   var key = 'saha-theme';

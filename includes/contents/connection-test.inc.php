@@ -169,7 +169,7 @@ function saha_test_h($value) {
     }
 
     var payload = {
-      node_info: { id: nodeId, password: password, name: libraryName },
+      node_info: { id: nodeId, password: password, name: libraryName, baseurl: form.elements.library_url.value.trim() },
       node_data: nodeData
     };
     sendButton.disabled = true;

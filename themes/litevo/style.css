@@ -849,3 +849,34 @@ body.modal-open { overflow: hidden; }
   outline: 2px solid var(--primary);
   outline-offset: 2px;
 }
+
+
+/* Restore the site title and subtitle beside the logo in the main header. */
+.header-inner > .brand .brand-copy {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+  line-height: 1.2;
+}
+.header-inner > .brand .brand-copy strong {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+.header-inner > .brand .brand-copy small {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+@media (max-width: 720px) {
+  .header-inner > .brand { gap: 7px; }
+  .header-inner > .brand img { width: 34px; height: 34px; }
+  .header-inner > .brand .brand-copy strong { font-size: 13px; }
+  .header-inner > .brand .brand-copy small { font-size: 10px; }
+}
+@media (max-width: 420px) {
+  .header-inner > .brand .brand-copy small { display: none; }
+}

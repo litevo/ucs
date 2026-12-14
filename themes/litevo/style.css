@@ -824,3 +824,28 @@ body.modal-open { overflow: hidden; }
     height: 17px;
   }
 }
+
+/* Header utility icons: quiet by default, circular hover affordance. */
+.header-inner .menu-toggle,
+.header-inner .theme-toggle {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  box-shadow: none;
+  transition: background-color .16s ease, color .16s ease, border-color .16s ease;
+}
+.header-inner .menu-toggle:hover,
+.header-inner .theme-toggle:hover {
+  border-color: transparent;
+  background: var(--surface-2);
+  color: var(--primary);
+}
+.header-inner .menu-toggle:focus-visible,
+.header-inner .theme-toggle:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}

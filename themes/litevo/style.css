@@ -309,3 +309,46 @@ button[type="submit"]:hover { background: var(--primary-strong); }
   .notification-toggle { transition: none; }
   .notification-panel { animation: none; }
 }
+
+
+/* Compact search toolbar: keep the catalog results above the fold. */
+.page-shell { padding-block: 18px 48px; }
+.intro.search-compact {
+  padding: 10px 12px;
+  border-radius: 12px;
+  box-shadow: none;
+  background: var(--surface);
+}
+.search-form {
+  grid-template-columns: minmax(180px, 1fr) minmax(125px, 190px) auto;
+  gap: 7px;
+}
+.search-form input, .search-form select {
+  min-height: 38px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.search-form button[type="submit"] {
+  min-height: 38px;
+  padding: 6px 17px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.advanced-search {
+  margin: 8px 0 16px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  box-shadow: none;
+}
+.advanced-search summary { font-size: 13px; }
+.advanced-grid { gap: 10px; padding-top: 12px; }
+.advanced-grid input, .advanced-grid select { padding: 8px 10px; font-size: 14px; }
+@media (max-width: 720px) {
+  .page-shell { padding-block: 12px 32px; }
+  .intro.search-compact { padding: 9px; }
+  .search-form { grid-template-columns: minmax(0, 1fr) auto; }
+  .search-form input { grid-column: 1 / -1; }
+  .search-form select { grid-column: 1; }
+  .search-form button[type="submit"] { grid-column: 2; }
+}

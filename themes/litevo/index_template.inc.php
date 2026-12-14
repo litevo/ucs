@@ -6,7 +6,7 @@
 <title><?php echo $page_title; ?></title>
 <meta name="description" content="Saha — Union Catalog">
 <?php echo $metadata; ?>
-<link rel="icon" href="assets/saha-icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/saha-logo.png" type="image/png">
 <link rel="stylesheet" href="<?php echo THEMES_WEB_ROOT_DIR; ?>litevo/style.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="index.php" aria-label="Saha home">
-      <img src="assets/saha-icon.svg" alt="" width="42" height="42">
+      <img src="assets/saha-logo.png" alt="" width="42" height="42">
       <span><strong><?php echo $sysconf['server']['name']; ?></strong><small><?php echo $sysconf['server']['subname']; ?></small></span>
     </a>
     <nav class="main-nav" aria-label="Main navigation">

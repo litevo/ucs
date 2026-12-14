@@ -749,3 +749,78 @@ body.modal-open { overflow: hidden; }
     height: 30px;
   }
 }
+
+
+/* Fine alignment for the pill search controls. */
+.header-search {
+  gap: 4px;
+  padding: 4px;
+  overflow: visible;
+}
+.header-search input {
+  min-width: 0;
+  height: 100%;
+  padding-inline: 13px 6px;
+}
+.header-search .advanced-trigger,
+.header-search .header-search-submit {
+  display: inline-flex;
+  flex: 0 0 34px;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  padding: 0;
+  line-height: 0;
+}
+.header-search .advanced-trigger {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.header-search .advanced-trigger:hover {
+  background: transparent;
+  color: var(--primary);
+  transform: none;
+}
+.header-search .header-search-submit {
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+}
+.header-search .advanced-trigger svg,
+.header-search .header-search-submit svg {
+  display: block;
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+@media (max-width: 720px) {
+  .header-search { gap: 3px; padding: 3px; }
+  .header-search .advanced-trigger,
+  .header-search .header-search-submit {
+    flex-basis: 32px;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+  }
+}
+@media (max-width: 420px) {
+  .header-search { gap: 2px; padding: 2px; }
+  .header-search .advanced-trigger,
+  .header-search .header-search-submit {
+    flex-basis: 29px;
+    width: 29px;
+    height: 29px;
+    min-width: 29px;
+  }
+  .header-search .advanced-trigger svg,
+  .header-search .header-search-submit svg {
+    flex-basis: 17px;
+    width: 17px;
+    height: 17px;
+  }
+}

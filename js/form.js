@@ -138,12 +138,12 @@ var showDropDown = function(strURL, strElmntID, strAddParams) {
         return;
     }
 
-    var inputOffset = inputObj.offset();
+    var inputRect = inputObj[0].getBoundingClientRect();
     listObj.css({
-        position: 'absolute',
-        left: inputOffset.left + 'px',
-        top: (inputOffset.top + inputObj.outerHeight()) + 'px',
-        width: inputObj.outerWidth() + 'px'
+        position: 'fixed',
+        left: inputRect.left + 'px',
+        top: inputRect.bottom + 'px',
+        width: inputRect.width + 'px'
     }).empty().append(jQuery('<li>').text('Searching…')).show();
 
     jsonToList(strURL, strElmntID,

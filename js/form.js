@@ -90,63 +90,62 @@ var confSubmit = function(strFormID, strMsg) {
     if (yesno) { $('#'+strFormID).submit(); }
 }
 
-/* AJAX drop down */
-/* catch JSON response and populate it to list */
-var listID = '';
-var noResult = true;
-var jsonToList = function(strURL, strElmntID) {
-    var addParams = '';
-    if (arguments[2] != undefined) {
-        addParams = arguments[2];
-    }
-    // escape single quotes
-    strURL = strURL.replace(/\'/i, "\'");
+/* AJAX drop down autocomplete for OPAC advanced search. */
+var jsonToList = function(strURL, strElmntID, strAddParams) {
+    var listObj = jQuery('#' + strElmntID + 'List');
     jQuery.ajax({
         url: strURL,
         type: 'POST',
-        data: addParams, dataType: 'json',
+        data: strAddParams,
+        dataType: 'json',
+        cache: false,
         success: function(ajaxRespond) {
-                listID = strElmntID + 'List';
-                if (!ajaxRespond) {
-                    noResult = true;
-                    return;
-                }
-                noResult = false;
-                // evaluate json respons
-                var strListVal = '';
-                jQuery.each(ajaxRespond, function(i) {
-                    vals = this;
-                    strListVal += '<li><a class="DDlink" onclick="setInputValue(\'' + strElmntID + '\', \'' + vals.replace(/\'/i, "\'") + '\')">' + vals + '</a></li>';
-                });
-                // update the list content
-                $('#'+listID).html(strListVal);
+            listObj.empty();
+            if (!jQuery.isArray(ajaxRespond) || ajaxRespond.length < 1) {
+                listObj.hide();
+                return;
             }
-        });
-}
-
-/* set drop down input value */
-var setInputValue = function(strElmntID, strValue) {
-    $('#'+strElmntID).val(strValue);
-    $('#'+strElmntID + 'List').hide();
-}
-
-/* populate AJAX drop down list and show the list */
-var showDropDown = function(strURL, strElmntID, strAddParams) {
-    var inputObj = $('#'+strElmntID);
-    var inputVal = inputObj.val().replace(/<[^<]+>/i, '');
-    var inputObjWidth = inputObj.width();
-    var inputObjXY = inputObj.offset();
-    // List ID
-    var listObj = $('#'+strElmntID + 'List');
-    if (inputVal.length < 4) { listObj.hide(); return; }
-    // populate list ID
-    jsonToList(strURL, strElmntID, 'inputSearchVal=' + escape(inputVal) + '&' + strAddParams);
-    if (noResult) { return; }
-    // show list
-    listObj.css({'left': inputObjXY.left+'px', 'width': inputObjWidth+'px', 'display': 'block'});
-    // observe click
-    $(document).click(function(event) {
-        var clickedElement = $(this);
-        if (!clickedElement.is('#' + strElmntID + 'List')) { listObj.hide(); }
+            jQuery.each(ajaxRespond, function(index, value) {
+                var item = jQuery('<li>');
+                var link = jQuery('<button type="button" class="DDlink">').text(value);
+                link.on('click', function() {
+                    setInputValue(strElmntID, value);
+                });
+                item.append(link);
+                listObj.append(item);
+            });
+            listObj.show();
+        },
+        error: function() {
+            listObj.empty().hide();
+        }
     });
-}
+};
+
+/* Set selected autocomplete value. */
+var setInputValue = function(strElmntID, strValue) {
+    jQuery('#' + strElmntID).val(strValue);
+    jQuery('#' + strElmntID + 'List').hide().empty();
+};
+
+/* Request and display matching author/subject suggestions. */
+var showDropDown = function(strURL, strElmntID, strAddParams) {
+    var inputObj = jQuery('#' + strElmntID);
+    var inputVal = inputObj.val().replace(/<[^<]+>/g, '');
+    var listObj = jQuery('#' + strElmntID + 'List');
+    if (inputVal.length < 2) {
+        listObj.hide().empty();
+        return;
+    }
+
+    var inputOffset = inputObj.offset();
+    listObj.css({
+        position: 'absolute',
+        left: inputOffset.left + 'px',
+        top: (inputOffset.top + inputObj.outerHeight()) + 'px',
+        width: inputObj.outerWidth() + 'px'
+    }).empty().append(jQuery('<li>').text('Searching…')).show();
+
+    jsonToList(strURL, strElmntID,
+        'inputSearchVal=' + encodeURIComponent(inputVal) + '&' + strAddParams);
+};

@@ -26,8 +26,7 @@
   </div>
 </header>
 <main id="main-content" class="page-shell">
-  <section class="intro">
-    <div><span class="eyebrow">SAHA · UNION CATALOG</span><h1><?php echo $sysconf['server']['subname']; ?></h1><p><?php echo __('Discover resources across connected libraries.'); ?></p></div>
+  <section class="intro search-compact">
     <form class="search-form" name="simpleSearch" action="index.php" method="get">
       <label class="sr-only" for="quick-search"><?php echo __('Search'); ?></label>
       <input id="quick-search" type="search" name="keywords" placeholder="<?php echo __('Search the catalog'); ?>" value="<?php echo isset($_GET['keywords']) ? htmlspecialchars($_GET['keywords'], ENT_QUOTES, 'UTF-8') : ''; ?>">

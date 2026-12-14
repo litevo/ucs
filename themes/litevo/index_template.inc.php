@@ -19,8 +19,8 @@
     <form class="header-search" name="simpleSearch" action="index.php" method="get">
       <label class="sr-only" for="quick-search"><?php echo __('Search'); ?></label>
       <input id="quick-search" type="search" name="keywords" placeholder="<?php echo __('Search the catalog'); ?>" value="<?php echo isset($_GET['keywords']) ? htmlspecialchars($_GET['keywords'], ENT_QUOTES, 'UTF-8') : ''; ?>">
-      <button class="header-search-submit" type="submit" name="search" value="Search" aria-label="<?php echo __('Search'); ?>" title="<?php echo __('Search'); ?>"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>
       <button class="advanced-trigger" type="button" id="advanced-trigger" aria-label="<?php echo __('Advanced search'); ?>" title="<?php echo __('Advanced search'); ?>"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10m-7 6h4"></path><circle cx="8" cy="6" r="1.5"></circle><circle cx="15" cy="12" r="1.5"></circle><circle cx="12" cy="18" r="1.5"></circle></svg></button>
+      <button class="header-search-submit" type="submit" name="search" value="Search" aria-label="<?php echo __('Search'); ?>" title="<?php echo __('Search'); ?>"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>
     </form>
     <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">◐</button>
     <button class="menu-toggle" type="button" id="menu-toggle" aria-label="<?php echo __('Open menu'); ?>" aria-controls="main-nav" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button>

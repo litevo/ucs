@@ -15,6 +15,7 @@
   <div class="header-inner">
     <a class="brand" href="index.php" aria-label="Saha home">
       <img src="assets/saha-logo.png" alt="" width="38" height="38">
+      <span class="brand-copy"><strong><?php echo htmlspecialchars($sysconf['server']['name'], ENT_QUOTES, 'UTF-8'); ?></strong><small><?php echo htmlspecialchars($sysconf['server']['subname'], ENT_QUOTES, 'UTF-8'); ?></small></span>
     </a>
     <form class="header-search" name="simpleSearch" action="index.php" method="get">
       <label class="sr-only" for="quick-search"><?php echo __('Search'); ?></label>

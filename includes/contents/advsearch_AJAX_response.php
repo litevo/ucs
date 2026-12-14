@@ -18,34 +18,37 @@
  *
  */
 
-// rest for a while
-sleep(1);
-require '../../ucsysconfig.inc.php';
+require_once __DIR__ . '/../../ucsysconfig.inc.php';
 
-header('Content-type: text/json');
-// get search value
-if (isset($_POST['inputSearchVal'])) {
-    $searchVal = $dbs->escape_string(urldecode(trim($_POST['inputSearchVal'])));
-} else {
+header('Content-Type: application/json; charset=UTF-8');
+
+if (!isset($_POST['inputSearchVal'], $_POST['type'])) {
+    echo json_encode(array());
     exit();
 }
-// query to database
-if ($_POST['type'] == 'author') {
+
+$searchVal = trim((string)$_POST['inputSearchVal']);
+$type = (string)$_POST['type'];
+
+if (strlen($searchVal) < 2 || !in_array($type, array('author', 'topic'), true)) {
+    echo json_encode(array());
+    exit();
+}
+
+$searchVal = $dbs->escape_string($searchVal);
+if ($type === 'author') {
     $data_q = $dbs->query("SELECT author_name FROM mst_author WHERE author_name LIKE '%$searchVal%' LIMIT 5");
 } else {
     $data_q = $dbs->query("SELECT topic FROM mst_topic WHERE topic LIKE '%$searchVal%' LIMIT 5");
 }
-if ($data_q->num_rows < 1) {
-    exit();
-}
+
 $json_array = array();
-// loop data
-while ($data_d = $data_q->fetch_row()) {
-    $json_array[] = $data_d[0];
+if ($data_q) {
+    while ($data_d = $data_q->fetch_row()) {
+        $json_array[] = $data_d[0];
+    }
 }
-// encode to JSON array
-if (!function_exists('json_encode')) {
-    die();
-}
+
 echo json_encode($json_array);
+exit();
 ?>

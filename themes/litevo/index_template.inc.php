@@ -28,6 +28,7 @@
     <nav class="main-nav" id="main-nav" aria-label="Main navigation" hidden>
       <a href="index.php"><?php echo __('Home'); ?></a>
       <a href="index.php?p=libinfo"><?php echo __('Library Information'); ?></a>
+      <a href="index.php?p=connection-test">آزمایش اتصال کتابخانه</a>
       <a href="index.php?p=help"><?php echo __('Help on Search'); ?></a>
     </nav>
   </div>

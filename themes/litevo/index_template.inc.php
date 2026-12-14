@@ -35,8 +35,10 @@
       <button type="submit" name="search" value="Search"><?php echo __('Search'); ?></button>
     </form>
   </section>
-  <?php if (!empty($header_info)) { ?><div class="notice"><?php echo $header_info; ?></div><?php } ?>
-  <?php if (!empty($info)) { ?><div class="notice notice-info"><?php echo $info; ?></div><?php } ?>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false">
+    <?php if (!empty($header_info)) { ?><section class="toast toast-alert" role="alert"><div class="toast-message"><?php echo $header_info; ?></div></section><?php } ?>
+    <?php if (!empty($info)) { ?><section class="toast toast-info" role="status"><div class="toast-message"><?php echo $info; ?></div></section><?php } ?>
+  </div>
   <details class="advanced-search">
     <summary><?php echo __('Advanced search'); ?></summary>
     <form action="index.php" method="get" class="advanced-grid">
@@ -70,6 +72,51 @@
     var next = current === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
     try { localStorage.setItem(key, next); } catch (e) {}
+  });
+
+  // Compact, dismissible notifications that do not consume page layout space.
+  document.querySelectorAll('.toast').forEach(function (toast) {
+    var close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'toast-close';
+    close.setAttribute('aria-label', 'Close notification');
+    close.innerHTML = '&times;';
+    toast.appendChild(close);
+
+    var delay = toast.classList.contains('toast-alert') ? 10000 : 6000;
+    var remaining = delay;
+    var started = Date.now();
+    var timer;
+
+    function dismiss() {
+      toast.classList.add('toast-hiding');
+      toast.addEventListener('transitionend', function () {
+        toast.remove();
+      }, { once: true });
+      window.setTimeout(function () { if (toast.isConnected) toast.remove(); }, 350);
+    }
+    function startTimer() {
+      started = Date.now();
+      timer = window.setTimeout(dismiss, remaining);
+    }
+    function pauseTimer() {
+      window.clearTimeout(timer);
+      remaining = Math.max(0, remaining - (Date.now() - started));
+    }
+    close.addEventListener('click', dismiss);
+    toast.addEventListener('mouseenter', pauseTimer);
+    toast.addEventListener('mouseleave', function () {
+      if (remaining <= 0) dismiss();
+      else startTimer();
+    });
+    toast.addEventListener('focusin', pauseTimer);
+    toast.addEventListener('focusout', function (event) {
+      if (!toast.contains(event.relatedTarget)) {
+        if (remaining <= 0) dismiss();
+        else startTimer();
+      }
+    });
+    startTimer();
   });
 }());
 </script>

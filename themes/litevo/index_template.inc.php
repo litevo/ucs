@@ -39,6 +39,23 @@
     <?php if (!empty($header_info)) { ?><section class="toast toast-alert" role="alert"><div class="toast-message"><?php echo $header_info; ?></div></section><?php } ?>
     <?php if (!empty($info)) { ?><section class="toast toast-info" role="status"><div class="toast-message"><?php echo $info; ?></div></section><?php } ?>
   </div>
+  <aside class="notification-dock" id="notification-dock">
+    <section class="notification-panel" id="notification-panel" aria-labelledby="notification-title" hidden>
+      <header class="notification-panel-header">
+        <strong id="notification-title"><?php echo __('Messages'); ?></strong>
+        <button type="button" class="notification-clear" id="notification-clear"><?php echo __('Clear all'); ?></button>
+      </header>
+      <div class="notification-history" id="notification-history">
+        <p class="notification-empty"><?php echo __('No messages'); ?></p>
+      </div>
+    </section>
+    <button type="button" class="notification-toggle" id="notification-toggle"
+      aria-label="<?php echo __('Show messages'); ?>" aria-controls="notification-panel" aria-expanded="false"
+      title="<?php echo __('Messages'); ?>">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+      <span class="notification-count" id="notification-count" hidden>0</span>
+    </button>
+  </aside>
   <details class="advanced-search">
     <summary><?php echo __('Advanced search'); ?></summary>
     <form action="index.php" method="get" class="advanced-grid">
@@ -74,8 +91,79 @@
     try { localStorage.setItem(key, next); } catch (e) {}
   });
 
-  // Compact, dismissible notifications that do not consume page layout space.
+  // Keep a session-scoped message history behind the floating bell.
+  var historyKey = 'saha-message-history';
+  var historyList = document.getElementById('notification-history');
+  var historyCount = document.getElementById('notification-count');
+  var historyPanel = document.getElementById('notification-panel');
+  var historyToggle = document.getElementById('notification-toggle');
+  var history = [];
+  try {
+    var stored = sessionStorage.getItem(historyKey);
+    if (stored) history = JSON.parse(stored) || [];
+  } catch (e) { history = []; }
+
+  function saveHistory() {
+    try { sessionStorage.setItem(historyKey, JSON.stringify(history.slice(0, 30))); } catch (e) {}
+  }
+  function renderHistory() {
+    historyList.innerHTML = '';
+    if (!history.length) {
+      var empty = document.createElement('p');
+      empty.className = 'notification-empty';
+      empty.textContent = <?php echo json_encode(__('No messages')); ?>;
+      historyList.appendChild(empty);
+    } else {
+      history.forEach(function (item) {
+        var entry = document.createElement('article');
+        entry.className = 'notification-entry ' + (item.type === 'alert' ? 'notification-entry-alert' : '');
+        var time = document.createElement('time');
+        time.textContent = item.time;
+        var body = document.createElement('div');
+        body.className = 'notification-entry-body';
+        body.innerHTML = item.html;
+        entry.appendChild(time);
+        entry.appendChild(body);
+        historyList.appendChild(entry);
+      });
+    }
+    historyCount.textContent = history.length > 99 ? '99+' : String(history.length);
+    historyCount.hidden = history.length === 0;
+  }
+  historyToggle.addEventListener('click', function () {
+    var opening = historyPanel.hidden;
+    historyPanel.hidden = !opening;
+    historyToggle.setAttribute('aria-expanded', opening ? 'true' : 'false');
+  });
+  document.getElementById('notification-clear').addEventListener('click', function () {
+    history = [];
+    saveHistory();
+    renderHistory();
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && !historyPanel.hidden) {
+      historyPanel.hidden = true;
+      historyToggle.setAttribute('aria-expanded', 'false');
+      historyToggle.focus();
+    }
+  });
+  document.addEventListener('click', function (event) {
+    if (!event.target.closest('.notification-dock') && !historyPanel.hidden) {
+      historyPanel.hidden = true;
+      historyToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Archive each message before showing its temporary floating toast.
   document.querySelectorAll('.toast').forEach(function (toast) {
+    var message = toast.querySelector('.toast-message');
+    history.unshift({
+      type: toast.classList.contains('toast-alert') ? 'alert' : 'info',
+      html: message ? message.innerHTML : toast.innerHTML,
+      time: new Date().toLocaleString()
+    });
+    history = history.slice(0, 30);
+
     var close = document.createElement('button');
     close.type = 'button';
     close.className = 'toast-close';
@@ -90,9 +178,7 @@
 
     function dismiss() {
       toast.classList.add('toast-hiding');
-      toast.addEventListener('transitionend', function () {
-        toast.remove();
-      }, { once: true });
+      toast.addEventListener('transitionend', function () { toast.remove(); }, { once: true });
       window.setTimeout(function () { if (toast.isConnected) toast.remove(); }, 350);
     }
     function startTimer() {
@@ -106,18 +192,18 @@
     close.addEventListener('click', dismiss);
     toast.addEventListener('mouseenter', pauseTimer);
     toast.addEventListener('mouseleave', function () {
-      if (remaining <= 0) dismiss();
-      else startTimer();
+      if (remaining <= 0) dismiss(); else startTimer();
     });
     toast.addEventListener('focusin', pauseTimer);
     toast.addEventListener('focusout', function (event) {
       if (!toast.contains(event.relatedTarget)) {
-        if (remaining <= 0) dismiss();
-        else startTimer();
+        if (remaining <= 0) dismiss(); else startTimer();
       }
     });
     startTimer();
   });
+  saveHistory();
+  renderHistory();
 }());
 </script>
 </body>

@@ -65,7 +65,9 @@ $gmd = isset($_GET['gmd']) ? trim(strip_tags(urldecode($_GET['gmd']))) : '';
 $node = isset($_GET['node']) ? trim(strip_tags(urldecode($_GET['node']))) : '';
 
 $is_adv = (bool)($title || $author || $subject || $isbn || $gmd || $node);
-$has_search = (bool)($keywords || $is_adv);
+// An explicit search submission with an empty phrase means browse all books.
+// A plain visit to index.php has no search parameter and keeps the home content.
+$has_search = isset($_GET['search']) || (bool)($keywords || $is_adv);
 $info = '';
 
 if ($has_search) {

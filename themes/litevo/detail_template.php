@@ -4,7 +4,7 @@ ob_start();
 ?>
 <section class="record-detail" aria-labelledby="record-detail-title">
   <header class="record-detail-header">
-    <span class="record-detail-eyebrow"><?php print __('Record Detail'); ?></span>
+    <span class="eyebrow"><?php print __('Record Detail'); ?></span>
     <h2 id="record-detail-title">{title}</h2>
   </header>
 

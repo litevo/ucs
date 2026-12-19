@@ -116,7 +116,6 @@ if ($has_search) {
         $result_output = $biblio_list->getDocumentList();
         if ($biblio_list->num_rows > 0) {
             echo $result_output;
-            echo '<br />'."\\n";
         } else {
             echo '<div class="alert alert-info" role="status">'.__('No results found. Please try a different search.').'</div>';
         }

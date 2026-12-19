@@ -55,104 +55,67 @@ if (isset($sysconf['enable_xml_detail']) && !$sysconf['enable_xml_detail']) {
     $biblio_list->xml_detail = false;
 }
 
-// if we are in searching mode
-if (isset($_GET['search']) && !empty($_GET['search'])) {
-    // default vars
-    $is_adv = false;
-    $keywords = '';
-    $criteria = '';
-    // simple search
-    if (isset($_GET['keywords'])) {
-        $keywords = trim(strip_tags(urldecode($_GET['keywords'])));
-    }
-    if ($keywords && !preg_match('@[a-z0-9_.]+=[^=]+\s+@i', $keywords.' ')) {
+// Only execute a catalogue query when the user has supplied search criteria.
+$keywords = isset($_GET['keywords']) ? trim(strip_tags(urldecode($_GET['keywords']))) : '';
+$title = isset($_GET['title']) ? trim(strip_tags(urldecode($_GET['title']))) : '';
+$author = isset($_GET['author']) ? trim(strip_tags(urldecode($_GET['author']))) : '';
+$subject = isset($_GET['subject']) ? trim(strip_tags(urldecode($_GET['subject']))) : '';
+$isbn = isset($_GET['isbn']) ? trim(strip_tags(urldecode($_GET['isbn']))) : '';
+$gmd = isset($_GET['gmd']) ? trim(strip_tags(urldecode($_GET['gmd']))) : '';
+$node = isset($_GET['node']) ? trim(strip_tags(urldecode($_GET['node']))) : '';
+
+$is_adv = (bool)($title || $author || $subject || $isbn || $gmd || $node);
+$has_search = (bool)($keywords || $is_adv);
+$info = '';
+
+if ($has_search) {
+    if ($is_adv) {
+        $criteria = '';
+        if ($title) { $criteria .= ' title='.$title; }
+        if ($author) { $criteria .= ' author='.$author; }
+        if ($subject) { $criteria .= ' subject='.$subject; }
+        if ($isbn) { $criteria .= ' isbn='.$isbn; }
+        if ($gmd) { $criteria .= ' gmd="'.$gmd.'"'; }
+        if ($node) { $criteria .= ' location="'.$node.'"'; }
+        $biblio_list->setSQLcriteria(trim($criteria));
+    } elseif (!preg_match('@[a-z0-9_.]+=[^=]+\\s+@i', $keywords.' ')) {
         $criteria = 'title='.$keywords.' OR author='.$keywords.' OR subject='.$keywords.' OR notes='.$keywords;
         $biblio_list->setSQLcriteria($criteria);
     } else {
         $biblio_list->setSQLcriteria($keywords);
     }
-    // advanced search
-    $is_adv = isset($_GET['search']) || isset($_GET['title']) || isset($_GET['author']) || isset($_GET['isbn'])
-        || isset($_GET['subject']) || isset($_GET['location'])
-        || isset($_GET['gmd']) || isset($_GET['colltype']);
-    if ($is_adv) {
-        $title = '';
-        if (isset($_GET['title'])) {
-            $title = trim(strip_tags(urldecode($_GET['title'])));
-        }
-        $author = '';
-        if (isset($_GET['author'])) {
-            $author = trim(strip_tags(urldecode($_GET['author'])));
-        }
-        $subject = '';
-        if (isset($_GET['subject'])) {
-            $subject = trim(strip_tags(urldecode($_GET['subject'])));
-        }
-        $isbn = '';
-        if (isset($_GET['isbn'])) {
-            $isbn = trim(strip_tags(urldecode($_GET['isbn'])));
-        }
-        $gmd = '';
-        if (isset($_GET['gmd'])) {
-            $gmd = trim(strip_tags(urldecode($_GET['gmd'])));
-        }
-        // UCS only
-        $node = '';
-        if (isset($_GET['node'])) {
-            $node = trim(strip_tags(urldecode($_GET['node'])));
-        }
-        // don't do search if all search field is empty
-        if ($title || $author || $subject || $isbn || $gmd || $colltype || $location || $node) {
-            $criteria = '';
-            if ($title) { $criteria .= ' title='.$title; }
-            if ($author) { $criteria .= ' author='.$author; }
-            if ($subject) { $criteria .= ' subject='.$subject; }
-            if ($isbn) { $criteria .= ' isbn='.$isbn; }
-            if ($gmd) { $criteria .= ' gmd="'.$gmd.'"'; }
-            if ($node) { $criteria .= ' location="'.$node.'"'; }
-            $criteria = trim($criteria);
-            $biblio_list->setSQLcriteria($criteria);
-        }
-    }
 
-    // search result info construction
+    // Search result info construction.
+    $info .= '<div style="clear: both;">'.__('Found  <strong>{biblio_list->num_rows}</strong> from your keywords').': <strong><cite>'.$keywords.'</cite></strong></div>';
     if ($is_adv) {
-        $info .= '<div style="clear: both;">'.__('Found  <strong>{biblio_list->num_rows}</strong> from your keywords').': <strong><cite>'.$keywords.'</cite></strong></div>  '; //mfc
         if ($title) { $info .= 'Title : <strong><cite>'.$title.'</cite></strong>, '; }
         if ($author) { $info .= 'Author : <strong><cite>'.$author.'</cite></strong>, '; }
         if ($subject) { $info .= 'Subject : <strong><cite>'.$subject.'</cite></strong>, '; }
         if ($isbn) { $info .= 'ISBN/ISSN : <strong><cite>'.$isbn.'</cite></strong>, '; }
         if ($gmd) { $info .= 'GMD : <strong><cite>'.$gmd.'</cite></strong>, '; }
-        // strip last comma
-        $info = substr_replace($info, '', -2);
+        if ($node) { $info .= 'Location : <strong><cite>'.$node.'</cite></strong>, '; }
+        if (substr($info, -2) === ', ') {
+            $info = substr($info, 0, -2);
+        }
+    }
+}
+// Do not run a catalogue query on the untouched home page.
+if ($has_search) {
+    // Check if we are on XML resultset mode.
+    if (isset($_GET['resultXML']) && $sysconf['enable_xml_result']) {
+        $biblio_list->getDocumentList(false);
+        if ($biblio_list->num_rows > 0) {
+            header('Content-Type: text/xml');
+            echo '<?xml version="1.0" encoding="UTF-8" ?>'."\\n";
+            echo $biblio_list->XMLresult();
+        }
+        exit();
     } else {
-        $info .= '<div style="clear: both;">'.__('Found  <strong>{biblio_list->num_rows}</strong> from your keywords').': <strong><cite>'.$keywords.'</cite></strong></div>'; //mfc
+        echo $biblio_list->getDocumentList();
+        echo '<br />'."\\n";
+        $info = str_replace('{biblio_list->num_rows}', $biblio_list->num_rows, $info);
     }
-} else {
-    // show promoted titles
-    if (isset($sysconf['enable_promote_titles']) && $sysconf['enable_promote_titles']) {
-        $biblio_list->only_promoted = true;
-    }
-}
 
-// check if we are on xml resultset mode
-if (isset($_GET['resultXML']) && $sysconf['enable_xml_result']) {
-    // get document list but don't output the result
-    $biblio_list->getDocumentList(false);
-    if ($biblio_list->num_rows > 0) {
-        // send http header
-        header('Content-Type: text/xml');
-        echo '<?xml version="1.0" encoding="UTF-8" ?>'."\n";
-        echo $biblio_list->XMLresult();
-    }
-    exit();
-} else {
-    // show the list
-    echo $biblio_list->getDocumentList();
-    echo '<br />'."\n";
-    // set result number info
-    $info = str_replace('{biblio_list->num_rows}', $biblio_list->num_rows, $info);
-}
 // count total pages
 $total_pages = ceil($biblio_list->num_rows/$sysconf['opac_result_num']);
 
@@ -169,4 +132,5 @@ if (isset($_GET['page']) AND $_GET['page'] > 1) {
 $info .= '<div>'.__('Query took').' <b>'.$biblio_list->query_time.'</b> '.__('second(s) to complete').'</div>'; //mfc
 if (isset($biblio_list) && isset($sysconf['enable_xml_result']) && $sysconf['enable_xml_result']) {
     $info .= '<div><a href="index.php?resultXML=true&'.$_SERVER['QUERY_STRING'].'" class="xmlResultLink btn btn-success" target="_blank" title="View Result in XML Format" style="clear: both;">XML Result</a></div>';
+}
 }

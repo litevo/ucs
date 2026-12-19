@@ -86,10 +86,27 @@ class detail extends content_list
      *
      * @return  void
      */
+    public function getError()
+    {
+        return $this->error;
+    }
+
+
+    /**
+     * Check whether the requested bibliographic record exists.
+     *
+     * @return boolean
+     */
+    public function hasRecord()
+    {
+        return !empty($this->record_detail);
+    }
+
+
     public function showDetail()
     {
-        if ($this->error) {
-            return '<div style="padding: 5px; margin: 3px; border: 1px dotted #FF0000; color: #FF0000;">Error Fetching data for record detail. Server return error message: '.$this->error.'</div>';
+        if ($this->error || !$this->record_detail) {
+            return '';
         } else {
             if ($this->output_format == 'html' AND !empty($this->list_template)) {
                 return parent::parseListTemplate($this->htmlOutput());

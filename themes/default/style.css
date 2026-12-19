@@ -115,3 +115,206 @@
 .ajaxDDlist {
 	display: none;
 }
+
+
+/* Modern, lightweight buttons and links */
+:root {
+  --ucs-accent: #256d68;
+  --ucs-accent-hover: #1d5753;
+  --ucs-ink: #243342;
+  --ucs-muted: #64748b;
+  --ucs-border: #dce5e8;
+  --ucs-surface: #ffffff;
+}
+
+#main-content {
+  border: 1px solid rgba(31, 52, 65, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(31, 52, 65, 0.06);
+}
+
+#main-content a:not(.btn),
+.navbar .nav > li > a,
+.navbar .brand,
+.navbar .navbar-text a {
+  color: var(--ucs-accent);
+  text-decoration: none;
+  transition: color .18s ease, background-color .18s ease;
+}
+
+#main-content a:not(.btn):hover,
+.navbar .navbar-text a:hover {
+  color: var(--ucs-accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.navbar .navbar-inner {
+  background: rgba(255, 255, 255, .96);
+  border: 0;
+  box-shadow: 0 1px 12px rgba(31, 52, 65, .08);
+}
+
+.navbar .nav > li > a {
+  border-radius: 7px;
+  margin: 5px 2px;
+  padding: 10px 12px;
+  text-shadow: none;
+}
+
+.navbar .nav > li > a:hover,
+.navbar .nav > li > a:focus {
+  color: var(--ucs-accent-hover);
+  background: #edf5f4;
+}
+
+.navbar .nav > .active > a,
+.navbar .nav > .active > a:hover,
+.navbar .nav > .active > a:focus {
+  color: var(--ucs-accent-hover);
+  background: #e7f1f0;
+  background-image: none;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+.btn,
+button,
+input[type="submit"],
+input[type="button"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 7px 14px;
+  border: 1px solid var(--ucs-border);
+  border-radius: 7px;
+  background: #fff;
+  background-image: none;
+  box-shadow: none;
+  color: var(--ucs-ink);
+  font-weight: 600;
+  text-shadow: none;
+  text-decoration: none;
+  transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .18s ease;
+}
+
+.btn:hover,
+button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+  background: #f3f7f7;
+  border-color: #b9cdca;
+  color: var(--ucs-accent-hover);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.btn-primary,
+.btn-success,
+input.btn-primary[type="submit"] {
+  color: #fff;
+  background: var(--ucs-accent);
+  border-color: var(--ucs-accent);
+  background-image: none;
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+input.btn-primary[type="submit"]:hover {
+  color: #fff;
+  background: var(--ucs-accent-hover);
+  border-color: var(--ucs-accent-hover);
+}
+
+.btn-warning,
+.btn-danger {
+  color: #8b3d32;
+  background: #fff7f5;
+  border-color: #f0d7d1;
+  background-image: none;
+}
+
+.btn-warning:hover,
+.btn-danger:hover {
+  color: #743127;
+  background: #ffefeb;
+  border-color: #e8c2b9;
+}
+
+.btn:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+a:focus {
+  outline: 2px solid rgba(37, 109, 104, .28);
+  outline-offset: 2px;
+}
+
+.navbar .search-query,
+.navbar-form select,
+#advSearchModal input[type="text"],
+#advSearchModal select {
+  min-height: 36px;
+  border: 1px solid var(--ucs-border);
+  border-radius: 7px;
+  box-shadow: none;
+}
+
+.navbar .search-query:focus,
+#advSearchModal input[type="text"]:focus,
+#advSearchModal select:focus {
+  border-color: #8db9b4;
+  box-shadow: 0 0 0 3px rgba(37, 109, 104, .10);
+}
+
+#advSearchModal .modal-content,
+#advSearchModal .modal-header,
+#advSearchModal .modal-footer {
+  border-color: var(--ucs-border);
+}
+
+#advSearchModal .modal-header,
+#advSearchModal .modal-footer {
+  background: #f8fbfb;
+}
+
+.biblioPaging a,
+.biblioPaging strong,
+.pagination a,
+.pagination span {
+  display: inline-block;
+  margin: 2px;
+  padding: 6px 10px;
+  border: 1px solid var(--ucs-border);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ucs-accent);
+  text-decoration: none;
+}
+
+.biblioPaging a:hover,
+.pagination a:hover {
+  background: #edf5f4;
+  border-color: #b9cdca;
+}
+
+@media (max-width: 767px) {
+  #main-content {
+    border-radius: 9px;
+  }
+
+  .navbar .nav > li > a {
+    margin: 2px 0;
+  }
+
+  #advSearchModal .control-group {
+    float: none;
+    width: 100%;
+  }
+
+  .navbar-form select {
+    max-width: 100%;
+  }
+}

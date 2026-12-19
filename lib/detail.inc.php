@@ -167,7 +167,7 @@ class detail extends content_list
         if ($cover_name !== '' && is_file($cover_path) && is_readable($cover_path)) {
             $cover_url = './lib/phpthumb/phpThumb.php?src=../../images/docs/'.rawurlencode($cover_name).'&w=200';
         } else {
-            $cover_url = './'.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/image.png';
+            $cover_url = './themes/default/images/image.png';
         }
         $this->record_detail['image'] = '<img src="'.htmlspecialchars($cover_url, ENT_QUOTES, 'UTF-8').'" alt="'.htmlspecialchars($this->record_detail['title'], ENT_QUOTES, 'UTF-8').'" class="record-cover-image" />';
 

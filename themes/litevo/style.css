@@ -1179,3 +1179,16 @@ body.modal-open { overflow: hidden; }
   .results .detail-list .subItem,
   .results .detail-list .customField { font-size: 12px; }
 }
+
+
+/* Page context (search summary and record navigation) is not a toast. */
+.page-context {
+  margin: 0 0 18px;
+  padding: 14px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.page-context:empty { display: none; }

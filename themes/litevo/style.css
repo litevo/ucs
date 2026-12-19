@@ -1928,3 +1928,12 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 760px) {
   .sidebar-collapsed .sidebar-collapse { display: none; }
 }
+
+
+/* RTL geometry: keep the desktop navigation anchored to the right edge. */
+.atria-sidebar { right: 0; left: auto; inset-inline-start: 0; inset-inline-end: auto; }
+.atria-main { margin-right: var(--sidebar-width); margin-left: 0; }
+.sidebar-collapsed .atria-main { margin-right: 76px; margin-left: 0; }
+@media (max-width: 760px) {
+  .atria-main, .sidebar-collapsed .atria-main { margin-right: 0; margin-left: 0; }
+}

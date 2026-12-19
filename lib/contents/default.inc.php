@@ -106,7 +106,7 @@ if ($has_search) {
         $biblio_list->getDocumentList(false);
         if ($biblio_list->num_rows > 0) {
             header('Content-Type: text/xml');
-            echo '<?xml version="1.0" encoding="UTF-8" ?>'."\\n";
+            echo '<?xml version="1.0" encoding="UTF-8" ?>'."\n";
             echo $biblio_list->XMLresult();
         }
         exit();

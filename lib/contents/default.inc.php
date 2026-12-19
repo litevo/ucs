@@ -113,8 +113,13 @@ if ($has_search) {
         }
         exit();
     } else {
-        echo $biblio_list->getDocumentList();
-        echo '<br />'."\\n";
+        $result_output = $biblio_list->getDocumentList();
+        if ($biblio_list->num_rows > 0) {
+            echo $result_output;
+            echo '<br />'."\\n";
+        } else {
+            echo '<div class="alert alert-info" role="status">'.__('No results found. Please try a different search.').'</div>';
+        }
         $info = str_replace('{biblio_list->num_rows}', $biblio_list->num_rows, $info);
     }
 

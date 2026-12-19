@@ -54,7 +54,7 @@
     </section>
     <?php } ?>
   </div>
-  <?php if (!empty($info)) { ?><div class="page-context"><?php echo $info; ?></div><?php } ?>
+  <?php if (!empty($info)) { ?><div class="catalog-summary"><?php echo $info; ?></div><?php } ?>
   <aside class="notification-dock" id="notification-dock">
     <section class="notification-panel" id="notification-panel" aria-labelledby="notification-title" hidden>
       <header class="notification-panel-header">

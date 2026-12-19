@@ -1914,3 +1914,17 @@ body.modal-open { overflow: hidden; }
   .atria-results .item { break-inside: avoid; }
   body { background: #fff !important; color: #111 !important; }
 }
+
+
+/* Keep the collapse affordance available in icon-only desktop mode. */
+.sidebar-collapsed .sidebar-collapse {
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+}
+.sidebar-collapsed .sidebar-collapse svg { transform: rotate(180deg); }
+.sidebar-collapsed .sidebar-brand-row { justify-content: space-between; gap: 2px; }
+@media (max-width: 760px) {
+  .sidebar-collapsed .sidebar-collapse { display: none; }
+}

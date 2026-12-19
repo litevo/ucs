@@ -32,6 +32,8 @@
       <a class="sidebar-link" href="index.php?p=libinfo" title="درباره کتابخانه"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"></path></svg><span>درباره کتابخانه</span></a>
       <a class="sidebar-link" href="index.php?p=help" title="راهنمای جستجو"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M9.6 9a2.5 2.5 0 1 1 4.2 1.8c-1.1 1-1.8 1.3-1.8 3M12 17.5h.01"></path></svg><span>راهنمای جستجو</span></a>
       <button class="sidebar-link sidebar-action" id="sidebar-advanced" type="button" title="جستجوی پیشرفته"><svg viewBox="0 0 24 24"><path d="M4 6h16M7 12h10m-7 6h4"></path><circle cx="8" cy="6" r="1.5"></circle><circle cx="15" cy="12" r="1.5"></circle></svg><span>جستجوی پیشرفته</span></button>
+      <button class="sidebar-link sidebar-action" type="button" data-preview-action="فهرست شخصی" title="فهرست شخصی"><svg viewBox="0 0 24 24"><path d="M6 4h12a2 2 0 0 1 2 2v15l-8-4-8 4V6a2 2 0 0 1 2-2Z"></path></svg><span>فهرست شخصی</span></button>
+      <button class="sidebar-link sidebar-action" type="button" data-preview-action="پیشنهادهای مطالعه" title="پیشنهادهای مطالعه"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"></path><circle cx="12" cy="12" r="4"></circle></svg><span>پیشنهادهای مطالعه</span></button>
     </nav>
 
     <div class="sidebar-history">

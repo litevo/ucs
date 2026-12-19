@@ -44,8 +44,17 @@
   <?php } ?>
   <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false">
     <?php if (!empty($header_info)) { ?><section class="toast toast-alert" role="alert"><div class="toast-message"><?php echo $header_info; ?></div></section><?php } ?>
-    <?php if (!empty($info)) { ?><section class="toast toast-info" role="status"><div class="toast-message"><?php echo $info; ?></div></section><?php } ?>
+    <?php if (!empty($toast_message)) {
+      $toast_severity = isset($toast_severity) && in_array($toast_severity, array('critical', 'error', 'warning', 'info'), true) ? $toast_severity : 'error';
+      $toast_class = $toast_severity === 'info' ? 'toast-info' : 'toast-alert';
+      $toast_role = $toast_severity === 'info' ? 'status' : 'alert';
+    ?>
+    <section class="toast <?php echo $toast_class; ?>" role="<?php echo $toast_role; ?>" data-severity="<?php echo $toast_severity; ?>">
+      <div class="toast-message"><?php echo htmlspecialchars($toast_message, ENT_QUOTES, 'UTF-8'); ?></div>
+    </section>
+    <?php } ?>
   </div>
+  <?php if (!empty($info)) { ?><div class="page-context"><?php echo $info; ?></div><?php } ?>
   <aside class="notification-dock" id="notification-dock">
     <section class="notification-panel" id="notification-panel" aria-labelledby="notification-title" hidden>
       <header class="notification-panel-header">
@@ -149,7 +158,16 @@
   var history = [];
   try {
     var stored = sessionStorage.getItem(historyKey);
-    if (stored) history = JSON.parse(stored) || [];
+    if (stored) {
+      var parsedHistory = JSON.parse(stored);
+      if (Array.isArray(parsedHistory)) {
+        history = parsedHistory.filter(function (item) {
+          return item && typeof item.text === 'string' &&
+            (item.type === 'alert' || item.type === 'info') &&
+            typeof item.time === 'string';
+        }).slice(0, 30);
+      }
+    }
   } catch (e) { history = []; }
 
   function saveHistory() {
@@ -170,7 +188,7 @@
         time.textContent = item.time;
         var body = document.createElement('div');
         body.className = 'notification-entry-body';
-        body.innerHTML = item.html;
+        body.textContent = item.text;
         entry.appendChild(time);
         entry.appendChild(body);
         historyList.appendChild(entry);
@@ -208,7 +226,7 @@
     var message = toast.querySelector('.toast-message');
     history.unshift({
       type: toast.classList.contains('toast-alert') ? 'alert' : 'info',
-      html: message ? message.innerHTML : toast.innerHTML,
+      text: message ? message.textContent : toast.textContent,
       time: new Date().toLocaleString()
     });
     history = history.slice(0, 30);

@@ -54,6 +54,13 @@ if (isset($_GET['inXML']) AND !empty($_GET['inXML'])) {
     // create detail object
     $detail = new detail($dbs, $detail_id);
     $detail->setListTemplate($detail_template);
+    if ($detail->getError()) {
+        $toast_message = __('The book details could not be loaded. Please try again later.');
+        $toast_severity = 'error';
+    } elseif (!$detail->hasRecord()) {
+        $toast_message = __('The requested book could not be found.');
+        $toast_severity = 'warning';
+    }
     // set the content for info box
     $info = '<strong>'.strtoupper(__('Record Detail')).'</strong><hr />';
     if (!defined('LIGHTWEIGHT_MODE')) {

@@ -159,12 +159,17 @@ class detail extends content_list
         $this->metadata .= '<meta name="Physical Description" content="'.$this->record_detail['collation'].'" />';
         $this->metadata .= '<meta name="Notes" content="'.strip_tags($this->record_detail['notes']).'" />';
 
-        // check image
-        if (!empty($this->record_detail['image'])) {
-            $this->record_detail['image'] = '<img src="./lib/phpthumb/phpThumb.php?src=../../images/docs/'.urlencode($this->record_detail['image']).'&w=200" border="0" />';
+        // Use the catalogue cover only when its file is actually present on disk.
+        $cover_name = !empty($this->record_detail['image'])
+            ? basename($this->record_detail['image'])
+            : '';
+        $cover_path = dirname(__FILE__).'/../images/docs/'.$cover_name;
+        if ($cover_name !== '' && is_file($cover_path) && is_readable($cover_path)) {
+            $cover_url = './lib/phpthumb/phpThumb.php?src=../../images/docs/'.rawurlencode($cover_name).'&w=200';
         } else {
-            $this->record_detail['image'] = '<img src="./'.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/image.png" border="0" />';
+            $cover_url = './'.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/image.png';
         }
+        $this->record_detail['image'] = '<img src="'.htmlspecialchars($cover_url, ENT_QUOTES, 'UTF-8').'" alt="'.htmlspecialchars($this->record_detail['title'], ENT_QUOTES, 'UTF-8').'" class="record-cover-image" />';
 
         // get the authors data
         $_biblio_authors_q = $this->obj_db->query('SELECT author_name FROM mst_author AS a'

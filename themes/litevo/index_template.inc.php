@@ -163,7 +163,8 @@
       if (Array.isArray(parsedHistory)) {
         history = parsedHistory.filter(function (item) {
           return item && typeof item.text === 'string' &&
-            (item.type === 'alert' || item.type === 'info') &&
+            (item.severity === 'critical' || item.severity === 'error' ||
+             item.severity === 'warning' || item.severity === 'info') &&
             typeof item.time === 'string';
         }).slice(0, 30);
       }
@@ -183,7 +184,7 @@
     } else {
       history.forEach(function (item) {
         var entry = document.createElement('article');
-        entry.className = 'notification-entry ' + (item.type === 'alert' ? 'notification-entry-alert' : '');
+        entry.className = 'notification-entry ' + (item.severity !== 'info' ? 'notification-entry-alert' : '');
         var time = document.createElement('time');
         time.textContent = item.time;
         var body = document.createElement('div');
@@ -225,7 +226,8 @@
   document.querySelectorAll('.toast').forEach(function (toast) {
     var message = toast.querySelector('.toast-message');
     history.unshift({
-      type: toast.classList.contains('toast-alert') ? 'alert' : 'info',
+      severity: toast.getAttribute('data-severity') ||
+        (toast.classList.contains('toast-alert') ? 'error' : 'info'),
       text: message ? message.textContent : toast.textContent,
       time: new Date().toLocaleString()
     });

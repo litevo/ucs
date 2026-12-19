@@ -1181,14 +1181,85 @@ body.modal-open { overflow: hidden; }
 }
 
 
-/* Page context (search summary and record navigation) is not a toast. */
+/* Page context: search summary and record navigation, styled separately from toasts. */
 .page-context {
-  margin: 0 0 18px;
-  padding: 14px 18px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  background: var(--surface);
-  color: var(--muted);
+  position: relative;
+  margin: 0 0 22px;
+  padding: 17px 20px;
+  border: 1px solid color-mix(in srgb, var(--primary) 18%, var(--border));
+  border-inline-start: 4px solid var(--primary);
+  border-radius: 14px;
+  background: linear-gradient(
+    115deg,
+    color-mix(in srgb, var(--primary) 7%, var(--surface)),
+    var(--surface) 72%
+  );
+  color: var(--text);
+  box-shadow: 0 5px 18px rgb(20 30 50 / 4%);
+  line-height: 1.75;
   overflow-wrap: anywhere;
 }
 .page-context:empty { display: none; }
+.page-context > div { margin: 0; }
+.page-context strong { color: var(--text); font-weight: 700; }
+.page-context cite {
+  color: var(--primary);
+  font-style: normal;
+  font-weight: 650;
+}
+.page-context > strong {
+  display: inline-block;
+  margin-bottom: 2px;
+  font-size: 15px;
+  letter-spacing: .01em;
+}
+.page-context hr {
+  height: 1px;
+  margin: 10px 0 14px;
+  border: 0;
+  background: var(--border);
+}
+.page-context a.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  margin: 3px 5px 3px 0;
+  padding: 7px 13px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+.page-context a.btn:hover {
+  border-color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 8%, var(--surface));
+  color: var(--primary);
+  transform: translateY(-1px);
+}
+.page-context a.btn-success {
+  border-color: color-mix(in srgb, #16865b 35%, var(--border));
+  color: #16865b;
+}
+.page-context a.btn-warning {
+  border-color: color-mix(in srgb, #b7791f 35%, var(--border));
+  color: #a66a13;
+}
+@media (max-width: 600px) {
+  .page-context {
+    margin-bottom: 16px;
+    padding: 13px 14px;
+    border-radius: 11px;
+    font-size: 14px;
+  }
+  .page-context a.btn {
+    min-height: 34px;
+    margin-inline-end: 4px;
+    padding: 6px 10px;
+  }
+}

@@ -43,12 +43,17 @@ if ($sysconf['index']['type'] == 'index') {
 }
 
 // create biblio list object
+$toast_message = '';
+$toast_severity = '';
 try {
     $biblio_list = new biblio_list($dbs, $sysconf['opac_result_num']);
 } catch (Exception $err) {
-    die($err->getMessage());
+    $biblio_list = null;
+    $toast_message = __('The catalog search service is temporarily unavailable.');
+    $toast_severity = 'critical';
 }
 
+if ($biblio_list) {
 $biblio_list->disable_item_data = true;
 
 if (isset($sysconf['enable_xml_detail']) && !$sysconf['enable_xml_detail']) {
@@ -145,5 +150,6 @@ if (isset($_GET['page']) AND $_GET['page'] > 1) {
 $info .= '<div>'.__('Query took').' <b>'.$biblio_list->query_time.'</b> '.__('second(s) to complete').'</div>'; //mfc
 if (isset($biblio_list) && isset($sysconf['enable_xml_result']) && $sysconf['enable_xml_result']) {
     $info .= '<div><a href="index.php?resultXML=true&'.$_SERVER['QUERY_STRING'].'" class="xmlResultLink btn btn-success" target="_blank" title="View Result in XML Format" style="clear: both;">XML Result</a></div>';
+}
 }
 }

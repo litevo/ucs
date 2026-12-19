@@ -43,12 +43,17 @@ if ($sysconf['index']['type'] == 'index') {
 }
 
 // create biblio list object
+$toast_message = '';
+$toast_severity = '';
 try {
     $biblio_list = new biblio_list($dbs, $sysconf['opac_result_num']);
 } catch (Exception $err) {
-    die($err->getMessage());
+    $biblio_list = null;
+    $toast_message = __('The catalog search service is temporarily unavailable.');
+    $toast_severity = 'critical';
 }
 
+if ($biblio_list) {
 $biblio_list->disable_item_data = true;
 
 if (isset($sysconf['enable_xml_detail']) && !$sysconf['enable_xml_detail']) {
@@ -87,15 +92,18 @@ if ($has_search) {
         $biblio_list->setSQLcriteria($keywords);
     }
 
-    // Search result info construction.
-    $info .= '<div style="clear: both;">'.__('Found  <strong>{biblio_list->num_rows}</strong> from your keywords').': <strong><cite>'.$keywords.'</cite></strong></div>';
+    // Search result context is rendered inline, not as a floating notification.
+    $escape_search_value = function ($value) {
+        return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
+    };
+    $info .= '<div style="clear: both;">'.__('Found  <strong>{biblio_list->num_rows}</strong> from your keywords').': <strong><cite>'.$escape_search_value($keywords).'</cite></strong></div>';
     if ($is_adv) {
-        if ($title) { $info .= 'Title : <strong><cite>'.$title.'</cite></strong>, '; }
-        if ($author) { $info .= 'Author : <strong><cite>'.$author.'</cite></strong>, '; }
-        if ($subject) { $info .= 'Subject : <strong><cite>'.$subject.'</cite></strong>, '; }
-        if ($isbn) { $info .= 'ISBN/ISSN : <strong><cite>'.$isbn.'</cite></strong>, '; }
-        if ($gmd) { $info .= 'GMD : <strong><cite>'.$gmd.'</cite></strong>, '; }
-        if ($node) { $info .= 'Location : <strong><cite>'.$node.'</cite></strong>, '; }
+        if ($title) { $info .= 'Title : <strong><cite>'.$escape_search_value($title).'</cite></strong>, '; }
+        if ($author) { $info .= 'Author : <strong><cite>'.$escape_search_value($author).'</cite></strong>, '; }
+        if ($subject) { $info .= 'Subject : <strong><cite>'.$escape_search_value($subject).'</cite></strong>, '; }
+        if ($isbn) { $info .= 'ISBN/ISSN : <strong><cite>'.$escape_search_value($isbn).'</cite></strong>, '; }
+        if ($gmd) { $info .= 'GMD : <strong><cite>'.$escape_search_value($gmd).'</cite></strong>, '; }
+        if ($node) { $info .= 'Location : <strong><cite>'.$escape_search_value($node).'</cite></strong>, '; }
         if (substr($info, -2) === ', ') {
             $info = substr($info, 0, -2);
         }
@@ -114,7 +122,11 @@ if ($has_search) {
         exit();
     } else {
         $result_output = $biblio_list->getDocumentList();
-        if ($biblio_list->num_rows > 0) {
+        if (!empty($biblio_list->query_error)) {
+            $toast_message = __('The catalog search could not be completed. Please try again later.');
+            $toast_severity = 'error';
+            echo '<div class="alert alert-danger" role="alert">'.__('The catalog search could not be completed.').'</div>';
+        } elseif ($biblio_list->num_rows > 0) {
             echo $result_output;
         } else {
             echo '<div class="alert alert-info" role="status">'.__('No results found. Please try a different search.').'</div>';
@@ -138,5 +150,6 @@ if (isset($_GET['page']) AND $_GET['page'] > 1) {
 $info .= '<div>'.__('Query took').' <b>'.$biblio_list->query_time.'</b> '.__('second(s) to complete').'</div>'; //mfc
 if (isset($biblio_list) && isset($sysconf['enable_xml_result']) && $sysconf['enable_xml_result']) {
     $info .= '<div><a href="index.php?resultXML=true&'.$_SERVER['QUERY_STRING'].'" class="xmlResultLink btn btn-success" target="_blank" title="View Result in XML Format" style="clear: both;">XML Result</a></div>';
+}
 }
 }

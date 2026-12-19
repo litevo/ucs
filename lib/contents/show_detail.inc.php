@@ -54,14 +54,15 @@ if (isset($_GET['inXML']) AND !empty($_GET['inXML'])) {
     // create detail object
     $detail = new detail($dbs, $detail_id);
     $detail->setListTemplate($detail_template);
-    // set the content for info box
-    $info = '<strong>'.strtoupper(__('Record Detail')).'</strong><hr />';
-    if (!defined('LIGHTWEIGHT_MODE')) {
-        $info .= '<a href="javascript: history.back();" class="btn btn-warning">'.__('Back To Previous').'</a> &nbsp;';
+    if ($detail->getError()) {
+        $toast_message = __('The book details could not be loaded. Please try again later.');
+        $toast_severity = 'error';
+    } elseif (!$detail->hasRecord()) {
+        $toast_message = __('The requested book could not be found.');
+        $toast_severity = 'warning';
     }
-    if (isset($sysconf['enable_xml_detail']) && $sysconf['enable_xml_detail'] && !defined('LIGHTWEIGHT_MODE')) {
-        $info .= '<a href="index.php?p=show_detail&inXML=true&id='.$detail_id.'" class="xmlDetailLink btn btn-success" target="_blank">XML Detail</a>';
-    }
+    // Record navigation and actions are part of the detail sidebar.
+    $info = '';
     // output the record detail
     echo $detail->showDetail();
     $page_title = $detail->record_title;

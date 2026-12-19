@@ -86,10 +86,27 @@ class detail extends content_list
      *
      * @return  void
      */
+    public function getError()
+    {
+        return $this->error;
+    }
+
+
+    /**
+     * Check whether the requested bibliographic record exists.
+     *
+     * @return boolean
+     */
+    public function hasRecord()
+    {
+        return !empty($this->record_detail);
+    }
+
+
     public function showDetail()
     {
-        if ($this->error) {
-            return '<div style="padding: 5px; margin: 3px; border: 1px dotted #FF0000; color: #FF0000;">Error Fetching data for record detail. Server return error message: '.$this->error.'</div>';
+        if ($this->error || !$this->record_detail) {
+            return '';
         } else {
             if ($this->output_format == 'html' AND !empty($this->list_template)) {
                 return parent::parseListTemplate($this->htmlOutput());
@@ -142,12 +159,17 @@ class detail extends content_list
         $this->metadata .= '<meta name="Physical Description" content="'.$this->record_detail['collation'].'" />';
         $this->metadata .= '<meta name="Notes" content="'.strip_tags($this->record_detail['notes']).'" />';
 
-        // check image
-        if (!empty($this->record_detail['image'])) {
-            $this->record_detail['image'] = '<img src="./lib/phpthumb/phpThumb.php?src=../../images/docs/'.urlencode($this->record_detail['image']).'&w=200" border="0" />';
+        // Use the catalogue cover only when its file is actually present on disk.
+        $cover_name = !empty($this->record_detail['image'])
+            ? basename($this->record_detail['image'])
+            : '';
+        $cover_path = dirname(__FILE__).'/../images/docs/'.$cover_name;
+        if ($cover_name !== '' && is_file($cover_path) && is_readable($cover_path)) {
+            $cover_url = './lib/phpthumb/phpThumb.php?src=../../images/docs/'.rawurlencode($cover_name).'&w=200';
         } else {
-            $this->record_detail['image'] = '<img src="./'.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/image.png" border="0" />';
+            $cover_url = './themes/default/images/image.png';
         }
+        $this->record_detail['image'] = '<img src="'.htmlspecialchars($cover_url, ENT_QUOTES, 'UTF-8').'" alt="'.htmlspecialchars($this->record_detail['title'], ENT_QUOTES, 'UTF-8').'" class="record-cover-image" />';
 
         // get the authors data
         $_biblio_authors_q = $this->obj_db->query('SELECT author_name FROM mst_author AS a'

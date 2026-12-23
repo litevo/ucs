@@ -43,6 +43,11 @@ if (!defined('INDEX_AUTH')) {
     define('INDEX_AUTH', '1');
 }
 
+// Resolve the language directory relative to this file.
+if (!defined('LANGUAGES_BASE_DIR')) {
+    define('LANGUAGES_BASE_DIR', __DIR__.DIRECTORY_SEPARATOR);
+}
+
 // set php-gettext library
 require LANGUAGES_BASE_DIR.'php-gettext'.DIRECTORY_SEPARATOR.'gettext.inc';
 

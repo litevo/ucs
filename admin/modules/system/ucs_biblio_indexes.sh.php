@@ -30,10 +30,10 @@ require SIMBIO_BASE_DIR.'/var/www/html/ucs/simbio2/simbio_DB/simbio_dbop.inc.php
 require MODULES_BASE_DIR.'/var/www/html/ucs/admin/modules/system/ucs_biblio_indexer.inc.php';
 
 if ($argc < 2) {
-    echo "Usage: \n";
-    echo $argv[0]." <option>\n";
-    echo "Where <option> can be one of: (reindex|empty|update)\n\n";
-    echo 'Index Information: '."\n";
+    echo __("Usage: ")."\n";
+    echo $argv[0]." ".__("<option>")."\n";
+    echo __("Where <option> can be one of: (reindex|empty|update)")."\n\n";
+    echo __("Index Information: ")."\n";
     // Index info
     $rec_bib_q = $dbs->query('SELECT COUNT(*) FROM biblio');
     $rec_bib_d = $rec_bib_q->fetch_row();
@@ -43,9 +43,9 @@ if ($argc < 2) {
     $idx_total = $idx_bib_d[0];
     $unidx_total = $bib_total - $idx_total;
 
-    echo 'Total data on biblio: ' . $bib_total . ' records.'."\n";
-    echo 'Total indexed data: ' . $idx_total . ' records.'."\n";
-    echo 'Unidexed data: ' . $unidx_total . ' records.'."\n";
+    echo sprintf(__('Total data on bibliography: %d records.'), $bib_total)."\n";
+    echo sprintf(__('Total indexed data: %d records.'), $idx_total)."\n";
+    echo sprintf(__('Unindexed data: %d records.'), $unidx_total)."\n";
     echo "\n";
     exit(0);
 }
@@ -68,7 +68,7 @@ if ($argv[1] == 'empty') {
 /* Update table */
 if ($argv[1] == 'update') {
 	set_time_limit(0);
-    echo "Updating index. Please wait...\n";
+    echo __("Updating index. Please wait...")."\n";
 	$indexer = new ucs_biblio_indexer($dbs, $is_verbose);
 	$indexer->updateFullIndex();
 	// message
@@ -85,7 +85,7 @@ if ($argv[1] == 'update') {
 /* re-create index table */
 if ($argv[1] == 'reindex') {
 	set_time_limit(0);
-    echo "Recreating index table. Please wait...\n";
+    echo __("Recreating index table. Please wait...")."\n";
 	$bib_sql = 'SELECT COUNT(*) FROM search_biblio';
 	$rec_bib_q = $dbs->query($bib_sql);
 	$rec_bib_d = $rec_bib_q->fetch_row();

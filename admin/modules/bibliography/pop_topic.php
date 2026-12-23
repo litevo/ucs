@@ -32,7 +32,7 @@ require SIMBIO_BASE_DIR.'simbio_GUI/form_maker/simbio_form_table.inc.php';
 require SIMBIO_BASE_DIR.'simbio_DB/simbio_dbop.inc.php';
 
 // page title
-$page_title = 'Subject List';
+$page_title = __('Subject List');
 // check for biblioID in url
 $biblioID = 0;
 if (isset($_GET['biblioID']) AND $_GET['biblioID']) {
@@ -141,8 +141,8 @@ if (isset($_POST['save']) AND (isset($_POST['topicID']) OR trim($_POST['search_s
     ?></select>
     <select name="level" style="width: 20%;">
     <?php
-    echo '<option value="1">Primary</option>';
-    echo '<option value="2">Additional</option>';
+    echo '<option value="1">'.__('Primary').'</option>';
+    echo '<option value="2">'.__('Additional').'</option>';
     ?>
     </select>
 </div>

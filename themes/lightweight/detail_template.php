@@ -78,7 +78,7 @@ ob_start(); /* <- DONT REMOVE THIS COMMAND */
 </tr>
 <tr>
 <td class="tblHead" style="width: 20%;" valign="top">&nbsp;</td>
-<td class="tblContent" style="width: 80%;" valign="top">Press &quot;Back&quot; Button on your browser to back to previous result</td>
+<td class="tblContent" style="width: 80%;" valign="top"><?php echo __('Press &quot;Back&quot; Button on your browser to back to previous result'); ?></td>
 </tr>
 </table>
 <?php

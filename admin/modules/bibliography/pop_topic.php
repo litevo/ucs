@@ -87,7 +87,7 @@ if (isset($_POST['save']) AND (isset($_POST['topicID']) OR trim($_POST['search_s
 
         if ($sql_op->insert('biblio_topic', $data)) {
             echo '<script type="text/javascript">';
-            echo 'alert(\'Topic succesfully updated!\');';
+            echo 'alert('.json_encode(__('Topic successfully updated!'), JSON_UNESCAPED_UNICODE).');';
             echo 'opener.setIframeContent(\'topicIframe\', \''.MODULES_WEB_ROOT_DIR.'bibliography/iframe_topic.php?biblioID='.$data['biblio_id'].'\');';
             echo '</script>';
         } else {

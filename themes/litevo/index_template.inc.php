@@ -79,7 +79,7 @@
         <form class="atria-search-form" action="index.php" method="get" data-recent-search>
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
           <input type="search" name="keywords" placeholder="<?php echo htmlspecialchars(__('عنوان کتاب، نویسنده، موضوع یا کلیدواژه...'), ENT_QUOTES, 'UTF-8'); ?>" aria-label="<?php echo htmlspecialchars(__('عبارت جستجو'), ENT_QUOTES, 'UTF-8'); ?>">
-          <button type="submit" name="search" value="Search">جستجو <span>↵</span></button>
+          <button type="submit" name="search" value="Search"><?php echo __('جستجو'); ?> <span>↵</span></button>
         </form>
         <button class="welcome-advanced" type="button" id="welcome-advanced"><?php echo __('جستجوی پیشرفته'); ?></button>
         <div class="welcome-suggestions"><span><?php echo __('پیشنهاد:'); ?></span><button type="button" data-fill-search="<?php echo htmlspecialchars(__('ادبیات فارسی'), ENT_QUOTES, 'UTF-8'); ?>"><?php echo __('ادبیات فارسی'); ?></button><button type="button" data-fill-search="<?php echo htmlspecialchars(__('هوش مصنوعی'), ENT_QUOTES, 'UTF-8'); ?>"><?php echo __('هوش مصنوعی'); ?></button><button type="button" data-fill-search="<?php echo htmlspecialchars(__('تاریخ ایران'), ENT_QUOTES, 'UTF-8'); ?>"><?php echo __('تاریخ ایران'); ?></button></div>
@@ -106,7 +106,7 @@
       </section>
       <footer class="atria-footer">
         <span><?php echo htmlspecialchars($sysconf['page_footer'], ENT_QUOTES, 'UTF-8'); ?></span>
-        <form name="langSelect" action="index.php" method="get"><label for="select-lang">زبان</label><select id="select-lang" name="select_lang" onchange="this.form.submit()"><?php echo $language_select; ?></select></form>
+        <form name="langSelect" action="index.php" method="get"><label for="select-lang"><?php echo __('زبان'); ?></label><select id="select-lang" name="select_lang" onchange="this.form.submit()"><?php echo $language_select; ?></select></form>
       </footer>
     </main>
   </div>

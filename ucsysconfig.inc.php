@@ -160,6 +160,14 @@ if (utility::isMobileBrowser()) { define('LIGHTWEIGHT_MODE', 1); }
 // load settings from database
 utility::loadSettings($dbs);
 
+// synchronize the public template with the theme selected in the database
+// (the database setting is loaded after the initial template defaults above).
+if (!empty($sysconf['themes'])) {
+    $sysconf['template']['theme'] = $sysconf['themes'];
+    $sysconf['template']['theme_folder'] = UCS_BASE_URL.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'];
+    $sysconf['template']['css'] = UCS_BASE_URL.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/style.css';
+}
+
 // check for user language selection if we are not in admin areas
 if (stripos($_SERVER['PHP_SELF'], '/admin') === false) {
     if (isset($_GET['select_lang'])) {

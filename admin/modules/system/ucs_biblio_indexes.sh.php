@@ -76,7 +76,7 @@ if ($argv[1] == 'update') {
     $finish_sec = $indexer->indexing_time%60;
 	$message = sprintf(__('%d records (from total of %d) re-indexed. Finished in %d minutes %d second(s)'), $indexer->indexed, $indexer->total_records, $finish_minutes, $finish_sec);
 	if ($indexer->failed) {
-		$message = 	sprintf('%d index records failed to indexed. The IDs are: %s', count($indexer->failed), implode(', ', $indexer->failed));
+		$message = sprintf(__('%d index records failed to indexed. The IDs are: %s'), count($indexer->failed), implode(', ', $indexer->failed));
 	}
 	echo $message."\n";
     exit(0);
@@ -99,9 +99,9 @@ if ($argv[1] == 'reindex') {
 		// message
         $finish_minutes = $indexer->indexing_time/60;
         $finish_sec = $indexer->indexing_time%60;
-		$message = sprintf('%d records (from total of %d) re-indexed. Finished in %d minutes %d second(s)', $indexer->indexed, $indexer->total_records, $finish_minutes, $finish_sec);
+		$message = sprintf(__('%d records (from total of %d) re-indexed. Finished in %d minutes %d second(s)'), $indexer->indexed, $indexer->total_records, $finish_minutes, $finish_sec);
 		if ($indexer->failed) {
-			$message = 	sprintf('%d index records failed to indexed. The IDs are: %s', count($indexer->failed), implode(', ', $indexer->failed));
+		$message = sprintf(__('%d index records failed to indexed. The IDs are: %s'), count($indexer->failed), implode(', ', $indexer->failed));
 		}
 		echo $message."\n";
         exit(0);

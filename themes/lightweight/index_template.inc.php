@@ -20,7 +20,7 @@
 <a class="menu" href="index.php"><?php echo __('Home'); ?></a>&nbsp;&nbsp;
 <a class="menu" href="index.php?p=libinfo"><?php echo __('Library Information'); ?></a>&nbsp;&nbsp;
 <a class="menu" href="index.php?p=help"><?php echo __('Help on Search'); ?></a>&nbsp;&nbsp;
-<a class="menu" href="m/index.php?fullsite=1">Full Site</a>
+<a class="menu" href="m/index.php?fullsite=1"><?php echo __('Full Site'); ?></a>
 </td>
 </tr>
 <!-- header end -->
@@ -42,7 +42,7 @@
         <td width="40%" align="right">
             <form name="langSelect" action="index.php" method="get">
             <select name="select_lang"><?php echo $language_select; ?></select>
-            <input type="submit" name="changeLang" value="Change Language" />
+            <input type="submit" name="changeLang" value="<?php echo htmlspecialchars(__('Change Language'), ENT_QUOTES, 'UTF-8'); ?>" />
             </form>
         </td>
     </tr>

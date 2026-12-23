@@ -111,7 +111,7 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
       <a href="<?php echo MODULES_WEB_ROOT_DIR; ?>system/biblio_indexes.php?action=detail&detail=update" class="headerText2"><?php echo __('Update Index'); ?></a>
 	  </div>
 	</div>
-	<div class="infoBox">Bibliographic Index will speed up UCS catalog search</div>
+	<div class="infoBox"><?php echo __('Bibliographic Index will speed up UCS catalog search'); ?></div>
 </div>
 </fieldset>
 <?php
@@ -125,8 +125,8 @@ $idx_bib_d = $idx_bib_q->fetch_row();
 $idx_total = $idx_bib_d[0];
 $unidx_total = $bib_total - $idx_total;
 
-echo '<div>Total data on biblio: ' . $bib_total . ' records.</div>';
-echo '<div>Total indexed data: ' . $idx_total . ' records.</div>';
-echo '<div>Unidexed data: ' . $unidx_total . ' records.</div>';
+echo '<div>'.sprintf(__('Total data on bibliography: %d records.'), $bib_total).'</div>';
+echo '<div>'.sprintf(__('Total indexed data: %d records.'), $idx_total).'</div>';
+echo '<div>'.sprintf(__('Unindexed data: %d records.'), $unidx_total).'</div>';
 echo '</div>';
 }

@@ -64,7 +64,7 @@ if (isset($_GET['removesess'])) {
     $idx = $_GET['removesess'];
     unset($_SESSION['biblioTopic'][$idx]);
     echo '<script type="text/javascript">';
-    echo 'alert(\'Topic removed!\');';
+    echo 'alert('.json_encode(__('Topic removed!'), JSON_UNESCAPED_UNICODE).');';
     echo 'location.href = \'iframe_topic.php\';';
     echo '</script>';
 }
@@ -75,7 +75,7 @@ if (isset($_POST['remove'])) {
     $sql_op = new simbio_dbop($dbs);
     $sql_op->delete('biblio_topic', 'topic_id='.$id.' AND biblio_id='.$bid);
     echo '<script type="text/javascript">';
-    echo 'alert(\'Topic succesfully removed!\');';
+    echo 'alert('.json_encode(__('Topic successfully removed!'), JSON_UNESCAPED_UNICODE).');';
     echo 'location.href = \'iframe_topic.php?biblioID='.$bid.'\';';
     echo '</script>';
 }

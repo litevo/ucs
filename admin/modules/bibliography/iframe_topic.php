@@ -30,11 +30,11 @@ require UCS_BASE_DIR.'admin/default/session.inc.php';
 require SIMBIO_BASE_DIR.'simbio_GUI/table/simbio_table.inc.php';
 require SIMBIO_BASE_DIR.'simbio_DB/simbio_dbop.inc.php';
 
-$sysconf['subject_level'][1] = 'Primary';
-$sysconf['subject_level'][2] = 'Additional';
+$sysconf['subject_level'][1] = __('Primary');
+$sysconf['subject_level'][2] = __('Additional');
 
 // page title
-$page_title = 'Topic List';
+$page_title = __('Topic List');
 // get id from url
 $biblioID = 0;
 if (isset($_GET['biblioID']) AND !empty($_GET['biblioID'])) {
@@ -97,7 +97,7 @@ if ($biblioID) {
 
         // remove link
         $remove_link = '<a href="#" onclick="confirmProcess('.$biblioID.', '.$biblio_topic_d['topic_id'].')"
-            style="color: #FF0000; text-decoration: underline;">Delete</a>';
+            style="color: #FF0000; text-decoration: underline;">'.__('Delete').'</a>';
         $topic = $biblio_topic_d['topic'];
 
         $table->appendTableRow(array($remove_link, $topic, $sysconf['subject_level'][$biblio_topic_d['level']]));
@@ -121,7 +121,7 @@ if ($biblioID) {
         foreach ($_SESSION['biblioTopic'] as $biblio_session) {
             // remove link
             $remove_link = '<a href="iframe_topic.php?removesess='.$biblio_session[0].'"
-                style="color: #000000; text-decoration: underline;">Remove</a>';
+                style="color: #000000; text-decoration: underline;">'.__('Remove').'</a>';
 
             if ($biblio_session) {
                 $topic_q = $dbs->query("SELECT topic FROM mst_topic WHERE topic_id=".$biblio_session[0]);

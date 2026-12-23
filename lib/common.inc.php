@@ -39,7 +39,7 @@ $gmd_list = ob_get_clean();
 
 /* Language selection list */
 ob_start();
-require_once(INC_DIR.'localisation.php');
+require_once(LIB_DIR.'lang'.DSEP.'localisation.php');
 foreach ($available_languages AS $lang_index) {
     $selected = null;
     $lang_code = $lang_index[0];
@@ -60,7 +60,7 @@ $ajaxDD = new simbio_fe_AJAX_select();
 $ajaxDD->element_name = 'author';
 $ajaxDD->element_css_class = 'ajaxInputField';
 $ajaxDD->additional_params = 'type=author';
-$ajaxDD->handler_URL = UCS_WEB_ROOT_DIR.'includes/contents/advsearch_AJAX_response.php';
+$ajaxDD->handler_URL = UCS_WEB_ROOT_DIR.'lib/contents/advsearch_AJAX_response.php';
 echo $ajaxDD->out();
 $advsearch_author = ob_get_clean();
 
@@ -72,7 +72,7 @@ $ajaxDD = new simbio_fe_AJAX_select();
 $ajaxDD->element_name = 'subject';
 $ajaxDD->element_css_class = 'ajaxInputField';
 $ajaxDD->additional_params = 'type=topic';
-$ajaxDD->handler_URL = UCS_WEB_ROOT_DIR.'includes/contents/advsearch_AJAX_response.php';
+$ajaxDD->handler_URL = UCS_WEB_ROOT_DIR.'lib/contents/advsearch_AJAX_response.php';
 echo $ajaxDD->out();
 $advsearch_topic = ob_get_clean();
 ?>

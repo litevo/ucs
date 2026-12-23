@@ -131,7 +131,7 @@ foreach ($dir_tree as $dir) {
 $form->addSelectList('template', __('OPAC Template'), $tpl_options, $sysconf['themes']);
 
 // application language
-require_once(INC_DIR.'localisation.php');
+require_once(LIB_DIR.'lang'.DSEP.'localisation.php');
 $form->addSelectList('default_lang', __('Default App. Language'), $available_languages, $sysconf['default_lang']);
 
 // opac result list number

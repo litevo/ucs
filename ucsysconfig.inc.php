@@ -63,7 +63,7 @@ define('ADMIN_THEMES_BASE_DIR', UCS_BASE_DIR.'admin'.DSEP.'admin_themes'.DSEP);
 define('LIB_DIR', UCS_BASE_DIR.'lib'.DSEP);
 
 // ucs includes base dir
-define('INC_DIR', UCS_BASE_DIR.'includes'.DSEP);
+define('INC_DIR', LIB_DIR);
 
 // images base dir
 define('IMAGES_BASE_DIR', UCS_BASE_DIR.'images'.DSEP);
@@ -152,7 +152,7 @@ require SIMBIO_BASE_DIR.'simbio_UTILS'.DIRECTORY_SEPARATOR.'simbio_security.inc.
 // includes gettext
 require LIB_DIR.'lang'.DSEP.'php-gettext'.DSEP.'gettext.inc';
 // Apply language settings
-require INC_DIR.'localisation.php';
+require LIB_DIR.'lang'.DSEP.'localisation.php';
 
 // check if we are in mobile browser mode
 if (utility::isMobileBrowser()) { define('LIGHTWEIGHT_MODE', 1); }

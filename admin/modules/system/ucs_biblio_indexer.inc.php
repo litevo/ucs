@@ -102,7 +102,7 @@ class ucs_biblio_indexer
 			$rb_id = $rec_bib->fetch_assoc();
 		}
 
-		if ($this->verbose) { echo __('Indexing: ').$rb_id['title'].'...'; }
+        if ($this->verbose) { echo __('Indexing: ').$rb_id['title'].'...'; }
 		$data['biblio_id'] = $int_biblio_id;
 
 		/* GMD , Title, Year  */
@@ -174,10 +174,10 @@ class ucs_biblio_indexer
 
 		/*  Insert all variable  */
 		if ($sql_op->insert('search_biblio', $data)) {
-			if ($this->verbose) { echo " indexed\n"; }
+            if ($this->verbose) { echo ' '.__('indexed')."\n"; }
 			$this->indexed++;
 		} else {
-			if ($this->verbose) { echo " FAILED! (Error: '.$sql_op->error.')\n"; }
+            if ($this->verbose) { echo ' '.__('FAILED! (Error: ').$sql_op->error.")\n"; }
 			$this->failed[] = $int_biblio_id;
 			// line below is for debugging purpose only
 			echo '<div>'.$sql_op->error.'</div>';

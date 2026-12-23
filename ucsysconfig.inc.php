@@ -168,6 +168,14 @@ if (!empty($sysconf['themes'])) {
     $sysconf['template']['css'] = UCS_BASE_URL.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/style.css';
 }
 
+// synchronize server identity with the settings loaded from the database
+if (isset($sysconf['library_name'])) {
+    $sysconf['server']['name'] = $sysconf['library_name'];
+}
+if (isset($sysconf['library_subname'])) {
+    $sysconf['server']['subname'] = $sysconf['library_subname'];
+}
+
 // check for user language selection if we are not in admin areas
 if (stripos($_SERVER['PHP_SELF'], '/admin') === false) {
     if (isset($_GET['select_lang'])) {

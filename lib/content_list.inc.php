@@ -94,7 +94,7 @@ class content_list
     protected function parseListTemplate($array_associative_data)
     {
         if (!$this->list_template) {
-            echo 'There is no template for content list yet';
+            echo __('There is no template for content list yet');
             return;
         }
 

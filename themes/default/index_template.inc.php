@@ -56,7 +56,7 @@
           </div><!--/.nav-collapse -->
 					<form class="navbar-form pull-right" name="simpleSearch" action="index.php" method="get">
 					<input type="hidden" name="search" value="Search">
-					<input type="text" name="keywords" class="search-query" placeholder="Search">
+					<input type="text" name="keywords" class="search-query" placeholder="<?php echo htmlspecialchars(__('Search'), ENT_QUOTES, 'UTF-8'); ?>">
           <select name="node" class="select">
             <?php echo $location_list; ?>
           </select>

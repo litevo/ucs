@@ -149,9 +149,7 @@ $sysconf['library_subname'] = 'SLiMS';
 require LIB_DIR.'utility.inc.php';
 // simbio security class
 require SIMBIO_BASE_DIR.'simbio_UTILS'.DIRECTORY_SEPARATOR.'simbio_security.inc.php';
-// includes gettext
-require LIB_DIR.'lang'.DSEP.'php-gettext'.DSEP.'gettext.inc';
-// Apply language settings
+// Apply language settings (loads php-gettext exactly once)
 require LIB_DIR.'lang'.DSEP.'localisation.php';
 
 // check if we are in mobile browser mode

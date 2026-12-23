@@ -57,9 +57,9 @@ if ($argv[1] == 'empty') {
 	$indexer = new ucs_biblio_indexer($dbs);
 	$empty = $indexer->emptyingIndex();
 	if ($empty) {
-		$message = 'Index table truncated!';
+		$message = __('Index table truncated!');
 	} else {
-		$message = 'Index table FAILED to truncated, probably because of database query error!';
+		$message = __('Index table FAILED to truncated, probably because of database query error!');
 	}
 	echo $message."\n";
 	exit(0);
@@ -74,7 +74,7 @@ if ($argv[1] == 'update') {
 	// message
     $finish_minutes = $indexer->indexing_time/60;
     $finish_sec = $indexer->indexing_time%60;
-	$message = sprintf('%d records (from total of %d) re-indexed. Finished in %d minutes %d second(s)', $indexer->indexed, $indexer->total_records, $finish_minutes, $finish_sec);
+	$message = sprintf(__('%d records (from total of %d) re-indexed. Finished in %d minutes %d second(s)'), $indexer->indexed, $indexer->total_records, $finish_minutes, $finish_sec);
 	if ($indexer->failed) {
 		$message = 	sprintf('%d index records failed to indexed. The IDs are: %s', count($indexer->failed), implode(', ', $indexer->failed));
 	}
@@ -90,7 +90,7 @@ if ($argv[1] == 'reindex') {
 	$rec_bib_q = $dbs->query($bib_sql);
 	$rec_bib_d = $rec_bib_q->fetch_row();
 	if ($rec_bib_d[0] > 0) {
-		$message = 'Please empty the Index first before re-creating the Index';
+		$message = __('Please empty the Index first before re-creating the Index');
 		echo $message."\n";
         exit(6);
 	} else {

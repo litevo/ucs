@@ -102,7 +102,7 @@ class ucs_biblio_indexer
 			$rb_id = $rec_bib->fetch_assoc();
 		}
 
-		if ($this->verbose) { echo 'Indexing: '.$rb_id['title'].'...'; }
+		if ($this->verbose) { echo __('Indexing: ').$rb_id['title'].'...'; }
 		$data['biblio_id'] = $int_biblio_id;
 
 		/* GMD , Title, Year  */

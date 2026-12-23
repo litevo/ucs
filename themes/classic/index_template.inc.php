@@ -69,9 +69,9 @@
         <!-- advanced search end -->
 
         <!-- license -->
-            <div class="block-header">License</div>
+            <div class="block-header"><?php echo __('License'); ?></div>
             <p>
-            This Software is Released Under <a href="http://www.gnu.org/copyleft/gpl.html" title="GNU GPL License" target="_blank">GNU GPL License</a>
+            <?php echo __('This Software is Released Under'); ?> <a href="http://www.gnu.org/copyleft/gpl.html" title="<?php echo htmlspecialchars(__('GNU GPL License'), ENT_QUOTES, 'UTF-8'); ?>" target="_blank"><?php echo __('GNU GPL License'); ?></a>
             Version 3.
             </p>
         <!-- license end -->

@@ -2220,355 +2220,355 @@ msgstr ""
 #: themes/litevo-rtl/index_template.inc.php:13
 #: themes/litevo/index_template.inc.php:13
 msgid "Skip to main content"
-msgstr ""
+msgstr "انتقال به محتوای اصلی"
 
 #: themes/litevo-rtl/index_template.inc.php:16
 #: themes/litevo/index_template.inc.php:16
 msgid "Main navigation"
-msgstr ""
+msgstr "ناوبری اصلی"
 
 #: themes/litevo-rtl/index_template.inc.php:20
 #: themes/litevo/index_template.inc.php:20
 msgid "Smart Library Workspace"
-msgstr ""
+msgstr "محیط کار هوشمند کتابخانه"
 
 #: themes/litevo-rtl/index_template.inc.php:22
 #: themes/litevo/index_template.inc.php:22
 msgid "Collapse sidebar"
-msgstr ""
+msgstr "جمع‌کردن نوار کناری"
 
 #: themes/litevo-rtl/index_template.inc.php:25
 #: themes/litevo-rtl/index_template.inc.php:26
 #: themes/litevo/index_template.inc.php:25 themes/litevo/index_template.inc.php:26
 msgid "New search"
-msgstr ""
+msgstr "جستجوی جدید"
 
 #: themes/litevo-rtl/index_template.inc.php:29
 #: themes/litevo/index_template.inc.php:29
 msgid "Library menu"
-msgstr ""
+msgstr "منوی کتابخانه"
 
 #: themes/litevo-rtl/index_template.inc.php:30
 #: themes/litevo/index_template.inc.php:30
 msgid "Library"
-msgstr ""
+msgstr "کتابخانه"
 
 #: themes/litevo-rtl/index_template.inc.php:32
 #: themes/litevo/index_template.inc.php:32
 msgid "About the library"
-msgstr ""
+msgstr "درباره کتابخانه"
 
 #: themes/litevo-rtl/index_template.inc.php:33
 #: themes/litevo/index_template.inc.php:33
 msgid "Search help"
-msgstr ""
+msgstr "راهنمای جستجو"
 
 #: themes/litevo-rtl/index_template.inc.php:35
 #: themes/litevo/index_template.inc.php:35
 msgid "My list"
-msgstr ""
+msgstr "فهرست من"
 
 #: themes/litevo-rtl/index_template.inc.php:36
 #: themes/litevo/index_template.inc.php:36
 msgid "Reading recommendations"
-msgstr ""
+msgstr "پیشنهادهای مطالعه"
 
 #: themes/litevo-rtl/index_template.inc.php:40
 #: themes/litevo/index_template.inc.php:40
 msgid "Recent searches"
-msgstr ""
+msgstr "جستجوهای اخیر"
 
 #: themes/litevo-rtl/index_template.inc.php:40
 #: themes/litevo/index_template.inc.php:40
 msgid "Clear history"
-msgstr ""
+msgstr "پاک‌کردن تاریخچه"
 
 #: themes/litevo-rtl/index_template.inc.php:41
 #: themes/litevo-rtl/index_template.inc.php:210
 #: themes/litevo/index_template.inc.php:41
 #: themes/litevo/index_template.inc.php:210
 msgid "Your searches will appear here."
-msgstr ""
+msgstr "جستجوهای شما اینجا نمایش داده می‌شوند."
 
 #: themes/litevo-rtl/index_template.inc.php:45
 #: themes/litevo/index_template.inc.php:45
 msgid "Sign in to save books and create a personal list."
-msgstr ""
+msgstr "برای ذخیره کتاب‌ها و ساخت فهرست شخصی وارد شوید."
 
 #: themes/litevo-rtl/index_template.inc.php:46
 #: themes/litevo/index_template.inc.php:46
 msgid "User sign in"
-msgstr ""
+msgstr "ورود کاربر"
 
 #: themes/litevo-rtl/index_template.inc.php:46
 #: themes/litevo/index_template.inc.php:46
 msgid "Sign in"
-msgstr ""
+msgstr "ورود"
 
 #: themes/litevo-rtl/index_template.inc.php:47
 #: themes/litevo/index_template.inc.php:47
 msgid "User registration"
-msgstr ""
+msgstr "ثبت‌نام کاربر"
 
 #: themes/litevo-rtl/index_template.inc.php:47
 #: themes/litevo/index_template.inc.php:47
 msgid "Register"
-msgstr ""
+msgstr "ثبت‌نام"
 
 #: themes/litevo-rtl/index_template.inc.php:47
 #: themes/litevo/index_template.inc.php:47
 msgid "Create an account"
-msgstr ""
+msgstr "ایجاد حساب کاربری"
 
 #: themes/litevo-rtl/index_template.inc.php:48
 #: themes/litevo/index_template.inc.php:48
 msgid "Preview version"
-msgstr ""
+msgstr "نسخه آزمایشی"
 
 #: themes/litevo-rtl/index_template.inc.php:55
 #: themes/litevo/index_template.inc.php:55
 msgid "Open menu"
-msgstr ""
+msgstr "بازکردن منو"
 
 #: themes/litevo-rtl/index_template.inc.php:60
 #: themes/litevo/index_template.inc.php:60
 msgid "XML export"
-msgstr ""
+msgstr "خروجی XML"
 
 #: themes/litevo-rtl/index_template.inc.php:63
 #: themes/litevo/index_template.inc.php:63
 msgid "XML details"
-msgstr ""
+msgstr "جزئیات XML"
 
 #: themes/litevo-rtl/index_template.inc.php:65
 #: themes/litevo/index_template.inc.php:65
 msgid "Share"
-msgstr ""
+msgstr "اشتراک‌گذاری"
 
 #: themes/litevo-rtl/index_template.inc.php:66
 #: themes/litevo/index_template.inc.php:66
 msgid "Print page"
-msgstr ""
+msgstr "چاپ صفحه"
 
 #: themes/litevo-rtl/index_template.inc.php:66
 #: themes/litevo/index_template.inc.php:66
 msgid "Print"
-msgstr ""
+msgstr "چاپ"
 
 #: themes/litevo-rtl/index_template.inc.php:67
 #: themes/litevo/index_template.inc.php:67
 msgid "Change color theme"
-msgstr ""
+msgstr "تغییر پوسته رنگی"
 
 #: themes/litevo-rtl/index_template.inc.php:67
 #: themes/litevo/index_template.inc.php:67
 msgid "Toggle light/dark mode"
-msgstr ""
+msgstr "تغییر حالت روشن/تیره"
 
 #: themes/litevo-rtl/index_template.inc.php:76
 #: themes/litevo/index_template.inc.php:76
 msgid "Welcome to the library"
-msgstr ""
+msgstr "به کتابخانه خوش آمدید"
 
 #: themes/litevo-rtl/index_template.inc.php:77
 #: themes/litevo/index_template.inc.php:77
 msgid "What are you looking for today?"
-msgstr ""
+msgstr "امروز دنبال چه چیزی هستید؟"
 
 #: themes/litevo-rtl/index_template.inc.php:78
 #: themes/litevo/index_template.inc.php:78
 msgid "Search library resources and find the book you are looking for."
-msgstr ""
+msgstr "منابع کتابخانه را جستجو کنید و کتاب موردنظرتان را بیابید."
 
 #: themes/litevo-rtl/index_template.inc.php:81
 #: themes/litevo/index_template.inc.php:81
 msgid "Book title, author, subject, or keyword..."
-msgstr ""
+msgstr "عنوان کتاب، نویسنده، موضوع یا کلیدواژه..."
 
 #: themes/litevo-rtl/index_template.inc.php:81
 #: themes/litevo/index_template.inc.php:81
 msgid "Search query"
-msgstr ""
+msgstr "عبارت جستجو"
 
 #: themes/litevo-rtl/index_template.inc.php:85
 #: themes/litevo/index_template.inc.php:85
 msgid "Suggestions:"
-msgstr ""
+msgstr "پیشنهادها:"
 
 #: themes/litevo-rtl/index_template.inc.php:85
 #: themes/litevo/index_template.inc.php:85
 msgid "Persian literature"
-msgstr ""
+msgstr "ادبیات فارسی"
 
 #: themes/litevo-rtl/index_template.inc.php:85
 #: themes/litevo/index_template.inc.php:85
 msgid "Artificial intelligence"
-msgstr ""
+msgstr "هوش مصنوعی"
 
 #: themes/litevo-rtl/index_template.inc.php:85
 #: themes/litevo/index_template.inc.php:85
 msgid "Iranian history"
-msgstr ""
+msgstr "تاریخ ایران"
 
 #: themes/litevo-rtl/index_template.inc.php:104
 #: themes/litevo/index_template.inc.php:104
 msgid "Library content"
-msgstr ""
+msgstr "محتوای کتابخانه"
 
 #: themes/litevo-rtl/index_template.inc.php:116
 #: themes/litevo-rtl/index_template.inc.php:118
 #: themes/litevo/index_template.inc.php:116
 #: themes/litevo/index_template.inc.php:118
 msgid "Close"
-msgstr ""
+msgstr "بستن"
 
 #: themes/litevo-rtl/index_template.inc.php:118
 #: themes/litevo/index_template.inc.php:118
 msgid "Refine your search"
-msgstr ""
+msgstr "محدودکردن نتایج جستجو"
 
 #: themes/litevo-rtl/index_template.inc.php:120
 #: themes/litevo/index_template.inc.php:120
 msgid "Book title"
-msgstr ""
+msgstr "عنوان کتاب"
 
 #: themes/litevo-rtl/index_template.inc.php:123
 #: themes/litevo/index_template.inc.php:123
 msgid "ISBN / ISSN"
-msgstr ""
+msgstr "شابک / شاپا"
 
 #: themes/litevo-rtl/index_template.inc.php:124
 #: themes/litevo/index_template.inc.php:124
 msgid "Document type"
-msgstr ""
+msgstr "نوع مدرک"
 
 #: themes/litevo-rtl/index_template.inc.php:125
 #: themes/litevo/index_template.inc.php:125
 msgid "Holding location"
-msgstr ""
+msgstr "محل نگهداری"
 
 #: themes/litevo-rtl/index_template.inc.php:126
 #: themes/litevo/index_template.inc.php:126
 msgid "Search resources"
-msgstr ""
+msgstr "جستجوی منابع"
 
 #: themes/litevo-rtl/index_template.inc.php:191
 #: themes/litevo/index_template.inc.php:191
 msgid "The “"
-msgstr ""
+msgstr "«"
 
 #: themes/litevo-rtl/index_template.inc.php:191
 #: themes/litevo/index_template.inc.php:191
 msgid "” feature will be available in a future version."
-msgstr ""
+msgstr "» در نسخه آینده در دسترس خواهد بود."
 
 #: themes/litevo-rtl/index_template.inc.php:195
 #: themes/litevo/index_template.inc.php:195
 msgid "View this page in the library catalog"
-msgstr ""
+msgstr "مشاهده این صفحه در فهرست کتابخانه"
 
 #: themes/litevo-rtl/index_template.inc.php:197
 #: themes/litevo/index_template.inc.php:197
 msgid "Page link copied."
-msgstr ""
+msgstr "پیوند صفحه کپی شد."
 
 #: themes/litevo-rtl/index_template.inc.php:197
 #: themes/litevo/index_template.inc.php:197
 msgid "Automatic copying is unavailable."
-msgstr ""
+msgstr "امکان کپی خودکار وجود ندارد."
 
 #: themes/litevo-rtl/index_template.inc.php:198
 #: themes/litevo/index_template.inc.php:198
 msgid "Page link: "
-msgstr ""
+msgstr "پیوند صفحه: "
 
 #: themes/litevo-rtl/index_template.inc.php:230
 #: themes/litevo/index_template.inc.php:230
 msgid "Search history cleared."
-msgstr ""
+msgstr "تاریخچه جستجو پاک شد."
 
 #: themes/litevo-rtl/index_template.inc.php:244
 #: themes/litevo/index_template.inc.php:244
 msgid "Close message"
-msgstr ""
+msgstr "بستن پیام"
 
 #: themes/litevo-rtl/login_template.inc.php:10
 #: themes/litevo/login_template.inc.php:10
 msgid "Toggle color theme"
-msgstr ""
+msgstr "تغییر پوسته رنگی"
 
 #: ucsysconfig.inc.php:262
 msgid "Personal Name"
-msgstr ""
+msgstr "نام شخص"
 
 #: ucsysconfig.inc.php:263
 msgid "Organizational Body"
-msgstr ""
+msgstr "نهاد سازمانی"
 
 #: ucsysconfig.inc.php:264
 msgid "Conference"
-msgstr ""
+msgstr "همایش"
 
 #: ucsysconfig.inc.php:267
 msgid "Topic"
-msgstr ""
+msgstr "موضوع"
 
 #: ucsysconfig.inc.php:268
 msgid "Geographic"
-msgstr ""
+msgstr "جغرافیایی"
 
 #: ucsysconfig.inc.php:269
 msgid "Name"
-msgstr ""
+msgstr "نام"
 
 #: ucsysconfig.inc.php:270
 msgid "Temporal"
-msgstr ""
+msgstr "زمانی"
 
 #: ucsysconfig.inc.php:271
 msgid "Genre"
-msgstr ""
+msgstr "گونه"
 
 #: ucsysconfig.inc.php:272
 msgid "Occupation"
-msgstr ""
+msgstr "شغل"
 
 #: ucsysconfig.inc.php:275
 msgid "Primary Author"
-msgstr ""
+msgstr "نویسنده اصلی"
 
 #: ucsysconfig.inc.php:276
 msgid "Additional Author"
-msgstr ""
+msgstr "نویسنده همکار"
 
 #: ucsysconfig.inc.php:277
 msgid "Editor"
-msgstr ""
+msgstr "ویراستار"
 
 #: ucsysconfig.inc.php:278
 msgid "Translator"
-msgstr ""
+msgstr "مترجم"
 
 #: ucsysconfig.inc.php:279
 msgid "Director"
-msgstr ""
+msgstr "کارگردان"
 
 #: ucsysconfig.inc.php:280
 msgid "Producer"
-msgstr ""
+msgstr "تهیه‌کننده"
 
 #: ucsysconfig.inc.php:281
 msgid "Composer"
-msgstr ""
+msgstr "آهنگساز"
 
 #: ucsysconfig.inc.php:282
 msgid "Illustrator"
-msgstr ""
+msgstr "تصویرگر"
 
 #: ucsysconfig.inc.php:283
 msgid "Creator"
-msgstr ""
+msgstr "پدیدآورنده"
 
 #: ucsysconfig.inc.php:284
 msgid "Contributor"
-msgstr ""
+msgstr "مشارکت‌کننده"

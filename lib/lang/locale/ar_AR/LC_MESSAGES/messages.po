@@ -1392,200 +1392,200 @@ msgstr "أنت على وشك تحديث بيانات المحتوى"
 
 #: admin/modules/system/index.php:49 admin/modules/system/submenu.php:26
 msgid "System Configuration"
-msgstr ""
+msgstr "إعدادات النظام"
 
 #: admin/modules/system/index.php:93
 msgid "Settings saved. Refreshing page"
-msgstr ""
+msgstr "تم حفظ الإعدادات. جارٍ تحديث الصفحة"
 
 #: admin/modules/system/index.php:100
 msgid "Save Settings"
-msgstr ""
+msgstr "حفظ الإعدادات"
 
 #: admin/modules/system/index.php:114
 msgid "Library Name"
-msgstr ""
+msgstr "اسم المكتبة"
 
 #: admin/modules/system/index.php:117
 msgid "Library Subname"
-msgstr ""
+msgstr "العنوان الفرعي للمكتبة"
 
 #: admin/modules/system/index.php:131
 msgid "OPAC Template"
-msgstr ""
+msgstr "قالب الفهرس العام (OPAC)"
 
 #: admin/modules/system/index.php:135
 msgid "Default App. Language"
-msgstr ""
+msgstr "لغة التطبيق الافتراضية"
 
 #: admin/modules/system/index.php:143
 msgid "Number Of Collections To Show In OPAC Result List"
-msgstr ""
+msgstr "عدد المجموعات المعروضة في نتائج الفهرس العام"
 
 #: admin/modules/system/index.php:147 admin/modules/system/index.php:153
 msgid "Disable"
-msgstr ""
+msgstr "تعطيل"
 
 #: admin/modules/system/index.php:148 admin/modules/system/index.php:154
 msgid "Enable"
-msgstr ""
+msgstr "تمكين"
 
 #: admin/modules/system/index.php:149
 msgid "OPAC XML Detail"
-msgstr ""
+msgstr "تفاصيل XML للفهرس العام"
 
 #: admin/modules/system/index.php:155
 msgid "OPAC XML Result"
-msgstr ""
+msgstr "نتيجة XML للفهرس العام"
 
 #: admin/modules/system/index.php:158
 msgid "Session Login Timeout"
-msgstr ""
+msgstr "مهلة جلسة تسجيل الدخول"
 
 #: admin/modules/system/module.php:50
 msgid "Module name and path can't be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون اسم الوحدة ومسارها فارغين"
 
 #: admin/modules/system/module.php:73
 msgid "Module Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات الوحدة بنجاح"
 
 #: admin/modules/system/module.php:75
 msgid "Module Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات الوحدة. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/system/module.php:86
 msgid "New Module Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات الوحدة الجديدة بنجاح"
 
 #: admin/modules/system/module.php:88
 msgid "Module Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات الوحدة. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/system/module.php:139 admin/modules/system/submenu.php:32
 msgid "Modules"
-msgstr ""
+msgstr "الوحدات"
 
 #: admin/modules/system/module.php:143
 msgid "Add New Modules"
-msgstr ""
+msgstr "إضافة وحدات جديدة"
 
 #: admin/modules/system/module.php:144
 msgid "Modules List"
-msgstr ""
+msgstr "قائمة الوحدات"
 
 #: admin/modules/system/module.php:184 admin/modules/system/module.php:204
 #: admin/modules/system/module_priv_form.inc.php:25
 msgid "Module Name"
-msgstr ""
+msgstr "اسم الوحدة"
 
 #: admin/modules/system/module.php:186
 msgid "Module Path"
-msgstr ""
+msgstr "مسار الوحدة"
 
 #: admin/modules/system/module.php:188 admin/modules/system/module.php:205
 msgid "Module Description"
-msgstr ""
+msgstr "وصف الوحدة"
 
 #: admin/modules/system/module.php:192
 msgid "You are going to edit data"
-msgstr ""
+msgstr "أنت على وشك تحرير البيانات"
 
 #: admin/modules/system/module_priv_form.inc.php:25
 msgid "Read"
-msgstr ""
+msgstr "قراءة"
 
 #: admin/modules/system/module_priv_form.inc.php:25
 msgid "Write"
-msgstr ""
+msgstr "كتابة"
 
 #: admin/modules/system/nodes_poll.php:49
 msgid "Nodes poll cleared!"
-msgstr ""
+msgstr "تم مسح قائمة انتظار العقد!"
 
 #: admin/modules/system/nodes_poll.php:59 admin/modules/system/submenu.php:35
 msgid "Nodes Poll"
-msgstr ""
+msgstr "قائمة انتظار العقد"
 
 #: admin/modules/system/nodes_poll.php:64
 msgid "Are you SURE to completely clear nodes poll!"
-msgstr ""
+msgstr "هل أنت متأكد من مسح قائمة انتظار العقد بالكامل؟"
 
 #: admin/modules/system/nodes_poll.php:64
 msgid "CLEAR ALL NODES POLL"
-msgstr ""
+msgstr "مسح قائمة انتظار جميع العقد"
 
 #: admin/modules/system/nodes_poll.php:95
 msgid "IP Address"
-msgstr ""
+msgstr "عنوان IP"
 
 #: admin/modules/system/nodes_poll.php:96
 msgid "Request Start"
-msgstr ""
+msgstr "بداية الطلب"
 
 #: admin/modules/system/nodes_poll.php:97
 msgid "Request End"
-msgstr ""
+msgstr "نهاية الطلب"
 
 #: admin/modules/system/nodes_poll.php:98
 msgid "Status"
-msgstr ""
+msgstr "الحالة"
 
 #: admin/modules/system/submenu.php:23
 msgid "System"
-msgstr ""
+msgstr "النظام"
 
 #: admin/modules/system/submenu.php:26
 msgid "Configure Global System Preferences"
-msgstr ""
+msgstr "تهيئة تفضيلات النظام العامة"
 
 #: admin/modules/system/submenu.php:31
 msgid "Biblio Indexes"
-msgstr ""
+msgstr "الفهارس الببليوغرافية"
 
 #: admin/modules/system/submenu.php:31
 msgid "Bibliographic Indexes management"
-msgstr ""
+msgstr "إدارة الفهارس الببليوغرافية"
 
 #: admin/modules/system/submenu.php:32
 msgid "Configure Application Modules"
-msgstr ""
+msgstr "تهيئة وحدات التطبيق"
 
 #: admin/modules/system/submenu.php:33
 msgid "Manage Application User or Library Staff"
-msgstr ""
+msgstr "إدارة مستخدمي التطبيق أو موظفي المكتبة"
 
 #: admin/modules/system/submenu.php:34 admin/modules/system/user_group.php:162
 msgid "User Group"
-msgstr ""
+msgstr "مجموعة المستخدمين"
 
 #: admin/modules/system/submenu.php:34
 msgid "Manage Group of Application User"
-msgstr ""
+msgstr "إدارة مجموعات مستخدمي التطبيق"
 
 #: admin/modules/system/submenu.php:35
 msgid "View Nodes Poll/Request"
-msgstr ""
+msgstr "عرض قائمة انتظار/طلبات العقد"
 
 #: admin/modules/system/submenu.php:37 admin/modules/system/sys_log.php:71
 msgid "System Log"
-msgstr ""
+msgstr "سجل النظام"
 
 #: admin/modules/system/submenu.php:37
 msgid "View Application System Log"
-msgstr ""
+msgstr "عرض سجل نظام التطبيق"
 
 #: admin/modules/system/submenu.php:38
 msgid "Backup Application Database"
-msgstr ""
+msgstr "نسخ قاعدة بيانات التطبيق احتياطيًا"
 
 #: admin/modules/system/sys_log.php:51
 msgid "SENAYAN system logs record"
-msgstr ""
+msgstr "سجل سجلات نظام SENAYAN"
 
 #: admin/modules/system/sys_log.php:61
 msgid "System Log data completely cleared!"
-msgstr ""
+msgstr "تم مسح بيانات سجل النظام بالكامل!"
 
 #: admin/modules/system/sys_log.php:76
 msgid ""
@@ -1594,60 +1594,60 @@ msgstr ""
 
 #: admin/modules/system/sys_log.php:76
 msgid "CLEAR LOGS"
-msgstr ""
+msgstr "مسح السجلات"
 
 #: admin/modules/system/sys_log.php:77
 msgid "Save Logs record to file?"
-msgstr ""
+msgstr "هل تريد حفظ سجلات السجل في ملف؟"
 
 #: admin/modules/system/sys_log.php:77
 msgid "Save Logs To File"
-msgstr ""
+msgstr "حفظ السجلات في ملف"
 
 #: admin/modules/system/sys_log.php:102
 msgid "Time"
-msgstr ""
+msgstr "الوقت"
 
 #: admin/modules/system/sys_log.php:103 themes/classic/index_template.inc.php:61
 #: themes/default/index_template.inc.php:99
 msgid "Location"
-msgstr ""
+msgstr "الموقع"
 
 #: admin/modules/system/sys_log.php:104
 msgid "Message"
-msgstr ""
+msgstr "الرسالة"
 
 #: admin/modules/system/ucs_biblio_indexer.inc.php:105
 msgid "Indexing: "
-msgstr ""
+msgstr "الفهرسة: "
 
 #: admin/modules/system/ucs_biblio_indexer.inc.php:177
 msgid "indexed"
-msgstr ""
+msgstr "تمت فهرسته"
 
 #: admin/modules/system/ucs_biblio_indexer.inc.php:180
 msgid "FAILED! (Error: "
-msgstr ""
+msgstr "فشل! (الخطأ: "
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:33
 msgid "Usage: "
-msgstr ""
+msgstr "الاستخدام: "
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:34
 msgid "<option>"
-msgstr ""
+msgstr "<option>"
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:35
 msgid "Where <option> can be one of: (reindex|empty|update)"
-msgstr ""
+msgstr "يمكن أن تكون قيمة <option> إحدى القيم التالية: (reindex|empty|update)"
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:36
 msgid "Index Information: "
-msgstr ""
+msgstr "معلومات الفهرس: "
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:71
 msgid "Updating index. Please wait..."
-msgstr ""
+msgstr "جارٍ تحديث الفهرس. يرجى الانتظار..."
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:77
 #: admin/modules/system/ucs_biblio_indexes.sh.php:102
@@ -1664,47 +1664,47 @@ msgstr ""
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:88
 msgid "Recreating index table. Please wait..."
-msgstr ""
+msgstr "جارٍ إعادة إنشاء جدول الفهرس. يرجى الانتظار..."
 
 #: admin/modules/system/user_group.php:49
 msgid "Group name can't be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون اسم المجموعة فارغًا"
 
 #: admin/modules/system/user_group.php:84
 msgid "Group Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات المجموعة بنجاح"
 
 #: admin/modules/system/user_group.php:86
 msgid "Group Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات المجموعة. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/system/user_group.php:112
 msgid "New Group Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات المجموعة الجديدة بنجاح"
 
 #: admin/modules/system/user_group.php:114
 msgid "Group Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات المجموعة. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/system/user_group.php:166
 msgid "Add New Group"
-msgstr ""
+msgstr "إضافة مجموعة جديدة"
 
 #: admin/modules/system/user_group.php:167
 msgid "Group List"
-msgstr ""
+msgstr "قائمة المجموعات"
 
 #: admin/modules/system/user_group.php:207 admin/modules/system/user_group.php:234
 msgid "Group Name"
-msgstr ""
+msgstr "اسم المجموعة"
 
 #: admin/modules/system/user_group.php:218
 msgid "Privileges"
-msgstr ""
+msgstr "الصلاحيات"
 
 #: admin/modules/system/user_group.php:223
 msgid "You are going to edit Group data"
-msgstr ""
+msgstr "أنت على وشك تحرير بيانات المجموعة"
 
 #: index.php:33
 msgid ""
@@ -1715,31 +1715,31 @@ msgstr ""
 #: lib/biblio_list_model.inc.php:179 lib/biblio_list_model.inc.php:200
 #: themes/litevo-rtl/detail_template.php:19 themes/litevo/detail_template.php:19
 msgid "Record Detail"
-msgstr ""
+msgstr "تفاصيل السجل"
 
 #: lib/biblio_list_model.inc.php:281
 msgid "Put marked selection into basket"
-msgstr ""
+msgstr "أضف العناصر المحددة إلى السلة"
 
 #: lib/common.inc.php:25 lib/contents/common.inc.php:32
 msgid "All Locations"
-msgstr ""
+msgstr "جميع المواقع"
 
 #: lib/common.inc.php:33 lib/contents/common.inc.php:50
 msgid "All GMD/Media"
-msgstr ""
+msgstr "جميع أنواع المواد/الوسائط"
 
 #: lib/content_list.inc.php:97
 msgid "There is no template for content list yet"
-msgstr ""
+msgstr "لا يوجد قالب لقائمة المحتوى حتى الآن"
 
 #: lib/contents/common.inc.php:41
 msgid "All Collections"
-msgstr ""
+msgstr "جميع المجموعات"
 
 #: lib/contents/connection-test.inc.php:12
 msgid "SAHA / UCS"
-msgstr ""
+msgstr "SAHA / UCS"
 
 #: lib/contents/connection-test.inc.php:13
 msgid "آزمایش اتصال کتابخانه"
@@ -1938,23 +1938,23 @@ msgstr ""
 
 #: lib/contents/default.inc.php:52
 msgid "The catalog search service is temporarily unavailable."
-msgstr ""
+msgstr "خدمة البحث في الفهرس غير متاحة مؤقتًا."
 
 #: lib/contents/default.inc.php:99
 msgid "Found  <strong>{biblio_list->num_rows}</strong> from your keywords"
-msgstr ""
+msgstr "تم العثور على <strong>{biblio_list->num_rows}</strong> نتيجة باستخدام كلماتك المفتاحية"
 
 #: lib/contents/default.inc.php:126
 msgid "The catalog search could not be completed. Please try again later."
-msgstr ""
+msgstr "تعذر إكمال البحث في الفهرس. يرجى المحاولة مرة أخرى لاحقًا."
 
 #: lib/contents/default.inc.php:128
 msgid "The catalog search could not be completed."
-msgstr ""
+msgstr "تعذر إكمال البحث في الفهرس."
 
 #: lib/contents/default.inc.php:132
 msgid "No results found. Please try a different search."
-msgstr ""
+msgstr "لم يتم العثور على نتائج. يرجى تجربة بحث آخر."
 
 #: lib/contents/default.inc.php:143
 msgid ""
@@ -1964,23 +1964,23 @@ msgstr ""
 
 #: lib/contents/default.inc.php:152
 msgid "View Result in XML Format"
-msgstr ""
+msgstr "عرض النتيجة بتنسيق XML"
 
 #: lib/contents/default.inc.php:152
 msgid "XML Result"
-msgstr ""
+msgstr "نتيجة XML"
 
 #: lib/contents/login.inc.php:55
 msgid "Please supply valid username and password"
-msgstr ""
+msgstr "يرجى إدخال اسم مستخدم وكلمة مرور صالحين"
 
 #: lib/contents/login.inc.php:96
 msgid "Welcome to Library Automation, "
-msgstr ""
+msgstr "مرحبًا بك في نظام أتمتة المكتبة، "
 
 #: lib/contents/login.inc.php:107
 msgid "Wrong Username or Password. ACCESS DENIED"
-msgstr ""
+msgstr "اسم المستخدم أو كلمة المرور غير صحيحة. تم رفض الوصول"
 
 #: lib/contents/login.inc.php:118
 msgid ""
@@ -1990,15 +1990,15 @@ msgstr ""
 
 #: lib/contents/login.inc.php:147
 msgid "Username"
-msgstr ""
+msgstr "اسم المستخدم"
 
 #: lib/contents/login.inc.php:149
 msgid "Password"
-msgstr ""
+msgstr "كلمة المرور"
 
 #: lib/contents/login.inc.php:171
 msgid "Logon"
-msgstr ""
+msgstr "تسجيل الدخول"
 
 #: lib/contents/login.inc.php:172 themes/classic/index_template.inc.php:24
 #: themes/default/index_template.inc.php:41
@@ -2012,43 +2012,43 @@ msgstr "الرئيسية"
 
 #: lib/contents/show_detail.inc.php:58
 msgid "The book details could not be loaded. Please try again later."
-msgstr ""
+msgstr "تعذر تحميل تفاصيل الكتاب. يرجى المحاولة مرة أخرى لاحقًا."
 
 #: lib/contents/show_detail.inc.php:61
 msgid "The requested book could not be found."
-msgstr ""
+msgstr "تعذر العثور على الكتاب المطلوب."
 
 #: lib/detail.inc.php:181
 msgid "Click to view others documents with this author"
-msgstr ""
+msgstr "انقر لعرض الوثائق الأخرى لهذا المؤلف"
 
 #: lib/detail.inc.php:195
 msgid "Click to view others documents with this subject"
-msgstr ""
+msgstr "انقر لعرض الوثائق الأخرى حول هذا الموضوع"
 
 #: lib/detail.inc.php:240
 msgid "View node catalog data"
-msgstr ""
+msgstr "عرض بيانات فهرس العقدة"
 
 #: lib/lang/localisation.php:70
 msgid "Arabic"
-msgstr ""
+msgstr "العربية"
 
 #: lib/lang/localisation.php:71
 msgid "German"
-msgstr ""
+msgstr "الألمانية"
 
 #: lib/lang/localisation.php:72
 msgid "English"
-msgstr ""
+msgstr "الإنجليزية"
 
 #: lib/lang/localisation.php:73
 msgid "Espanol"
-msgstr ""
+msgstr "الإسبانية"
 
 #: lib/lang/localisation.php:74
 msgid "Indonesian"
-msgstr ""
+msgstr "الإندونيسية"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:89
 msgid "DELETE"
@@ -2060,11 +2060,11 @@ msgstr "تحرير"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:105
 msgid "Are You Sure Want to DELETE Selected Data?"
-msgstr ""
+msgstr "هل أنت متأكد أنك تريد حذف البيانات المحددة؟"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:109
 msgid "Delete Selected Data"
-msgstr ""
+msgstr "حذف البيانات المحددة"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:137
 msgid "ascendingly"
@@ -2126,16 +2126,16 @@ msgstr "لا توجد بيانات"
 #: themes/default/detail_template.php:9 themes/lightweight/detail_template.php:12
 #: themes/litevo-rtl/detail_template.php:23 themes/litevo/detail_template.php:23
 msgid "Collection Location"
-msgstr ""
+msgstr "موقع المجموعة"
 
 #: themes/classic/detail_template.php:81 themes/default/detail_template.php:78
 #: themes/litevo-rtl/detail_template.php:10 themes/litevo/detail_template.php:10
 msgid "Back To Previous"
-msgstr ""
+msgstr "العودة إلى السابق"
 
 #: themes/classic/index_template.inc.php:25
 msgid "Union Catalog Information"
-msgstr ""
+msgstr "معلومات الفهرس الموحد"
 
 #: themes/classic/index_template.inc.php:26
 msgid "Help"
@@ -2155,7 +2155,7 @@ msgstr "الترخيص"
 
 #: themes/classic/index_template.inc.php:74
 msgid "This Software is Released Under"
-msgstr ""
+msgstr "هذا البرنامج منشور بموجب"
 
 #: themes/classic/index_template.inc.php:74
 msgid "GNU GPL License"
@@ -2167,7 +2167,7 @@ msgstr "بحث سريع"
 
 #: themes/default/index_template.inc.php:42
 msgid "UCS Information"
-msgstr ""
+msgstr "معلومات UCS"
 
 #: themes/default/index_template.inc.php:54
 #: themes/default/index_template.inc.php:75
@@ -2177,7 +2177,7 @@ msgstr ""
 #: themes/litevo/index_template.inc.php:34 themes/litevo/index_template.inc.php:84
 #: themes/litevo/index_template.inc.php:118
 msgid "Advanced search"
-msgstr ""
+msgstr "بحث متقدم"
 
 #: themes/default/login_template.inc.php:42
 #: themes/litevo-rtl/login_template.inc.php:11
@@ -2187,35 +2187,35 @@ msgstr "دخول المسؤول"
 
 #: themes/lightweight/detail_template.php:81
 msgid "Press &quot;Back&quot; Button on your browser to back to previous result"
-msgstr ""
+msgstr "اضغط زر &quot;Back&quot; في المتصفح للعودة إلى النتيجة السابقة"
 
 #: themes/lightweight/index_template.inc.php:21
 msgid "Library Information"
-msgstr ""
+msgstr "معلومات المكتبة"
 
 #: themes/lightweight/index_template.inc.php:22
 msgid "Help on Search"
-msgstr ""
+msgstr "مساعدة البحث"
 
 #: themes/lightweight/index_template.inc.php:23
 msgid "Full Site"
-msgstr ""
+msgstr "الموقع الكامل"
 
 #: themes/lightweight/index_template.inc.php:45
 msgid "Change Language"
-msgstr ""
+msgstr "تغيير اللغة"
 
 #: themes/litevo-rtl/detail_template.php:6 themes/litevo/detail_template.php:6
 msgid "Book cover and actions"
-msgstr ""
+msgstr "غلاف الكتاب والإجراءات"
 
 #: themes/litevo-rtl/detail_template.php:8 themes/litevo/detail_template.php:8
 msgid "Record actions"
-msgstr ""
+msgstr "إجراءات السجل"
 
 #: themes/litevo-rtl/detail_template.php:13 themes/litevo/detail_template.php:13
 msgid "XML Detail"
-msgstr ""
+msgstr "تفاصيل XML"
 
 #: themes/litevo-rtl/index_template.inc.php:13
 #: themes/litevo/index_template.inc.php:13

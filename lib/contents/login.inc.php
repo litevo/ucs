@@ -55,7 +55,10 @@ if (isset($_POST['logMeIn'])) {
         echo '<script type="text/javascript">alert(\''.__('Please supply valid username and password').'\');</script>';
     } else {
         // destroy previous session set in OPAC
-        simbio_security::destroySessionCookie(null, UCS_MEMBER_SESSION_COOKIES_NAME, UCS_WEB_ROOT_DIR, false);
+        // The member-session cookie is optional in UCS; only clear it when configured.
+		if (defined('UCS_MEMBER_SESSION_COOKIES_NAME')) {
+			simbio_security::destroySessionCookie(null, UCS_MEMBER_SESSION_COOKIES_NAME, UCS_WEB_ROOT_DIR, false);
+		}
         require UCS_BASE_DIR.'admin/default/session.inc.php';
         // regenerate session ID to prevent session hijacking
         session_regenerate_id(true);

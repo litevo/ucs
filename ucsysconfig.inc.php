@@ -29,11 +29,11 @@ if (basename($_SERVER['PHP_SELF']) == basename(__FILE__)) {
 // function or attempt to change the removed magic_quotes INI directives.
 
 // turn off all error messages for security reason
-@ini_set('display_errors', false);
+@ini_set('display_errors', true);
 
 // set default timezone
 // for a list of timezone, please see PHP Manual at "List of Supported Timezones" section
-@date_default_timezone_set('Asia/Jakarta');
+@date_default_timezone_set('Asia/Tehran');
 
 // ucs version
 define('UCS_VERSION', 'ucs-2.0');
@@ -75,10 +75,14 @@ define('UCS_WEB_ROOT_DIR', $temp_ucs_web_root_dir.(preg_match('@\/$@i', $temp_uc
 define('SENAYAN_WEB_ROOT_DIR', UCS_WEB_ROOT_DIR);
 
 /* GUI Template config */
+$sysconf['template']['base'] = 'php';
 $sysconf['template']['dir'] = 'themes';
 $sysconf['template']['theme'] = 'default';
 $sysconf['template']['theme_folder'] = UCS_BASE_URL.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'];
 $sysconf['template']['css'] = UCS_BASE_URL.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/style.css';
+
+// Default CAPTCHA configuration
+$sysconf['captcha']['smc']['enable'] = false;
 
 // modules web root
 define('MODULES_WEB_ROOT_DIR', UCS_WEB_ROOT_DIR.'admin/modules/');
@@ -158,6 +162,21 @@ if (utility::isMobileBrowser()) { define('LIGHTWEIGHT_MODE', 1); }
 // load settings from database
 utility::loadSettings($dbs);
 
+// Authentication defaults
+if (!isset($sysconf['auth']) || !is_array($sysconf['auth'])) {
+    $sysconf['auth'] = array();
+}
+
+if (!isset($sysconf['auth']['user']) || !is_array($sysconf['auth']['user'])) {
+    $sysconf['auth']['user'] = array();
+}
+
+if (
+    !isset($sysconf['auth']['user']['method']) ||
+    !in_array($sysconf['auth']['user']['method'], array('native', 'ldap'), true)
+) {
+    $sysconf['auth']['user']['method'] = 'native';
+}
 // synchronize the public template with the theme selected in the database
 // (the database setting is loaded after the initial template defaults above).
 if (!empty($sysconf['themes'])) {
@@ -165,7 +184,10 @@ if (!empty($sysconf['themes'])) {
     $sysconf['template']['theme_folder'] = UCS_BASE_URL.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'];
     $sysconf['template']['css'] = UCS_BASE_URL.$sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/style.css';
 }
-
+// Login message default
+if (!isset($sysconf['login_message'])) {
+    $sysconf['login_message'] = '';
+}
 // synchronize server identity with the settings loaded from the database
 if (isset($sysconf['library_name'])) {
     $sysconf['server']['name'] = $sysconf['library_name'];

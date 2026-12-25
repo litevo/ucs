@@ -1,5 +1,10 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
+<?php
+$document_locale = isset($sysconf['default_lang']) ? $sysconf['default_lang'] : 'en_US';
+$document_language = strtolower(substr($document_locale, 0, 2));
+$document_direction = in_array($document_language, array('ar', 'fa', 'he', 'ur'), true) ? 'rtl' : 'ltr';
+?>
+<html lang="<?php echo htmlspecialchars(str_replace('_', '-', $document_locale), ENT_QUOTES, 'UTF-8'); ?>" dir="<?php echo $document_direction; ?>">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

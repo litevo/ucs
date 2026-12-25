@@ -791,7 +791,7 @@ msgstr "فشل حفظ بيانات المؤلف. يرجى الاتصال بمس�
 #: themes/litevo-rtl/index_template.inc.php:121
 #: themes/litevo/index_template.inc.php:121
 msgid "Author"
-msgstr ""
+msgstr "المؤلف"
 
 #: admin/modules/master_file/author.php:127
 msgid "Add New Author"
@@ -1288,7 +1288,7 @@ msgstr ""
 #: admin/modules/system/biblio_indexes.php:93
 #, php-format
 msgid "<strong>%d</strong> index records failed to indexed. The IDs are: %s"
-msgstr ""
+msgstr "فشلت فهرسة <strong>%d</strong> سجلًا. المعرّفات هي: %s"
 
 #: admin/modules/system/biblio_indexes.php:83
 #: admin/modules/system/ucs_biblio_indexes.sh.php:93
@@ -1660,7 +1660,7 @@ msgstr ""
 #: admin/modules/system/ucs_biblio_indexes.sh.php:104
 #, php-format
 msgid "%d index records failed to indexed. The IDs are: %s"
-msgstr ""
+msgstr "فشلت فهرسة %d سجلًا. المعرّفات هي: %s"
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:88
 msgid "Recreating index table. Please wait..."
@@ -1743,7 +1743,7 @@ msgstr "SAHA / UCS"
 
 #: lib/contents/connection-test.inc.php:13
 msgid "آزمایش اتصال کتابخانه"
-msgstr ""
+msgstr "اختبار اتصال المكتبة"
 
 #: lib/contents/connection-test.inc.php:14
 msgid ""
@@ -1753,35 +1753,35 @@ msgstr ""
 
 #: lib/contents/connection-test.inc.php:19
 msgid "اطلاعات کتابخانه"
-msgstr ""
+msgstr "معلومات المكتبة"
 
 #: lib/contents/connection-test.inc.php:21
 msgid "نام کتابخانه"
-msgstr ""
+msgstr "اسم المكتبة"
 
 #: lib/contents/connection-test.inc.php:21
 msgid "مثلاً کتابخانه مرکزی"
-msgstr ""
+msgstr "مثلاً: المكتبة المركزية"
 
 #: lib/contents/connection-test.inc.php:22
 msgid "شناسه گره (Node ID)"
-msgstr ""
+msgstr "معرّف العقدة (Node ID)"
 
 #: lib/contents/connection-test.inc.php:22
 msgid "مثلاً node01"
-msgstr ""
+msgstr "مثلاً node01"
 
 #: lib/contents/connection-test.inc.php:23
 msgid "رمز اتصال"
-msgstr ""
+msgstr "رمز الاتصال"
 
 #: lib/contents/connection-test.inc.php:23
 msgid "رمز تعریف‌شده برای این گره در تنظیمات UCS"
-msgstr ""
+msgstr "الرمز المحدد لهذه العقدة في إعدادات UCS"
 
 #: lib/contents/connection-test.inc.php:24
 msgid "نشانی کتابخانه / سامانه"
-msgstr ""
+msgstr "عنوان المكتبة / النظام"
 
 #: lib/contents/connection-test.inc.php:26
 msgid ""
@@ -1790,151 +1790,151 @@ msgstr ""
 
 #: lib/contents/connection-test.inc.php:31
 msgid "اطلاعات کتاب‌ها"
-msgstr ""
+msgstr "معلومات الكتب"
 
 #: lib/contents/connection-test.inc.php:31
 msgid "برای هر کتاب یک کادر جداگانه اضافه کنید."
-msgstr ""
+msgstr "أضف حقلاً منفصلاً لكل كتاب."
 
 #: lib/contents/connection-test.inc.php:32
 msgid "افزودن کتاب"
-msgstr ""
+msgstr "إضافة كتاب"
 
 #: lib/contents/connection-test.inc.php:38
 msgid "ارسال اطلاعات به سرور"
-msgstr ""
+msgstr "إرسال المعلومات إلى الخادم"
 
 #: lib/contents/connection-test.inc.php:39
 msgid "ارسال، رکوردها را در پایگاه داده همین UCS ثبت می‌کند."
-msgstr ""
+msgstr "سيؤدي الإرسال إلى تسجيل السجلات في قاعدة بيانات UCS هذه."
 
 #: lib/contents/connection-test.inc.php:47
 msgid "حذف این کتاب"
-msgstr ""
+msgstr "إزالة هذا الكتاب"
 
 #: lib/contents/connection-test.inc.php:47
 msgid "حذف کتاب"
-msgstr ""
+msgstr "حذف الكتاب"
 
 #: lib/contents/connection-test.inc.php:49
 msgid "عنوان کتاب *"
-msgstr ""
+msgstr "عنوان الكتاب *"
 
 #: lib/contents/connection-test.inc.php:49
 msgid "عنوان کامل کتاب"
-msgstr ""
+msgstr "العنوان الكامل للكتاب"
 
 #: lib/contents/connection-test.inc.php:50
 msgid "نویسنده"
-msgstr ""
+msgstr "المؤلف"
 
 #: lib/contents/connection-test.inc.php:50
 msgid "نام نویسنده؛ چند نام با ; جدا شوند"
-msgstr ""
+msgstr "اسم المؤلف؛ افصل بين الأسماء المتعددة بعلامة ;"
 
 #: lib/contents/connection-test.inc.php:51
 msgid "موضوع"
-msgstr ""
+msgstr "الموضوع"
 
 #: lib/contents/connection-test.inc.php:51
 msgid "موضوع؛ چند موضوع با ; جدا شوند"
-msgstr ""
+msgstr "الموضوع؛ افصل بين الموضوعات المتعددة بعلامة ;"
 
 #: lib/contents/connection-test.inc.php:52
 msgid "شابک / ISSN"
-msgstr ""
+msgstr "ISBN / ISSN"
 
 #: lib/contents/connection-test.inc.php:53
 msgid "ناشر"
-msgstr ""
+msgstr "الناشر"
 
 #: lib/contents/connection-test.inc.php:54
 msgid "سال انتشار"
-msgstr ""
+msgstr "سنة النشر"
 
 #: lib/contents/connection-test.inc.php:55
 msgid "محل نشر"
-msgstr ""
+msgstr "مكان النشر"
 
 #: lib/contents/connection-test.inc.php:56
 msgid "زبان"
-msgstr ""
+msgstr "اللغة"
 
 #: lib/contents/connection-test.inc.php:57
 msgid "کد زبان"
-msgstr ""
+msgstr "رمز اللغة"
 
 #: lib/contents/connection-test.inc.php:58
 msgid "نوع مدرک"
-msgstr ""
+msgstr "نوع الوثيقة"
 
 #: lib/contents/connection-test.inc.php:59
 msgid "کد نوع مدرک"
-msgstr ""
+msgstr "رمز نوع الوثيقة"
 
 #: lib/contents/connection-test.inc.php:60
 msgid "ویرایش"
-msgstr ""
+msgstr "الطبعة"
 
 #: lib/contents/connection-test.inc.php:61
 msgid "شماره رده‌بندی"
-msgstr ""
+msgstr "رقم التصنيف"
 
 #: lib/contents/connection-test.inc.php:62
 msgid "شماره بازیابی"
-msgstr ""
+msgstr "رقم الاستدعاء"
 
 #: lib/contents/connection-test.inc.php:63
 msgid "مشخصات ظاهری"
-msgstr ""
+msgstr "الوصف المادي"
 
 #: lib/contents/connection-test.inc.php:63
 msgid "مثلاً ۲۵۰ ص."
-msgstr ""
+msgstr "مثلاً: 250 صفحة"
 
 #: lib/contents/connection-test.inc.php:64
 msgid "یادداشت"
-msgstr ""
+msgstr "ملاحظة"
 
 #: lib/contents/connection-test.inc.php:81
 msgid "کتاب "
-msgstr ""
+msgstr "كتاب "
 
 #: lib/contents/connection-test.inc.php:138
 msgid "اطلاعات ناقص است"
-msgstr ""
+msgstr "المعلومات غير مكتملة"
 
 #: lib/contents/connection-test.inc.php:138
 msgid "عنوان همه کتاب‌ها باید تکمیل شود."
-msgstr ""
+msgstr "يجب إدخال عناوين جميع الكتب."
 
 #: lib/contents/connection-test.inc.php:176
 msgid "در حال ارسال…"
-msgstr ""
+msgstr "جارٍ الإرسال…"
 
 #: lib/contents/connection-test.inc.php:188
 msgid "پاسخ سرور قابل خواندن نیست: "
-msgstr ""
+msgstr "تعذرت قراءة استجابة الخادم: "
 
 #: lib/contents/connection-test.inc.php:195
 msgid "ارسال موفق"
-msgstr ""
+msgstr "تم الإرسال بنجاح"
 
 #: lib/contents/connection-test.inc.php:195
 msgid "ارسال ناموفق"
-msgstr ""
+msgstr "فشل الإرسال"
 
 #: lib/contents/connection-test.inc.php:196
 msgid "وضعیت سرور: "
-msgstr ""
+msgstr "حالة الخادم: "
 
 #: lib/contents/connection-test.inc.php:199
 msgid "خطا در ارتباط با سرور"
-msgstr ""
+msgstr "خطأ في الاتصال بالخادم"
 
 #: lib/contents/connection-test.inc.php:199
 msgid "درخواست ارسال نشد."
-msgstr ""
+msgstr "لم يتم إرسال الطلب."
 
 #: lib/contents/default.inc.php:52
 msgid "The catalog search service is temporarily unavailable."

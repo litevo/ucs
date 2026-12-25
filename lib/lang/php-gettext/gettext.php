@@ -100,7 +100,7 @@ class gettext_reader {
    */
   public function __construct($Reader, $enable_cache = true) {
     // If there isn't a StreamReader, turn on short circuit mode.
-    if (! $Reader || isset($Reader->error) ) {
+    if (! $Reader || (isset($Reader->error) && $Reader->error !== 0)) {
       $this->short_circuit = true;
       return;
     }

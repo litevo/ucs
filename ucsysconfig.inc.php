@@ -153,8 +153,6 @@ $sysconf['library_subname'] = 'SLiMS';
 require LIB_DIR.'utility.inc.php';
 // simbio security class
 require SIMBIO_BASE_DIR.'simbio_UTILS'.DIRECTORY_SEPARATOR.'simbio_security.inc.php';
-// Apply language settings (loads php-gettext exactly once)
-require LIB_DIR.'lang'.DSEP.'localisation.php';
 
 // check if we are in mobile browser mode
 if (utility::isMobileBrowser()) { define('LIGHTWEIGHT_MODE', 1); }
@@ -196,21 +194,32 @@ if (isset($sysconf['library_subname'])) {
     $sysconf['server']['subname'] = $sysconf['library_subname'];
 }
 
+// Resolve the active public-interface language before initializing gettext.
+$available_locale_codes = array('ar_AR', 'en_US', 'fa_IR');
+if (!isset($sysconf['default_lang']) || !in_array($sysconf['default_lang'], $available_locale_codes, true)) {
+    $sysconf['default_lang'] = 'en_US';
+}
+
 // check for user language selection if we are not in admin areas
 if (stripos($_SERVER['PHP_SELF'], '/admin') === false) {
     if (isset($_GET['select_lang'])) {
         $select_lang = trim(strip_tags($_GET['select_lang']));
-        // delete previous language cookie
-        if (isset($_COOKIE['select_lang'])) {
-            @setcookie('select_lang', $select_lang, time()-14400, UCS_WEB_ROOT_DIR);
+        if (in_array($select_lang, $available_locale_codes, true)) {
+            $sysconf['default_lang'] = $select_lang;
+            // Persist the selected language for subsequent requests.
+            setcookie('select_lang', $select_lang, time() + 31536000, UCS_WEB_ROOT_DIR);
+            $_COOKIE['select_lang'] = $select_lang;
         }
-        // create language cookie
-        @setcookie('select_lang', $select_lang, time()+14400, UCS_WEB_ROOT_DIR);
-        $sysconf['default_lang'] = $select_lang;
-    } else if (isset($_COOKIE['select_lang'])) {
-        $sysconf['default_lang'] = trim(strip_tags($_COOKIE['select_lang']));
+    } elseif (isset($_COOKIE['select_lang'])) {
+        $cookie_lang = trim(strip_tags($_COOKIE['select_lang']));
+        if (in_array($cookie_lang, $available_locale_codes, true)) {
+            $sysconf['default_lang'] = $cookie_lang;
+        }
     }
 }
+
+// Initialize gettext only after the final language has been selected.
+require LIB_DIR.'lang'.DSEP.'localisation.php';
 
 // AJAX security
 $sysconf['ajaxsec_user'] = 'slimsajax';

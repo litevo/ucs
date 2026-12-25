@@ -35,11 +35,11 @@ msgstr ""
 #: admin/modules/bibliography/index.php:46
 #: admin/modules/bibliography/index.php:221
 msgid "You are not authorized to view this section"
-msgstr ""
+msgstr "ليس لديك صلاحية عرض هذا القسم"
 
 #: admin/default/session_check.inc.php:56
 msgid "Your Login Session has already timeout!"
-msgstr ""
+msgstr "انتهت مهلة جلسة تسجيل الدخول!"
 
 #: admin/default/submenu.php:21
 msgid "Panel"
@@ -68,20 +68,20 @@ msgstr ""
 
 #: admin/logout.php:34
 msgid "You Have Been Logged Out From Union Catalog Server console"
-msgstr ""
+msgstr "تم تسجيل خروجك من وحدة تحكم خادم الفهرس الموحد"
 
 #: admin/modules/bibliography/export.php:46
 #: admin/modules/master_file/frequency.php:49
 msgid "Required fields (*)  must be filled correctly!"
-msgstr ""
+msgstr "يجب ملء الحقول المطلوبة (*) بشكل صحيح!"
 
 #: admin/modules/bibliography/export.php:105
 msgid "Error on query to database, Export FAILED!"
-msgstr ""
+msgstr "حدث خطأ في الاستعلام عن قاعدة البيانات؛ فشل التصدير!"
 
 #: admin/modules/bibliography/export.php:143
 msgid "There is no record in bibliographic database yet, Export FAILED!"
-msgstr ""
+msgstr "لا توجد سجلات في قاعدة البيانات الببليوغرافية حتى الآن؛ فشل التصدير!"
 
 #: admin/modules/bibliography/export.php:153
 msgid "Export Tool"
@@ -109,7 +109,7 @@ msgstr "فاصل السجلات"
 
 #: admin/modules/bibliography/export.php:181
 msgid "Number of Records To Export (0 for all records)"
-msgstr ""
+msgstr "عدد السجلات المراد تصديرها (0 لجميع السجلات)"
 
 #: admin/modules/bibliography/export.php:183
 msgid "Start From Record"
@@ -117,46 +117,46 @@ msgstr "البدء من السجل"
 
 #: admin/modules/bibliography/iframe_author.php:47
 msgid "Are you sure to remove selected author?"
-msgstr ""
+msgstr "هل أنت متأكد من إزالة المؤلف المحدد؟"
 
 #: admin/modules/bibliography/iframe_author.php:47
 #: admin/modules/bibliography/iframe_topic.php:50
 msgid "Once deleted, it can't be restored!"
-msgstr ""
+msgstr "لا يمكن استعادته بعد الحذف!"
 
 #: admin/modules/bibliography/iframe_author.php:64
 msgid "Author succesfully removed!"
-msgstr ""
+msgstr "تمت إزالة المؤلف بنجاح!"
 
 #: admin/modules/bibliography/iframe_author.php:75
 msgid "Author removed!"
-msgstr ""
+msgstr "تمت إزالة المؤلف!"
 
 #: admin/modules/bibliography/iframe_topic.php:33
 #: admin/modules/bibliography/pop_topic.php:144
 msgid "Primary"
-msgstr ""
+msgstr "أساسي"
 
 #: admin/modules/bibliography/iframe_topic.php:34
 #: admin/modules/bibliography/pop_topic.php:145
 msgid "Additional"
-msgstr ""
+msgstr "إضافي"
 
 #: admin/modules/bibliography/iframe_topic.php:37
 msgid "Topic List"
-msgstr ""
+msgstr "قائمة الموضوعات"
 
 #: admin/modules/bibliography/iframe_topic.php:50
 msgid "Are you sure to remove selected topic?"
-msgstr ""
+msgstr "هل أنت متأكد من إزالة الموضوع المحدد؟"
 
 #: admin/modules/bibliography/iframe_topic.php:67
 msgid "Topic removed!"
-msgstr ""
+msgstr "تمت إزالة الموضوع!"
 
 #: admin/modules/bibliography/iframe_topic.php:78
 msgid "Topic successfully removed!"
-msgstr ""
+msgstr "تمت إزالة الموضوع بنجاح!"
 
 #: admin/modules/bibliography/iframe_topic.php:100
 msgid "Delete"
@@ -168,20 +168,20 @@ msgstr "إزالة"
 
 #: admin/modules/bibliography/index.php:54
 msgid "Title can not be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون العنوان فارغًا"
 
 #: admin/modules/bibliography/index.php:118
 #: admin/modules/bibliography/index.php:122
 msgid "Image Uploaded Successfully"
-msgstr ""
+msgstr "تم رفع الصورة بنجاح"
 
 #: admin/modules/bibliography/index.php:138
 msgid "Bibliography Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث البيانات الببليوغرافية بنجاح"
 
 #: admin/modules/bibliography/index.php:149
 msgid "Bibliography Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث البيانات الببليوغرافية. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/bibliography/index.php:185
 #: admin/modules/master_file/author.php:108
@@ -350,7 +350,7 @@ msgstr "الطبعة"
 #: themes/default/detail_template.php:69 themes/lightweight/detail_template.php:72
 #: themes/litevo-rtl/detail_template.php:38 themes/litevo/detail_template.php:38
 msgid "Specific Detail Info"
-msgstr ""
+msgstr "معلومات التفاصيل المحددة"
 
 #: admin/modules/bibliography/index.php:264
 msgid "Authors/Roles"
@@ -383,7 +383,7 @@ msgstr "لا ينطبق"
 
 #: admin/modules/bibliography/index.php:284
 msgid "Use this for Serial publication"
-msgstr ""
+msgstr "استخدم هذا للمنشورات الدورية"
 
 #: admin/modules/bibliography/index.php:285
 #: admin/modules/master_file/frequency.php:122
@@ -503,7 +503,7 @@ msgstr "إخفاء في الفهرس العام"
 
 #: admin/modules/bibliography/index.php:355
 msgid "You are going to edit biblio data"
-msgstr ""
+msgstr "أنت على وشك تحرير البيانات الببليوغرافية"
 
 #: admin/modules/bibliography/index.php:355 admin/modules/system/content.php:191
 #: admin/modules/system/content.php:218 admin/modules/system/content.php:222
@@ -540,7 +540,7 @@ msgstr "العقدة"
 #: admin/modules/system/app_user.php:270 admin/modules/system/app_user.php:275
 #: admin/modules/system/user_group.php:223 admin/modules/system/user_group.php:235
 msgid "Last Update"
-msgstr ""
+msgstr "آخر تحديث"
 
 #: admin/modules/bibliography/index.php:457
 #: admin/modules/master_file/author.php:237
@@ -554,38 +554,38 @@ msgstr ""
 #: admin/modules/system/nodes_poll.php:130 admin/modules/system/sys_log.php:136
 #: admin/modules/system/user_group.php:255
 msgid "Found <strong>{result->num_rows}</strong> from your keywords"
-msgstr ""
+msgstr "تم العثور على <strong>{result->num_rows}</strong> نتيجة باستخدام كلماتك المفتاحية"
 
 #: admin/modules/bibliography/index.php:458 lib/contents/default.inc.php:150
 msgid "Query took"
-msgstr ""
+msgstr "استغرق الاستعلام"
 
 #: admin/modules/bibliography/index.php:458 lib/contents/default.inc.php:150
 msgid "second(s) to complete"
-msgstr ""
+msgstr "ثانية لإكماله"
 
 #: admin/modules/bibliography/nodes_removal.php:35
 msgid "ERROR ON PROCESSING DATA REMOVAL REQUEST"
-msgstr ""
+msgstr "خطأ في معالجة طلب إزالة البيانات"
 
 #: admin/modules/bibliography/nodes_removal.php:47
 #, php-format
 msgid "%d records of %s removed succesfully from database"
-msgstr ""
+msgstr "تمت إزالة %d سجلات من %s بنجاح من قاعدة البيانات"
 
 #: admin/modules/bibliography/nodes_removal.php:61
 #: admin/modules/bibliography/submenu.php:27
 msgid "Nodes Data Removal"
-msgstr ""
+msgstr "إزالة بيانات العقد"
 
 #: admin/modules/bibliography/nodes_removal.php:64
 #: admin/modules/bibliography/nodes_removal.php:65
 msgid "Select Node"
-msgstr ""
+msgstr "اختر العقدة"
 
 #: admin/modules/bibliography/nodes_removal.php:72
 msgid "Remove All Selected Node's Data"
-msgstr ""
+msgstr "إزالة جميع بيانات العقد المحددة"
 
 #: admin/modules/bibliography/nodes_removal.php:95
 #, php-format
@@ -596,162 +596,162 @@ msgstr ""
 
 #: admin/modules/bibliography/nodes_removal.php:100
 msgid "I'm Very Sure to Remove ALL DATA"
-msgstr ""
+msgstr "أنا متأكد تمامًا من إزالة جميع البيانات"
 
 #: admin/modules/bibliography/nodes_removal.php:101
 msgid "CANCEL"
-msgstr ""
+msgstr "إلغاء"
 
 #: admin/modules/bibliography/nodes_removal.php:108
 #, php-format
 msgid "Node %s doesn't have any record to remove!"
-msgstr ""
+msgstr "لا تحتوي العقدة %s على أي سجلات لإزالتها!"
 
 #: admin/modules/bibliography/nodes_removal.php:111
 msgid "Node Undefined on server!"
-msgstr ""
+msgstr "العقدة غير معرّفة على الخادم!"
 
 #: admin/modules/bibliography/pop_attach.php:85
 msgid "Upload FAILED! Forbidden file type or file size too big!"
-msgstr ""
+msgstr "فشل الرفع! نوع الملف غير مسموح به أو حجمه كبير جدًا!"
 
 #: admin/modules/bibliography/pop_attach.php:134
 msgid "File Attachment data updated!"
-msgstr ""
+msgstr "تم تحديث بيانات مرفق الملف!"
 
 #: admin/modules/bibliography/pop_attach.php:138
 msgid "File Attachment data FAILED to update!"
-msgstr ""
+msgstr "فشل تحديث بيانات مرفق الملف!"
 
 #: admin/modules/bibliography/pop_attach.php:143
 #: admin/modules/bibliography/pop_attach.php:158
 msgid "File Attachment uploaded succesfully!"
-msgstr ""
+msgstr "تم رفع مرفق الملف بنجاح!"
 
 #: admin/modules/bibliography/pop_attach.php:147
 msgid "File Attachment data FAILED to save!"
-msgstr ""
+msgstr "فشل حفظ بيانات مرفق الملف!"
 
 #: admin/modules/bibliography/pop_attach.php:167
 msgid "Upload Now"
-msgstr ""
+msgstr "ارفع الآن"
 
 #: admin/modules/bibliography/pop_attach.php:197
 msgid "Repository ROOT"
-msgstr ""
+msgstr "جذر المستودع"
 
 #: admin/modules/bibliography/pop_attach.php:207
 msgid "Repo. Directory"
-msgstr ""
+msgstr "مجلد المستودع"
 
 #: admin/modules/bibliography/pop_attach.php:211
 msgid "File To Attach"
-msgstr ""
+msgstr "الملف المراد إرفاقه"
 
 #: admin/modules/bibliography/pop_attach.php:214
 msgid "URL"
-msgstr ""
+msgstr "الرابط"
 
 #: admin/modules/bibliography/pop_attach.php:216
 msgid "Description"
-msgstr ""
+msgstr "الوصف"
 
 #: admin/modules/bibliography/pop_attach.php:218
 msgid "Public"
-msgstr ""
+msgstr "عام"
 
 #: admin/modules/bibliography/pop_attach.php:219
 msgid "Private"
-msgstr ""
+msgstr "خاص"
 
 #: admin/modules/bibliography/pop_attach.php:220
 msgid "Access"
-msgstr ""
+msgstr "الوصول"
 
 #: admin/modules/bibliography/pop_attach.php:227
 msgid "Access Limit by Member Type"
-msgstr ""
+msgstr "تقييد الوصول حسب نوع العضوية"
 
 #: admin/modules/bibliography/pop_author.php:91
 msgid "Author succesfully updated!"
-msgstr ""
+msgstr "تم تحديث بيانات المؤلف بنجاح!"
 
 #: admin/modules/bibliography/pop_author.php:95
 msgid "Author FAILED to Add. Please Contact System Administrator"
-msgstr ""
+msgstr "فشلت إضافة المؤلف. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/bibliography/pop_author.php:120
 msgid "Author added!"
-msgstr ""
+msgstr "تمت إضافة المؤلف!"
 
 #: admin/modules/bibliography/pop_author.php:131
 msgid "Add Author"
-msgstr ""
+msgstr "إضافة مؤلف"
 
 #: admin/modules/bibliography/pop_author.php:136
 #: admin/modules/master_file/author.php:171
 #: admin/modules/master_file/author.php:197
 #: admin/modules/master_file/author.php:202
 msgid "Author Name"
-msgstr ""
+msgstr "اسم المؤلف"
 
 #: admin/modules/bibliography/pop_author.php:149
 msgid "Type to search for existing authors or to add a new one"
-msgstr ""
+msgstr "اكتب للبحث عن مؤلفين موجودين أو لإضافة مؤلف جديد"
 
 #: admin/modules/bibliography/pop_author.php:151
 #: admin/modules/bibliography/pop_topic.php:152
 msgid "Insert To Bibliography"
-msgstr ""
+msgstr "إدراج في البيانات الببليوغرافية"
 
 #: admin/modules/bibliography/pop_topic.php:35
 #: admin/modules/master_file/topic.php:129
 msgid "Subject List"
-msgstr ""
+msgstr "قائمة الموضوعات"
 
 #: admin/modules/bibliography/pop_topic.php:90
 msgid "Topic successfully updated!"
-msgstr ""
+msgstr "تم تحديث الموضوع بنجاح!"
 
 #: admin/modules/bibliography/pop_topic.php:94
 msgid "Subject FAILED to Add. Please Contact System Administrator"
-msgstr ""
+msgstr "فشلت إضافة الموضوع. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/bibliography/pop_topic.php:119
 msgid "Subject added!"
-msgstr ""
+msgstr "تمت إضافة الموضوع!"
 
 #: admin/modules/bibliography/pop_topic.php:130
 msgid "Add Subject"
-msgstr ""
+msgstr "إضافة موضوع"
 
 #: admin/modules/bibliography/pop_topic.php:136
 msgid "Keyword"
-msgstr ""
+msgstr "كلمة مفتاحية"
 
 #: admin/modules/bibliography/pop_topic.php:150
 msgid "Type to search for existing topics or to add a new one"
-msgstr ""
+msgstr "اكتب للبحث عن موضوعات موجودة أو لإضافة موضوع جديد"
 
 #: admin/modules/bibliography/submenu.php:24
 msgid "Show Existing Bibliographic Data"
-msgstr ""
+msgstr "عرض البيانات الببليوغرافية الموجودة"
 
 #: admin/modules/bibliography/submenu.php:25
 msgid "Tools"
-msgstr ""
+msgstr "الأدوات"
 
 #: admin/modules/bibliography/submenu.php:26
 msgid "Export Data"
-msgstr ""
+msgstr "تصدير البيانات"
 
 #: admin/modules/bibliography/submenu.php:26
 msgid "Export Bibliographic Data To CSV format"
-msgstr ""
+msgstr "تصدير البيانات الببليوغرافية بتنسيق CSV"
 
 #: admin/modules/bibliography/submenu.php:27
 msgid "Mass Nodes Data Removal"
-msgstr ""
+msgstr "إزالة بيانات العقد بشكل جماعي"
 
 #: admin/modules/master_file/author.php:42
 #: admin/modules/master_file/author.php:142
@@ -764,27 +764,27 @@ msgstr ""
 #: admin/modules/master_file/supplier.php:142
 #: admin/modules/master_file/topic.php:42 admin/modules/master_file/topic.php:143
 msgid "You don't have enough privileges to access this area!"
-msgstr ""
+msgstr "ليست لديك صلاحيات كافية للوصول إلى هذه المنطقة!"
 
 #: admin/modules/master_file/author.php:50
 msgid "Author name can't be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون اسم المؤلف فارغًا"
 
 #: admin/modules/master_file/author.php:70
 msgid "Author Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات المؤلف بنجاح"
 
 #: admin/modules/master_file/author.php:72
 msgid "Author Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات المؤلف. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/author.php:79
 msgid "New Author Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات المؤلف الجديد بنجاح"
 
 #: admin/modules/master_file/author.php:81
 msgid "Author Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات المؤلف. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/author.php:123
 #: admin/modules/master_file/submenu.php:26
@@ -795,17 +795,17 @@ msgstr ""
 
 #: admin/modules/master_file/author.php:127
 msgid "Add New Author"
-msgstr ""
+msgstr "إضافة مؤلف جديد"
 
 #: admin/modules/master_file/author.php:128
 msgid "Author List"
-msgstr ""
+msgstr "قائمة المؤلفين"
 
 #: admin/modules/master_file/author.php:176
 #: admin/modules/master_file/author.php:198
 #: admin/modules/master_file/author.php:203
 msgid "Authority Type"
-msgstr ""
+msgstr "نوع الاستناد"
 
 #: admin/modules/master_file/author.php:178
 #: admin/modules/master_file/author.php:199
@@ -814,51 +814,51 @@ msgstr ""
 #: admin/modules/master_file/topic.php:179 admin/modules/master_file/topic.php:200
 #: admin/modules/master_file/topic.php:205
 msgid "Authority Files"
-msgstr ""
+msgstr "ملفات الاستناد"
 
 #: admin/modules/master_file/author.php:182
 msgid "You are going to edit author data"
-msgstr ""
+msgstr "أنت على وشك تحرير بيانات المؤلف"
 
 #: admin/modules/master_file/doc_language.php:50
 msgid "Language ID or Name can't be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون معرّف اللغة أو اسمها فارغًا"
 
 #: admin/modules/master_file/doc_language.php:69
 msgid "Language Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات اللغة بنجاح"
 
 #: admin/modules/master_file/doc_language.php:73
 msgid "Language Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات اللغة. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/doc_language.php:80
 msgid "New Language Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات اللغة الجديدة بنجاح"
 
 #: admin/modules/master_file/doc_language.php:82
 msgid "Language Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات اللغة. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/doc_language.php:124
 msgid "Document Language"
-msgstr ""
+msgstr "لغة الوثيقة"
 
 #: admin/modules/master_file/doc_language.php:128
 msgid "Add New Language"
-msgstr ""
+msgstr "إضافة لغة جديدة"
 
 #: admin/modules/master_file/doc_language.php:129
 msgid "Language List"
-msgstr ""
+msgstr "قائمة اللغات"
 
 #: admin/modules/master_file/doc_language.php:172
 msgid "Language Code"
-msgstr ""
+msgstr "رمز اللغة"
 
 #: admin/modules/master_file/doc_language.php:177
 msgid "You are going to edit language data"
-msgstr ""
+msgstr "أنت على وشك تحرير بيانات اللغة"
 
 #: admin/modules/master_file/frequency.php:41
 #: admin/modules/master_file/frequency.php:141
@@ -872,64 +872,64 @@ msgstr ""
 #: admin/modules/system/nodes_poll.php:43 admin/modules/system/sys_log.php:43
 #: admin/modules/system/user_group.php:35
 msgid "You don't have enough privileges to view this section"
-msgstr ""
+msgstr "ليست لديك صلاحيات كافية لعرض هذا القسم"
 
 #: admin/modules/master_file/frequency.php:70
 msgid "Frequency Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات التكرار بنجاح"
 
 #: admin/modules/master_file/frequency.php:72
 msgid "Frequency Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات التكرار. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/frequency.php:78
 msgid "New Frequency Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات التكرار الجديدة بنجاح"
 
 #: admin/modules/master_file/frequency.php:80
 msgid "Frequency Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات التكرار. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/frequency.php:126
 msgid "Add New Frequency"
-msgstr ""
+msgstr "إضافة تكرار جديد"
 
 #: admin/modules/master_file/frequency.php:127
 msgid "Frequency Available"
-msgstr ""
+msgstr "التكرارات المتاحة"
 
 #: admin/modules/master_file/frequency.php:180
 #: admin/modules/master_file/frequency.php:206
 #: admin/modules/master_file/frequency.php:212
 msgid "Time Increment"
-msgstr ""
+msgstr "الزيادة الزمنية"
 
 #: admin/modules/master_file/frequency.php:182
 msgid "Day"
-msgstr ""
+msgstr "يوم"
 
 #: admin/modules/master_file/frequency.php:183
 msgid "Week"
-msgstr ""
+msgstr "أسبوع"
 
 #: admin/modules/master_file/frequency.php:184
 #: simbio2/simbio_GUI/form_maker/simbio_form_element.inc.php:270
 msgid "Month"
-msgstr ""
+msgstr "شهر"
 
 #: admin/modules/master_file/frequency.php:185
 msgid "Year"
-msgstr ""
+msgstr "سنة"
 
 #: admin/modules/master_file/frequency.php:186
 #: admin/modules/master_file/frequency.php:207
 #: admin/modules/master_file/frequency.php:213
 msgid "Time Unit"
-msgstr ""
+msgstr "وحدة الزمن"
 
 #: admin/modules/master_file/frequency.php:190
 msgid "You are going to edit Frequency data"
-msgstr ""
+msgstr "أنت على وشك تحرير بيانات التكرار"
 
 #: admin/modules/master_file/index.php:54
 msgid "GMD Code And Name can't be empty"

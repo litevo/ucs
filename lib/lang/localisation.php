@@ -57,7 +57,7 @@ $domain = 'messages';
 $encoding = 'UTF-8';
 
 // set language to use
-T_setlocale(LC_ALL, $locale);
+T_setlocale(LC_MESSAGES, $locale);
 // set locales dictionary location
 _bindtextdomain($domain, LANGUAGES_BASE_DIR.'locale');
 // codeset

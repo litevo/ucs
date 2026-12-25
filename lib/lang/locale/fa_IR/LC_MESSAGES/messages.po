@@ -1392,200 +1392,200 @@ msgstr "شما در حال به‌روزرسانی اطلاعات محتوا ه�
 
 #: admin/modules/system/index.php:49 admin/modules/system/submenu.php:26
 msgid "System Configuration"
-msgstr ""
+msgstr "پیکربندی سیستم"
 
 #: admin/modules/system/index.php:93
 msgid "Settings saved. Refreshing page"
-msgstr ""
+msgstr "تنظیمات ذخیره شد. صفحه در حال تازه‌سازی است"
 
 #: admin/modules/system/index.php:100
 msgid "Save Settings"
-msgstr ""
+msgstr "ذخیره تنظیمات"
 
 #: admin/modules/system/index.php:114
 msgid "Library Name"
-msgstr ""
+msgstr "نام کتابخانه"
 
 #: admin/modules/system/index.php:117
 msgid "Library Subname"
-msgstr ""
+msgstr "زیرعنوان کتابخانه"
 
 #: admin/modules/system/index.php:131
 msgid "OPAC Template"
-msgstr ""
+msgstr "قالب فهرست عمومی (OPAC)"
 
 #: admin/modules/system/index.php:135
 msgid "Default App. Language"
-msgstr ""
+msgstr "زبان پیش‌فرض برنامه"
 
 #: admin/modules/system/index.php:143
 msgid "Number Of Collections To Show In OPAC Result List"
-msgstr ""
+msgstr "تعداد مجموعه‌ها برای نمایش در نتایج فهرست عمومی"
 
 #: admin/modules/system/index.php:147 admin/modules/system/index.php:153
 msgid "Disable"
-msgstr ""
+msgstr "غیرفعال‌کردن"
 
 #: admin/modules/system/index.php:148 admin/modules/system/index.php:154
 msgid "Enable"
-msgstr ""
+msgstr "فعال‌کردن"
 
 #: admin/modules/system/index.php:149
 msgid "OPAC XML Detail"
-msgstr ""
+msgstr "جزئیات XML فهرست عمومی"
 
 #: admin/modules/system/index.php:155
 msgid "OPAC XML Result"
-msgstr ""
+msgstr "نتیجه XML فهرست عمومی"
 
 #: admin/modules/system/index.php:158
 msgid "Session Login Timeout"
-msgstr ""
+msgstr "مهلت نشست ورود"
 
 #: admin/modules/system/module.php:50
 msgid "Module name and path can't be empty"
-msgstr ""
+msgstr "نام و مسیر ماژول نمی‌توانند خالی باشند"
 
 #: admin/modules/system/module.php:73
 msgid "Module Data Successfully Updated"
-msgstr ""
+msgstr "اطلاعات ماژول با موفقیت به‌روزرسانی شد"
 
 #: admin/modules/system/module.php:75
 msgid "Module Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "به‌روزرسانی اطلاعات ماژول ناموفق بود. لطفاً با مدیر سیستم تماس بگیرید"
 
 #: admin/modules/system/module.php:86
 msgid "New Module Data Successfully Saved"
-msgstr ""
+msgstr "اطلاعات ماژول جدید با موفقیت ذخیره شد"
 
 #: admin/modules/system/module.php:88
 msgid "Module Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "ذخیره اطلاعات ماژول ناموفق بود. لطفاً با مدیر سیستم تماس بگیرید"
 
 #: admin/modules/system/module.php:139 admin/modules/system/submenu.php:32
 msgid "Modules"
-msgstr ""
+msgstr "ماژول‌ها"
 
 #: admin/modules/system/module.php:143
 msgid "Add New Modules"
-msgstr ""
+msgstr "افزودن ماژول جدید"
 
 #: admin/modules/system/module.php:144
 msgid "Modules List"
-msgstr ""
+msgstr "فهرست ماژول‌ها"
 
 #: admin/modules/system/module.php:184 admin/modules/system/module.php:204
 #: admin/modules/system/module_priv_form.inc.php:25
 msgid "Module Name"
-msgstr ""
+msgstr "نام ماژول"
 
 #: admin/modules/system/module.php:186
 msgid "Module Path"
-msgstr ""
+msgstr "مسیر ماژول"
 
 #: admin/modules/system/module.php:188 admin/modules/system/module.php:205
 msgid "Module Description"
-msgstr ""
+msgstr "توضیحات ماژول"
 
 #: admin/modules/system/module.php:192
 msgid "You are going to edit data"
-msgstr ""
+msgstr "شما در حال ویرایش داده‌ها هستید"
 
 #: admin/modules/system/module_priv_form.inc.php:25
 msgid "Read"
-msgstr ""
+msgstr "خواندن"
 
 #: admin/modules/system/module_priv_form.inc.php:25
 msgid "Write"
-msgstr ""
+msgstr "نوشتن"
 
 #: admin/modules/system/nodes_poll.php:49
 msgid "Nodes poll cleared!"
-msgstr ""
+msgstr "صف درخواست‌های گره‌ها پاک شد!"
 
 #: admin/modules/system/nodes_poll.php:59 admin/modules/system/submenu.php:35
 msgid "Nodes Poll"
-msgstr ""
+msgstr "صف درخواست‌های گره‌ها"
 
 #: admin/modules/system/nodes_poll.php:64
 msgid "Are you SURE to completely clear nodes poll!"
-msgstr ""
+msgstr "آیا مطمئن هستید که صف درخواست‌های گره‌ها کاملاً پاک شود؟"
 
 #: admin/modules/system/nodes_poll.php:64
 msgid "CLEAR ALL NODES POLL"
-msgstr ""
+msgstr "پاک‌کردن کامل صف درخواست‌های گره‌ها"
 
 #: admin/modules/system/nodes_poll.php:95
 msgid "IP Address"
-msgstr ""
+msgstr "نشانی IP"
 
 #: admin/modules/system/nodes_poll.php:96
 msgid "Request Start"
-msgstr ""
+msgstr "شروع درخواست"
 
 #: admin/modules/system/nodes_poll.php:97
 msgid "Request End"
-msgstr ""
+msgstr "پایان درخواست"
 
 #: admin/modules/system/nodes_poll.php:98
 msgid "Status"
-msgstr ""
+msgstr "وضعیت"
 
 #: admin/modules/system/submenu.php:23
 msgid "System"
-msgstr ""
+msgstr "سیستم"
 
 #: admin/modules/system/submenu.php:26
 msgid "Configure Global System Preferences"
-msgstr ""
+msgstr "پیکربندی تنظیمات عمومی سیستم"
 
 #: admin/modules/system/submenu.php:31
 msgid "Biblio Indexes"
-msgstr ""
+msgstr "نمایه‌های کتاب‌شناختی"
 
 #: admin/modules/system/submenu.php:31
 msgid "Bibliographic Indexes management"
-msgstr ""
+msgstr "مدیریت نمایه‌های کتاب‌شناختی"
 
 #: admin/modules/system/submenu.php:32
 msgid "Configure Application Modules"
-msgstr ""
+msgstr "پیکربندی ماژول‌های برنامه"
 
 #: admin/modules/system/submenu.php:33
 msgid "Manage Application User or Library Staff"
-msgstr ""
+msgstr "مدیریت کاربران برنامه یا کارکنان کتابخانه"
 
 #: admin/modules/system/submenu.php:34 admin/modules/system/user_group.php:162
 msgid "User Group"
-msgstr ""
+msgstr "گروه کاربری"
 
 #: admin/modules/system/submenu.php:34
 msgid "Manage Group of Application User"
-msgstr ""
+msgstr "مدیریت گروه‌های کاربران برنامه"
 
 #: admin/modules/system/submenu.php:35
 msgid "View Nodes Poll/Request"
-msgstr ""
+msgstr "مشاهده صف/درخواست‌های گره‌ها"
 
 #: admin/modules/system/submenu.php:37 admin/modules/system/sys_log.php:71
 msgid "System Log"
-msgstr ""
+msgstr "گزارش سیستم"
 
 #: admin/modules/system/submenu.php:37
 msgid "View Application System Log"
-msgstr ""
+msgstr "مشاهده گزارش سیستم برنامه"
 
 #: admin/modules/system/submenu.php:38
 msgid "Backup Application Database"
-msgstr ""
+msgstr "پشتیبان‌گیری از پایگاه داده برنامه"
 
 #: admin/modules/system/sys_log.php:51
 msgid "SENAYAN system logs record"
-msgstr ""
+msgstr "ثبت گزارش‌های سیستم SENAYAN"
 
 #: admin/modules/system/sys_log.php:61
 msgid "System Log data completely cleared!"
-msgstr ""
+msgstr "داده‌های گزارش سیستم کاملاً پاک شدند!"
 
 #: admin/modules/system/sys_log.php:76
 msgid ""
@@ -1594,60 +1594,60 @@ msgstr ""
 
 #: admin/modules/system/sys_log.php:76
 msgid "CLEAR LOGS"
-msgstr ""
+msgstr "پاک‌کردن گزارش‌ها"
 
 #: admin/modules/system/sys_log.php:77
 msgid "Save Logs record to file?"
-msgstr ""
+msgstr "رکوردهای گزارش در فایل ذخیره شوند؟"
 
 #: admin/modules/system/sys_log.php:77
 msgid "Save Logs To File"
-msgstr ""
+msgstr "ذخیره گزارش‌ها در فایل"
 
 #: admin/modules/system/sys_log.php:102
 msgid "Time"
-msgstr ""
+msgstr "زمان"
 
 #: admin/modules/system/sys_log.php:103 themes/classic/index_template.inc.php:61
 #: themes/default/index_template.inc.php:99
 msgid "Location"
-msgstr ""
+msgstr "مکان"
 
 #: admin/modules/system/sys_log.php:104
 msgid "Message"
-msgstr ""
+msgstr "پیام"
 
 #: admin/modules/system/ucs_biblio_indexer.inc.php:105
 msgid "Indexing: "
-msgstr ""
+msgstr "نمایه‌سازی: "
 
 #: admin/modules/system/ucs_biblio_indexer.inc.php:177
 msgid "indexed"
-msgstr ""
+msgstr "نمایه‌سازی شد"
 
 #: admin/modules/system/ucs_biblio_indexer.inc.php:180
 msgid "FAILED! (Error: "
-msgstr ""
+msgstr "ناموفق! (خطا: "
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:33
 msgid "Usage: "
-msgstr ""
+msgstr "نحوه استفاده: "
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:34
 msgid "<option>"
-msgstr ""
+msgstr "<option>"
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:35
 msgid "Where <option> can be one of: (reindex|empty|update)"
-msgstr ""
+msgstr "مقدار <option> می‌تواند یکی از این موارد باشد: (reindex|empty|update)"
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:36
 msgid "Index Information: "
-msgstr ""
+msgstr "اطلاعات نمایه: "
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:71
 msgid "Updating index. Please wait..."
-msgstr ""
+msgstr "در حال به‌روزرسانی نمایه. لطفاً صبر کنید..."
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:77
 #: admin/modules/system/ucs_biblio_indexes.sh.php:102
@@ -1664,47 +1664,47 @@ msgstr ""
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:88
 msgid "Recreating index table. Please wait..."
-msgstr ""
+msgstr "در حال ایجاد دوباره جدول نمایه. لطفاً صبر کنید..."
 
 #: admin/modules/system/user_group.php:49
 msgid "Group name can't be empty"
-msgstr ""
+msgstr "نام گروه نمی‌تواند خالی باشد"
 
 #: admin/modules/system/user_group.php:84
 msgid "Group Data Successfully Updated"
-msgstr ""
+msgstr "اطلاعات گروه با موفقیت به‌روزرسانی شد"
 
 #: admin/modules/system/user_group.php:86
 msgid "Group Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "به‌روزرسانی اطلاعات گروه ناموفق بود. لطفاً با مدیر سیستم تماس بگیرید"
 
 #: admin/modules/system/user_group.php:112
 msgid "New Group Data Successfully Saved"
-msgstr ""
+msgstr "اطلاعات گروه جدید با موفقیت ذخیره شد"
 
 #: admin/modules/system/user_group.php:114
 msgid "Group Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "ذخیره اطلاعات گروه ناموفق بود. لطفاً با مدیر سیستم تماس بگیرید"
 
 #: admin/modules/system/user_group.php:166
 msgid "Add New Group"
-msgstr ""
+msgstr "افزودن گروه جدید"
 
 #: admin/modules/system/user_group.php:167
 msgid "Group List"
-msgstr ""
+msgstr "فهرست گروه‌ها"
 
 #: admin/modules/system/user_group.php:207 admin/modules/system/user_group.php:234
 msgid "Group Name"
-msgstr ""
+msgstr "نام گروه"
 
 #: admin/modules/system/user_group.php:218
 msgid "Privileges"
-msgstr ""
+msgstr "سطوح دسترسی"
 
 #: admin/modules/system/user_group.php:223
 msgid "You are going to edit Group data"
-msgstr ""
+msgstr "شما در حال ویرایش اطلاعات گروه هستید"
 
 #: index.php:33
 msgid ""
@@ -1715,31 +1715,31 @@ msgstr ""
 #: lib/biblio_list_model.inc.php:179 lib/biblio_list_model.inc.php:200
 #: themes/litevo-rtl/detail_template.php:19 themes/litevo/detail_template.php:19
 msgid "Record Detail"
-msgstr ""
+msgstr "جزئیات رکورد"
 
 #: lib/biblio_list_model.inc.php:281
 msgid "Put marked selection into basket"
-msgstr ""
+msgstr "گزینه‌های علامت‌گذاری‌شده را به سبد اضافه کن"
 
 #: lib/common.inc.php:25 lib/contents/common.inc.php:32
 msgid "All Locations"
-msgstr ""
+msgstr "همه مکان‌ها"
 
 #: lib/common.inc.php:33 lib/contents/common.inc.php:50
 msgid "All GMD/Media"
-msgstr ""
+msgstr "همه انواع مدرک/رسانه"
 
 #: lib/content_list.inc.php:97
 msgid "There is no template for content list yet"
-msgstr ""
+msgstr "هنوز قالبی برای فهرست محتوا وجود ندارد"
 
 #: lib/contents/common.inc.php:41
 msgid "All Collections"
-msgstr ""
+msgstr "همه مجموعه‌ها"
 
 #: lib/contents/connection-test.inc.php:12
 msgid "SAHA / UCS"
-msgstr ""
+msgstr "ساهـا / UCS"
 
 #: lib/contents/connection-test.inc.php:13
 msgid "آزمایش اتصال کتابخانه"
@@ -1938,23 +1938,23 @@ msgstr ""
 
 #: lib/contents/default.inc.php:52
 msgid "The catalog search service is temporarily unavailable."
-msgstr ""
+msgstr "سرویس جستجوی فهرست موقتاً در دسترس نیست."
 
 #: lib/contents/default.inc.php:99
 msgid "Found  <strong>{biblio_list->num_rows}</strong> from your keywords"
-msgstr ""
+msgstr "با کلیدواژه‌های شما <strong>{biblio_list->num_rows}</strong> مورد یافت شد"
 
 #: lib/contents/default.inc.php:126
 msgid "The catalog search could not be completed. Please try again later."
-msgstr ""
+msgstr "جستجوی فهرست انجام نشد. لطفاً بعداً دوباره تلاش کنید."
 
 #: lib/contents/default.inc.php:128
 msgid "The catalog search could not be completed."
-msgstr ""
+msgstr "جستجوی فهرست انجام نشد."
 
 #: lib/contents/default.inc.php:132
 msgid "No results found. Please try a different search."
-msgstr ""
+msgstr "نتیجه‌ای یافت نشد. لطفاً عبارت دیگری را جستجو کنید."
 
 #: lib/contents/default.inc.php:143
 msgid ""
@@ -1964,23 +1964,23 @@ msgstr ""
 
 #: lib/contents/default.inc.php:152
 msgid "View Result in XML Format"
-msgstr ""
+msgstr "مشاهده نتیجه در قالب XML"
 
 #: lib/contents/default.inc.php:152
 msgid "XML Result"
-msgstr ""
+msgstr "نتیجه XML"
 
 #: lib/contents/login.inc.php:55
 msgid "Please supply valid username and password"
-msgstr ""
+msgstr "لطفاً نام کاربری و گذرواژه معتبر وارد کنید"
 
 #: lib/contents/login.inc.php:96
 msgid "Welcome to Library Automation, "
-msgstr ""
+msgstr "به سامانه خودکارسازی کتابخانه خوش آمدید، "
 
 #: lib/contents/login.inc.php:107
 msgid "Wrong Username or Password. ACCESS DENIED"
-msgstr ""
+msgstr "نام کاربری یا گذرواژه اشتباه است. دسترسی رد شد"
 
 #: lib/contents/login.inc.php:118
 msgid ""
@@ -1990,15 +1990,15 @@ msgstr ""
 
 #: lib/contents/login.inc.php:147
 msgid "Username"
-msgstr ""
+msgstr "نام کاربری"
 
 #: lib/contents/login.inc.php:149
 msgid "Password"
-msgstr ""
+msgstr "گذرواژه"
 
 #: lib/contents/login.inc.php:171
 msgid "Logon"
-msgstr ""
+msgstr "ورود"
 
 #: lib/contents/login.inc.php:172 themes/classic/index_template.inc.php:24
 #: themes/default/index_template.inc.php:41
@@ -2012,43 +2012,43 @@ msgstr "خانه"
 
 #: lib/contents/show_detail.inc.php:58
 msgid "The book details could not be loaded. Please try again later."
-msgstr ""
+msgstr "بارگذاری جزئیات کتاب ممکن نشد. لطفاً بعداً دوباره تلاش کنید."
 
 #: lib/contents/show_detail.inc.php:61
 msgid "The requested book could not be found."
-msgstr ""
+msgstr "کتاب درخواستی یافت نشد."
 
 #: lib/detail.inc.php:181
 msgid "Click to view others documents with this author"
-msgstr ""
+msgstr "برای مشاهده مدارک دیگر این نویسنده کلیک کنید"
 
 #: lib/detail.inc.php:195
 msgid "Click to view others documents with this subject"
-msgstr ""
+msgstr "برای مشاهده مدارک دیگر با این موضوع کلیک کنید"
 
 #: lib/detail.inc.php:240
 msgid "View node catalog data"
-msgstr ""
+msgstr "مشاهده داده‌های فهرست گره"
 
 #: lib/lang/localisation.php:70
 msgid "Arabic"
-msgstr ""
+msgstr "عربی"
 
 #: lib/lang/localisation.php:71
 msgid "German"
-msgstr ""
+msgstr "آلمانی"
 
 #: lib/lang/localisation.php:72
 msgid "English"
-msgstr ""
+msgstr "انگلیسی"
 
 #: lib/lang/localisation.php:73
 msgid "Espanol"
-msgstr ""
+msgstr "اسپانیایی"
 
 #: lib/lang/localisation.php:74
 msgid "Indonesian"
-msgstr ""
+msgstr "اندونزیایی"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:89
 msgid "DELETE"
@@ -2060,11 +2060,11 @@ msgstr "ویرایش"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:105
 msgid "Are You Sure Want to DELETE Selected Data?"
-msgstr ""
+msgstr "آیا مطمئن هستید که داده‌های انتخاب‌شده حذف شوند؟"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:109
 msgid "Delete Selected Data"
-msgstr ""
+msgstr "حذف داده‌های انتخاب‌شده"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:137
 msgid "ascendingly"
@@ -2126,16 +2126,16 @@ msgstr "داده‌ای وجود ندارد"
 #: themes/default/detail_template.php:9 themes/lightweight/detail_template.php:12
 #: themes/litevo-rtl/detail_template.php:23 themes/litevo/detail_template.php:23
 msgid "Collection Location"
-msgstr ""
+msgstr "محل مجموعه"
 
 #: themes/classic/detail_template.php:81 themes/default/detail_template.php:78
 #: themes/litevo-rtl/detail_template.php:10 themes/litevo/detail_template.php:10
 msgid "Back To Previous"
-msgstr ""
+msgstr "بازگشت به صفحه قبل"
 
 #: themes/classic/index_template.inc.php:25
 msgid "Union Catalog Information"
-msgstr ""
+msgstr "اطلاعات فهرستگان"
 
 #: themes/classic/index_template.inc.php:26
 msgid "Help"
@@ -2155,7 +2155,7 @@ msgstr "مجوز"
 
 #: themes/classic/index_template.inc.php:74
 msgid "This Software is Released Under"
-msgstr ""
+msgstr "این نرم‌افزار تحت مجوز زیر منتشر شده است"
 
 #: themes/classic/index_template.inc.php:74
 msgid "GNU GPL License"
@@ -2167,7 +2167,7 @@ msgstr "جستجوی سریع"
 
 #: themes/default/index_template.inc.php:42
 msgid "UCS Information"
-msgstr ""
+msgstr "اطلاعات UCS"
 
 #: themes/default/index_template.inc.php:54
 #: themes/default/index_template.inc.php:75
@@ -2177,7 +2177,7 @@ msgstr ""
 #: themes/litevo/index_template.inc.php:34 themes/litevo/index_template.inc.php:84
 #: themes/litevo/index_template.inc.php:118
 msgid "Advanced search"
-msgstr ""
+msgstr "جستجوی پیشرفته"
 
 #: themes/default/login_template.inc.php:42
 #: themes/litevo-rtl/login_template.inc.php:11
@@ -2187,35 +2187,35 @@ msgstr "ورود مدیر"
 
 #: themes/lightweight/detail_template.php:81
 msgid "Press &quot;Back&quot; Button on your browser to back to previous result"
-msgstr ""
+msgstr "برای بازگشت به نتیجه قبلی، دکمه &quot;Back&quot; مرورگر را فشار دهید"
 
 #: themes/lightweight/index_template.inc.php:21
 msgid "Library Information"
-msgstr ""
+msgstr "اطلاعات کتابخانه"
 
 #: themes/lightweight/index_template.inc.php:22
 msgid "Help on Search"
-msgstr ""
+msgstr "راهنمای جستجو"
 
 #: themes/lightweight/index_template.inc.php:23
 msgid "Full Site"
-msgstr ""
+msgstr "نمای کامل سایت"
 
 #: themes/lightweight/index_template.inc.php:45
 msgid "Change Language"
-msgstr ""
+msgstr "تغییر زبان"
 
 #: themes/litevo-rtl/detail_template.php:6 themes/litevo/detail_template.php:6
 msgid "Book cover and actions"
-msgstr ""
+msgstr "جلد کتاب و عملیات"
 
 #: themes/litevo-rtl/detail_template.php:8 themes/litevo/detail_template.php:8
 msgid "Record actions"
-msgstr ""
+msgstr "عملیات رکورد"
 
 #: themes/litevo-rtl/detail_template.php:13 themes/litevo/detail_template.php:13
 msgid "XML Detail"
-msgstr ""
+msgstr "جزئیات XML"
 
 #: themes/litevo-rtl/index_template.inc.php:13
 #: themes/litevo/index_template.inc.php:13

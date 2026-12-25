@@ -186,12 +186,11 @@ if (isset($sysconf['library_subname'])) {
     $sysconf['server']['subname'] = $sysconf['library_subname'];
 }
 
-// Initialize gettext only after the final language has been selected.
-require LIB_DIR.'lang'.DSEP.'localisation.php';
-
-
-// check for user language selection if we are not in admin areas
+// Select the public language before initializing gettext.
 if (stripos($_SERVER['PHP_SELF'], '/admin') === false) {
+    // Keep this allowlist in sync with lib/lang/localisation.php.
+    $available_locale_codes = array('ar_AR', 'en_US', 'fa_IR');
+
     if (isset($_GET['select_lang'])) {
         $select_lang = trim(strip_tags($_GET['select_lang']));
         if (in_array($select_lang, $available_locale_codes, true)) {
@@ -207,6 +206,9 @@ if (stripos($_SERVER['PHP_SELF'], '/admin') === false) {
         }
     }
 }
+
+// Initialize gettext only after the final language has been selected.
+require LIB_DIR.'lang'.DSEP.'localisation.php';
 
 // AJAX security
 $sysconf['ajaxsec_user'] = 'slimsajax';

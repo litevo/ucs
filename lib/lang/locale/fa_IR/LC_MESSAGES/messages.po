@@ -791,7 +791,7 @@ msgstr "ذخیره اطلاعات نویسنده ناموفق بود. لطفاً
 #: themes/litevo-rtl/index_template.inc.php:121
 #: themes/litevo/index_template.inc.php:121
 msgid "Author"
-msgstr ""
+msgstr "نویسنده"
 
 #: admin/modules/master_file/author.php:127
 msgid "Add New Author"
@@ -1288,7 +1288,7 @@ msgstr ""
 #: admin/modules/system/biblio_indexes.php:93
 #, php-format
 msgid "<strong>%d</strong> index records failed to indexed. The IDs are: %s"
-msgstr ""
+msgstr "نمایه‌سازی <strong>%d</strong> رکورد ناموفق بود. شناسه‌ها: %s"
 
 #: admin/modules/system/biblio_indexes.php:83
 #: admin/modules/system/ucs_biblio_indexes.sh.php:93
@@ -1660,7 +1660,7 @@ msgstr ""
 #: admin/modules/system/ucs_biblio_indexes.sh.php:104
 #, php-format
 msgid "%d index records failed to indexed. The IDs are: %s"
-msgstr ""
+msgstr "نمایه‌سازی %d رکورد ناموفق بود. شناسه‌ها: %s"
 
 #: admin/modules/system/ucs_biblio_indexes.sh.php:88
 msgid "Recreating index table. Please wait..."

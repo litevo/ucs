@@ -51,6 +51,11 @@ if (!defined('LANGUAGES_BASE_DIR')) {
 // set php-gettext library
 require LANGUAGES_BASE_DIR.'php-gettext'.DIRECTORY_SEPARATOR.'gettext.inc';
 
+// Resolve the active public-interface language before initializing gettext.
+$available_locale_codes = array('ar_AR', 'en_US', 'fa_IR');
+if (!isset($sysconf['default_lang']) || !in_array($sysconf['default_lang'], $available_locale_codes, true)) {
+    $sysconf['default_lang'] = 'en_US'; 
+}
 // gettext setup
 $locale = $sysconf['default_lang'];
 $domain = 'messages';

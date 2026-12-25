@@ -36,7 +36,7 @@ if (basename($_SERVER['PHP_SELF']) == basename(__FILE__)) {
 @date_default_timezone_set('Asia/Tehran');
 
 // ucs version
-define('UCS_VERSION', 'ucs-2.0');
+define('UCS_VERSION', 'ucs-3.0-dev');
 
 // redefine directory separator
 define('DSEP', DIRECTORY_SEPARATOR);
@@ -125,28 +125,20 @@ define('DB_PASSWORD', 'mypassword');
 require 'dbc.inc.php';
 
 // themes
-$sysconf['themes'] = 'litevo';
-
-// compability with slims
-$sysconf['template']['dir'] = 'themes';
-$sysconf['template']['theme'] = $sysconf['themes'];
+//$sysconf['themes'] = 'litevo';
 
 // catalog search result
 $sysconf['opac_result_num'] = 20;
 
 // language
-$sysconf['default_lang'] = 'en_US';
+//$sysconf['default_lang'] = 'en_US';
 
 // admin session timeout
 $sysconf['session_timeout'] = 7200;
 
-// XML
-$sysconf['enable_xml_detail'] = true;
-$sysconf['enable_xml_result'] = true;
-
 // names
-$sysconf['library_name'] = 'Union Catalog Server';
-$sysconf['library_subname'] = 'SLiMS';
+$sysconf['library_name'] = '';
+$sysconf['library_subname'] = '';
 
 /* SYSTEM LIBRARIES */
 // include utility library
@@ -155,7 +147,7 @@ require LIB_DIR.'utility.inc.php';
 require SIMBIO_BASE_DIR.'simbio_UTILS'.DIRECTORY_SEPARATOR.'simbio_security.inc.php';
 
 // check if we are in mobile browser mode
-if (utility::isMobileBrowser()) { define('LIGHTWEIGHT_MODE', 1); }
+//if (utility::isMobileBrowser()) { define('LIGHTWEIGHT_MODE', 1); }
 
 // load settings from database
 utility::loadSettings($dbs);
@@ -194,11 +186,9 @@ if (isset($sysconf['library_subname'])) {
     $sysconf['server']['subname'] = $sysconf['library_subname'];
 }
 
-// Resolve the active public-interface language before initializing gettext.
-$available_locale_codes = array('ar_AR', 'en_US', 'fa_IR');
-if (!isset($sysconf['default_lang']) || !in_array($sysconf['default_lang'], $available_locale_codes, true)) {
-    $sysconf['default_lang'] = 'en_US';
-}
+// Initialize gettext only after the final language has been selected.
+require LIB_DIR.'lang'.DSEP.'localisation.php';
+
 
 // check for user language selection if we are not in admin areas
 if (stripos($_SERVER['PHP_SELF'], '/admin') === false) {
@@ -218,9 +208,6 @@ if (stripos($_SERVER['PHP_SELF'], '/admin') === false) {
     }
 }
 
-// Initialize gettext only after the final language has been selected.
-require LIB_DIR.'lang'.DSEP.'localisation.php';
-
 // AJAX security
 $sysconf['ajaxsec_user'] = 'slimsajax';
 $sysconf['ajaxsec_passwd'] = 'passwdslimsajax';
@@ -232,11 +219,11 @@ $sysconf['baseurl'] = UCS_WEB_ROOT_DIR;
 $sysconf['https_enable'] = false;
 
 /* XML */
-$sysconf['enable_xml_detail'] = true;
-$sysconf['enable_xml_result'] = true;
+$sysconf['enable_xml_detail'] = false;
+$sysconf['enable_xml_result'] = false;
 
 // page footer info
-$sysconf['page_footer'] = 'SLiMS Union Catalog Server';
+$sysconf['page_footer'] = '';
 
 // mysqldump
 $sysconf['mysqldump'] = '/usr/bin/mysqldump';
@@ -330,9 +317,9 @@ if (defined('SESSION_AUTO_STARTED')) { @session_destroy(); }
 header('Content-type: text/html; charset=UTF-8');
 
 // redirect to mobile template on mobile mode
-if (defined('LIGHTWEIGHT_MODE') OR isset($_COOKIE['LIGHTWEIGHT_MODE'])) {
-    $sysconf['template']['theme'] = 'lightweight';
-    $sysconf['template']['css'] = $sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/style.css';
-    $sysconf['enable_xml_detail'] = false;
-    $sysconf['enable_xml_result'] = false;
-}
+// if (defined('LIGHTWEIGHT_MODE') OR isset($_COOKIE['LIGHTWEIGHT_MODE'])) {
+    // $sysconf['template']['theme'] = 'lightweight';
+    // $sysconf['template']['css'] = $sysconf['template']['dir'].'/'.$sysconf['template']['theme'].'/style.css';
+    // $sysconf['enable_xml_detail'] = false;
+    // $sysconf['enable_xml_result'] = false;
+// }

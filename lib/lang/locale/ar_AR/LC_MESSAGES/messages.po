@@ -933,137 +933,137 @@ msgstr "أنت على وشك تحرير بيانات التكرار"
 
 #: admin/modules/master_file/index.php:54
 msgid "GMD Code And Name can't be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون رمز ونوع المادة العام فارغين"
 
 #: admin/modules/master_file/index.php:73
 msgid "GMD Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات نوع المادة العام بنجاح"
 
 #: admin/modules/master_file/index.php:75
 msgid "GMD Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات نوع المادة العام. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/index.php:81
 msgid "New GMD Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات نوع المادة العام الجديدة بنجاح"
 
 #: admin/modules/master_file/index.php:83
 msgid "GMD Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات نوع المادة العام. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/index.php:125
 msgid "GMD (General Materi Designation)"
-msgstr ""
+msgstr "التعيين العام للمادة (GMD)"
 
 #: admin/modules/master_file/index.php:129
 msgid "Add New GMD"
-msgstr ""
+msgstr "إضافة نوع مادة عام جديد"
 
 #: admin/modules/master_file/index.php:130
 msgid "GMD List"
-msgstr ""
+msgstr "قائمة أنواع المواد العامة"
 
 #: admin/modules/master_file/index.php:173 admin/modules/master_file/index.php:192
 #: admin/modules/master_file/index.php:196
 msgid "GMD Code"
-msgstr ""
+msgstr "رمز نوع المادة العام"
 
 #: admin/modules/master_file/index.php:175 admin/modules/master_file/index.php:193
 #: admin/modules/master_file/index.php:197
 msgid "GMD Name"
-msgstr ""
+msgstr "اسم نوع المادة العام"
 
 #: admin/modules/master_file/index.php:179
 msgid "You are going to edit gmd data"
-msgstr ""
+msgstr "أنت على وشك تحرير بيانات نوع المادة العام"
 
 #: admin/modules/master_file/place.php:50
 msgid "Place Name can't be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون اسم المكان فارغًا"
 
 #: admin/modules/master_file/place.php:68
 msgid "Place Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات المكان بنجاح"
 
 #: admin/modules/master_file/place.php:70
 msgid "Place Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات المكان. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/place.php:77
 msgid "New Place Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات المكان الجديد بنجاح"
 
 #: admin/modules/master_file/place.php:79
 msgid "Place Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات المكان. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/place.php:125
 msgid "Add New Place"
-msgstr ""
+msgstr "إضافة مكان جديد"
 
 #: admin/modules/master_file/place.php:126
 msgid "Place List"
-msgstr ""
+msgstr "قائمة الأماكن"
 
 #: admin/modules/master_file/place.php:169 admin/modules/master_file/place.php:186
 #: admin/modules/master_file/place.php:189
 #: admin/modules/master_file/submenu.php:28
 msgid "Place Name"
-msgstr ""
+msgstr "اسم المكان"
 
 #: admin/modules/master_file/place.php:173
 msgid "You are going to edit place data"
-msgstr ""
+msgstr "أنت على وشك تحرير بيانات المكان"
 
 #: admin/modules/master_file/publisher.php:50
 msgid "Publisher Name can't be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون اسم الناشر فارغًا"
 
 #: admin/modules/master_file/publisher.php:68
 msgid "Publisher Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات الناشر بنجاح"
 
 #: admin/modules/master_file/publisher.php:70
 msgid "PUBLISHER Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات الناشر. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/publisher.php:77
 msgid "New Publisher Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات الناشر الجديد بنجاح"
 
 #: admin/modules/master_file/publisher.php:79
 msgid "Publisher Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات الناشر. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/publisher.php:125
 msgid "Add New Publisher"
-msgstr ""
+msgstr "إضافة ناشر جديد"
 
 #: admin/modules/master_file/publisher.php:126
 msgid "Publisher List"
-msgstr ""
+msgstr "قائمة الناشرين"
 
 #: admin/modules/master_file/publisher.php:169
 #: admin/modules/master_file/publisher.php:187
 #: admin/modules/master_file/publisher.php:191
 msgid "Publisher Name"
-msgstr ""
+msgstr "اسم الناشر"
 
 #: admin/modules/master_file/publisher.php:173
 msgid "You are going to edit publisher data"
-msgstr ""
+msgstr "أنت على وشك تحرير بيانات الناشر"
 
 #: admin/modules/master_file/submenu.php:24
 msgid "General Material Designation"
-msgstr ""
+msgstr "التعيين العام للمادة"
 
 #: admin/modules/master_file/submenu.php:25
 msgid "Document Publisher"
-msgstr ""
+msgstr "ناشر الوثيقة"
 
 #: admin/modules/master_file/submenu.php:26
 msgid "Document Authors"
-msgstr ""
+msgstr "مؤلفو الوثيقة"
 
 #: admin/modules/master_file/submenu.php:27
 #: admin/modules/master_file/topic.php:124 admin/modules/master_file/topic.php:172
@@ -1071,211 +1071,211 @@ msgstr ""
 #: themes/litevo-rtl/index_template.inc.php:122
 #: themes/litevo/index_template.inc.php:122
 msgid "Subject"
-msgstr ""
+msgstr "الموضوع"
 
 #: admin/modules/master_file/submenu.php:28
 msgid "Place"
-msgstr ""
+msgstr "المكان"
 
 #: admin/modules/master_file/submenu.php:29
 msgid "Doc. Language"
-msgstr ""
+msgstr "لغة الوثيقة"
 
 #: admin/modules/master_file/submenu.php:29
 msgid "Document Content Language"
-msgstr ""
+msgstr "لغة محتوى الوثيقة"
 
 #: admin/modules/master_file/supplier.php:50
 msgid "Supplier Name can't be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون اسم المورد فارغًا"
 
 #: admin/modules/master_file/supplier.php:74
 msgid "Supplier Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات المورد بنجاح"
 
 #: admin/modules/master_file/supplier.php:76
 msgid "Supplier Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات المورد. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/supplier.php:83
 msgid "New Supplier Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات المورد الجديد بنجاح"
 
 #: admin/modules/master_file/supplier.php:86
 msgid "Supplier Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات المورد. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/supplier.php:128
 msgid "Supplier"
-msgstr ""
+msgstr "المورد"
 
 #: admin/modules/master_file/supplier.php:128
 msgid "Add New Supplier"
-msgstr ""
+msgstr "إضافة مورد جديد"
 
 #: admin/modules/master_file/supplier.php:129
 msgid "Supplier List"
-msgstr ""
+msgstr "قائمة الموردين"
 
 #: admin/modules/master_file/supplier.php:171
 #: admin/modules/master_file/supplier.php:198
 #: admin/modules/master_file/supplier.php:204
 msgid "Supplier Name"
-msgstr ""
+msgstr "اسم المورد"
 
 #: admin/modules/master_file/supplier.php:173
 msgid "Address"
-msgstr ""
+msgstr "العنوان"
 
 #: admin/modules/master_file/supplier.php:175
 #: admin/modules/master_file/supplier.php:199
 #: admin/modules/master_file/supplier.php:205
 msgid "Contact"
-msgstr ""
+msgstr "جهة الاتصال"
 
 #: admin/modules/master_file/supplier.php:177
 #: admin/modules/master_file/supplier.php:200
 #: admin/modules/master_file/supplier.php:206
 msgid "Phone Number"
-msgstr ""
+msgstr "رقم الهاتف"
 
 #: admin/modules/master_file/supplier.php:179
 #: admin/modules/master_file/supplier.php:201
 #: admin/modules/master_file/supplier.php:207
 msgid "Fax Number"
-msgstr ""
+msgstr "رقم الفاكس"
 
 #: admin/modules/master_file/supplier.php:181
 msgid "Account Number"
-msgstr ""
+msgstr "رقم الحساب"
 
 #: admin/modules/master_file/supplier.php:185
 msgid "You are going to edit Supplier data"
-msgstr ""
+msgstr "أنت على وشك تحرير بيانات المورد"
 
 #: admin/modules/master_file/topic.php:50
 msgid "Subject can't be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون الموضوع فارغًا"
 
 #: admin/modules/master_file/topic.php:70
 msgid "Subject Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات الموضوع بنجاح"
 
 #: admin/modules/master_file/topic.php:72
 msgid "Subject Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات الموضوع. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/topic.php:79
 msgid "New Subject Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات الموضوع الجديد بنجاح"
 
 #: admin/modules/master_file/topic.php:81
 msgid "Subject Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات الموضوع. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/master_file/topic.php:128
 msgid "Add New Subject"
-msgstr ""
+msgstr "إضافة موضوع جديد"
 
 #: admin/modules/master_file/topic.php:177 admin/modules/master_file/topic.php:199
 #: admin/modules/master_file/topic.php:204
 msgid "Subject Type"
-msgstr ""
+msgstr "نوع الموضوع"
 
 #: admin/modules/master_file/topic.php:183
 msgid "You are going to edit Subject data"
-msgstr ""
+msgstr "أنت على وشك تحرير بيانات الموضوع"
 
 #: admin/modules/system/app_user.php:62
 msgid "User Name or Real Name can't be empty"
-msgstr ""
+msgstr "لا يمكن أن يكون اسم المستخدم أو الاسم الحقيقي فارغًا"
 
 #: admin/modules/system/app_user.php:65
 msgid "Login username or Real Name is probihited!"
-msgstr ""
+msgstr "اسم المستخدم أو الاسم الحقيقي هذا غير مسموح به!"
 
 #: admin/modules/system/app_user.php:68
 msgid "Password confirmation does not match. See if your Caps Lock key is on!"
-msgstr ""
+msgstr "تأكيد كلمة المرور غير مطابق. تحقق مما إذا كان مفتاح Caps Lock قيد التشغيل!"
 
 #: admin/modules/system/app_user.php:102
 msgid "User Data Successfully Updated"
-msgstr ""
+msgstr "تم تحديث بيانات المستخدم بنجاح"
 
 #: admin/modules/system/app_user.php:104
 msgid "User Data FAILED to Updated. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل تحديث بيانات المستخدم. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/system/app_user.php:112
 msgid "New User Data Successfully Saved"
-msgstr ""
+msgstr "تم حفظ بيانات المستخدم الجديد بنجاح"
 
 #: admin/modules/system/app_user.php:114
 msgid "User Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
+msgstr "فشل حفظ بيانات المستخدم. يرجى الاتصال بمسؤول النظام"
 
 #: admin/modules/system/app_user.php:163 admin/modules/system/submenu.php:33
 msgid "System Users"
-msgstr ""
+msgstr "مستخدمو النظام"
 
 #: admin/modules/system/app_user.php:167
 msgid "Add New User"
-msgstr ""
+msgstr "إضافة مستخدم جديد"
 
 #: admin/modules/system/app_user.php:168
 msgid "User List"
-msgstr ""
+msgstr "قائمة المستخدمين"
 
 #: admin/modules/system/app_user.php:223 admin/modules/system/app_user.php:268
 msgid "Login Username"
-msgstr ""
+msgstr "اسم المستخدم لتسجيل الدخول"
 
 #: admin/modules/system/app_user.php:225 admin/modules/system/app_user.php:267
 #: admin/modules/system/app_user.php:272 admin/modules/system/app_user.php:273
 msgid "Real Name"
-msgstr ""
+msgstr "الاسم الحقيقي"
 
 #: admin/modules/system/app_user.php:239
 msgid "Group(s)"
-msgstr ""
+msgstr "المجموعات"
 
 #: admin/modules/system/app_user.php:242
 msgid "New Password"
-msgstr ""
+msgstr "كلمة المرور الجديدة"
 
 #: admin/modules/system/app_user.php:244
 msgid "Confirm New Password"
-msgstr ""
+msgstr "تأكيد كلمة المرور الجديدة"
 
 #: admin/modules/system/app_user.php:248
 msgid "You are going to edit user profile"
-msgstr ""
+msgstr "أنت على وشك تحرير ملف المستخدم"
 
 #: admin/modules/system/app_user.php:249
 msgid "Leave Password field blank if you don't want to change the password"
-msgstr ""
+msgstr "اترك حقل كلمة المرور فارغًا إذا كنت لا تريد تغييرها"
 
 #: admin/modules/system/app_user.php:269 admin/modules/system/app_user.php:274
 msgid "Last Login"
-msgstr ""
+msgstr "آخر تسجيل دخول"
 
 #: admin/modules/system/backup.php:45 admin/modules/system/submenu.php:38
 msgid "Database Backup"
-msgstr ""
+msgstr "نسخ قاعدة البيانات احتياطيًا"
 
 #: admin/modules/system/backup.php:49
 msgid "Start New Backup"
-msgstr ""
+msgstr "بدء نسخة احتياطية جديدة"
 
 #: admin/modules/system/biblio_indexes.php:53
 #: admin/modules/system/ucs_biblio_indexes.sh.php:60
 msgid "Index table truncated!"
-msgstr ""
+msgstr "تم تفريغ جدول الفهرس!"
 
 #: admin/modules/system/biblio_indexes.php:55
 #: admin/modules/system/ucs_biblio_indexes.sh.php:62
 msgid "Index table FAILED to truncated, probably because of database query error!"
-msgstr ""
+msgstr "فشل تفريغ جدول الفهرس، ربما بسبب خطأ في استعلام قاعدة البيانات!"
 
 #: admin/modules/system/biblio_indexes.php:69
 #, php-format
@@ -1293,7 +1293,7 @@ msgstr ""
 #: admin/modules/system/biblio_indexes.php:83
 #: admin/modules/system/ucs_biblio_indexes.sh.php:93
 msgid "Please empty the Index first before re-creating the Index"
-msgstr ""
+msgstr "يرجى تفريغ الفهرس أولاً قبل إعادة إنشائه"
 
 #: admin/modules/system/biblio_indexes.php:91
 #, php-format
@@ -1304,91 +1304,91 @@ msgstr ""
 
 #: admin/modules/system/biblio_indexes.php:104
 msgid "UCS Bibliographic Index"
-msgstr ""
+msgstr "الفهرس الببليوغرافي لـ UCS"
 
 #: admin/modules/system/biblio_indexes.php:109
 msgid "Emptying Index"
-msgstr ""
+msgstr "إفراغ الفهرس"
 
 #: admin/modules/system/biblio_indexes.php:110
 msgid "Re-create Index"
-msgstr ""
+msgstr "إعادة إنشاء الفهرس"
 
 #: admin/modules/system/biblio_indexes.php:111
 msgid "Update Index"
-msgstr ""
+msgstr "تحديث الفهرس"
 
 #: admin/modules/system/biblio_indexes.php:114
 msgid "Bibliographic Index will speed up UCS catalog search"
-msgstr ""
+msgstr "سيؤدي الفهرس الببليوغرافي إلى تسريع البحث في فهرس UCS"
 
 #: admin/modules/system/biblio_indexes.php:128
 #: admin/modules/system/ucs_biblio_indexes.sh.php:46
 #, php-format
 msgid "Total data on bibliography: %d records."
-msgstr ""
+msgstr "إجمالي البيانات الببليوغرافية: %d سجل."
 
 #: admin/modules/system/biblio_indexes.php:129
 #: admin/modules/system/ucs_biblio_indexes.sh.php:47
 #, php-format
 msgid "Total indexed data: %d records."
-msgstr ""
+msgstr "إجمالي البيانات المفهرسة: %d سجل."
 
 #: admin/modules/system/biblio_indexes.php:130
 #: admin/modules/system/ucs_biblio_indexes.sh.php:48
 #, php-format
 msgid "Unindexed data: %d records."
-msgstr ""
+msgstr "البيانات غير المفهرسة: %d سجل."
 
 #: admin/modules/system/content.php:52
 msgid "Title or Path can't be empty!"
-msgstr ""
+msgstr "لا يمكن أن يكون العنوان أو المسار فارغًا!"
 
 #: admin/modules/system/content.php:74
 msgid "Content data updated"
-msgstr ""
+msgstr "تم تحديث بيانات المحتوى"
 
 #: admin/modules/system/content.php:76
 msgid "Content data FAILED to update!"
-msgstr ""
+msgstr "فشل تحديث بيانات المحتوى!"
 
 #: admin/modules/system/content.php:84
 msgid "Content data saved"
-msgstr ""
+msgstr "تم حفظ بيانات المحتوى"
 
 #: admin/modules/system/content.php:86
 msgid "Content data FAILED to save!"
-msgstr ""
+msgstr "فشل حفظ بيانات المحتوى!"
 
 #: admin/modules/system/content.php:134 admin/modules/system/submenu.php:28
 msgid "Content"
-msgstr ""
+msgstr "المحتوى"
 
 #: admin/modules/system/content.php:138
 msgid "Add New Content"
-msgstr ""
+msgstr "إضافة محتوى جديد"
 
 #: admin/modules/system/content.php:139
 msgid "Content List"
-msgstr ""
+msgstr "قائمة المحتوى"
 
 #: admin/modules/system/content.php:183 admin/modules/system/content.php:216
 #: admin/modules/system/content.php:220
 msgid "Content Title"
-msgstr ""
+msgstr "عنوان المحتوى"
 
 #: admin/modules/system/content.php:185 admin/modules/system/content.php:217
 #: admin/modules/system/content.php:221
 msgid "Path (Must be unique)"
-msgstr ""
+msgstr "المسار (يجب أن يكون فريدًا)"
 
 #: admin/modules/system/content.php:187
 msgid "Content Description"
-msgstr ""
+msgstr "وصف المحتوى"
 
 #: admin/modules/system/content.php:191
 msgid "You are going to update Content data"
-msgstr ""
+msgstr "أنت على وشك تحديث بيانات المحتوى"
 
 #: admin/modules/system/index.php:49 admin/modules/system/submenu.php:26
 msgid "System Configuration"

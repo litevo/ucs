@@ -1,4170 +1,2574 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Senayan3\n"
+"Project-Id-Version: UCS\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-04-04 13:07+0700\n"
-"PO-Revision-Date: 2010-04-04 13:35+0700\n"
-"Last-Translator: M. Rasyid Ridho <rasyidridho@gmail.com>\n"
-"Language-Team: M. Rasyid Ridho. Miranti Heras Tuwinda <rasyidridho@gmail.com, windaa_4588@rocketmail.com>\n"
+"POT-Creation-Date: 2026-12-25 20:19+0330\n"
+"PO-Revision-Date: 2026-12-25 20:20+0330\n"
+"Last-Translator: Arif Syamsudin <buitenzorg812@gmail.com>\n"
+"Language-Team: \n"
+"Language: ar_SA\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Poedit-Language: Arabic\n"
-"X-Poedit-Country: INDONESIA\n"
-"X-Poedit-SourceCharset: utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: __;_ngettext:1,2\n"
-"X-Poedit-Basepath: ../../../../../\n"
+"X-Poedit-Basepath: ../../../../..\n"
+"X-Generator: Poedit 2.2\n"
 "X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: js\n"
 
-#: index.php:37
-#: ucs/index.php:30
-msgid "Web Online Public Access Catalog - Use the search options to find documents quickly"
-msgstr "فحص الكل"
-
-#: index.php:46
-msgid "You are currently Logged on as member"
-msgstr "أنت بصدد تسجيل دخول كالأعضاء "
-
-#: index.php:46
-msgid "LOGOUT"
-msgstr "تسجيل الخروج"
-
-#: sysconfig.inc.php:325
-#: ucs/ucsysconfig.inc.php:242
-msgid "Personal Name"
-msgstr "اسم الشخصية"
-
-#: sysconfig.inc.php:326
-#: ucs/ucsysconfig.inc.php:243
-msgid "Organizational Body"
-msgstr "الهيئة التنظيمية"
-
-#: sysconfig.inc.php:327
-#: ucs/ucsysconfig.inc.php:244
-msgid "Conference"
-msgstr "مؤتمر"
-
-#: sysconfig.inc.php:330
-#: ucs/ucsysconfig.inc.php:247
-msgid "Topic"
-msgstr "الموضوع"
-
-#: sysconfig.inc.php:331
-#: ucs/ucsysconfig.inc.php:248
-msgid "Geographic"
-msgstr "الجغرافية"
-
-#: sysconfig.inc.php:332
-#: ucs/ucsysconfig.inc.php:249
-msgid "Name"
-msgstr "اسم"
-
-#: sysconfig.inc.php:333
-#: ucs/ucsysconfig.inc.php:250
-msgid "Temporal"
-msgstr "الزمانية"
-
-#: sysconfig.inc.php:334
-#: ucs/ucsysconfig.inc.php:251
-msgid "Genre"
-msgstr "النوع"
-
-#: sysconfig.inc.php:335
-#: ucs/ucsysconfig.inc.php:252
-msgid "Occupation"
-msgstr "الاحتلال"
-
-#: sysconfig.inc.php:338
-#: ucs/ucsysconfig.inc.php:255
-msgid "Primary Author"
-msgstr "كاتب الابتدائية"
-
-#: sysconfig.inc.php:339
-#: ucs/ucsysconfig.inc.php:256
-msgid "Additional Author"
-msgstr "كاتب إضافية"
-
-#: sysconfig.inc.php:340
-#: ucs/ucsysconfig.inc.php:257
-msgid "Editor"
-msgstr "المحرر"
-
-#: sysconfig.inc.php:341
-#: ucs/ucsysconfig.inc.php:258
-msgid "Translator"
-msgstr "المترجم"
-
-#: sysconfig.inc.php:342
-#: ucs/ucsysconfig.inc.php:259
-msgid "Director"
-msgstr "المخرج"
-
-#: sysconfig.inc.php:343
-#: ucs/ucsysconfig.inc.php:260
-msgid "Producer"
-msgstr "المنتج"
-
-#: sysconfig.inc.php:344
-#: ucs/ucsysconfig.inc.php:261
-msgid "Composer"
-msgstr "مؤلف الموسيقى"
-
-#: sysconfig.inc.php:345
-#: ucs/ucsysconfig.inc.php:262
-msgid "Illustrator"
-msgstr "المصور"
-
-#: sysconfig.inc.php:346
-#: ucs/ucsysconfig.inc.php:263
-msgid "Creator"
-msgstr "المبدع"
-
-#: sysconfig.inc.php:347
-#: ucs/ucsysconfig.inc.php:264
-msgid "Contributor"
-msgstr "المساهم"
-
-#: ucs/themes/default/custom_frontpage_record.inc.php:7
-#: ucs/themes/default/detail_template.php:16
-#: ucs/themes/lightweight/custom_frontpage_record.inc.php:7
-msgid "Edition"
-msgstr "الطبعة"
-
-#: ucs/themes/default/custom_frontpage_record.inc.php:8
-#: ucs/themes/default/detail_template.php:24
-#: ucs/themes/default/index_template.inc.php:55
-#: ucs/themes/lightweight/custom_frontpage_record.inc.php:8
-msgid "ISBN/ISSN"
-msgstr "رقم الكتاب/رقم مسلسل"
-
-#: ucs/themes/default/custom_frontpage_record.inc.php:9
-#: ucs/themes/default/detail_template.php:64
-#: ucs/themes/lightweight/custom_frontpage_record.inc.php:9
-msgid "Collation"
-msgstr "الترتيب"
-
-#: ucs/themes/default/custom_frontpage_record.inc.php:10
-#: ucs/themes/default/detail_template.php:41
-#: ucs/themes/lightweight/custom_frontpage_record.inc.php:10
-msgid "Series Title"
-msgstr "سلسلة العنوان"
-
-#: ucs/themes/default/custom_frontpage_record.inc.php:11
-#: ucs/themes/default/detail_template.php:20
-#: ucs/themes/lightweight/custom_frontpage_record.inc.php:11
-msgid "Call Number"
-msgstr "رقم التصنيف"
-
-#: ucs/themes/default/custom_frontpage_record.inc.php:12
-#: ucs/themes/default/detail_template.php:12
-#, fuzzy
-msgid "Collection Location"
-msgstr "كل اﻻماكن"
-
-#: ucs/themes/default/detail_template.php:8
-#: ucs/themes/default/index_template.inc.php:49
-msgid "Title"
-msgstr "عنوان كتاب"
-
-#: ucs/themes/default/detail_template.php:29
-#: ucs/themes/default/index_template.inc.php:51
-msgid "Author(s)"
-msgstr "المؤلف"
-
-#: ucs/themes/default/detail_template.php:33
-#: ucs/themes/default/index_template.inc.php:53
-msgid "Subject(s)"
-msgstr "الموضوع"
-
-#: ucs/themes/default/detail_template.php:37
-msgid "Classification"
-msgstr "رقم التصنيف"
-
-#: ucs/themes/default/detail_template.php:44
-#: ucs/themes/default/index_template.inc.php:57
-msgid "GMD"
-msgstr "المواد الأولية"
-
-#: ucs/themes/default/detail_template.php:48
-msgid "Language"
-msgstr "اللغة"
-
-#: ucs/themes/default/detail_template.php:52
-msgid "Publisher"
-msgstr "الناشر"
-
-#: ucs/themes/default/detail_template.php:56
-msgid "Publishing Year"
-msgstr "سنة النشر"
-
-#: ucs/themes/default/detail_template.php:60
-msgid "Publishing Place"
-msgstr "مكان النشر"
-
-#: ucs/themes/default/detail_template.php:68
-msgid "Abstract/Notes"
-msgstr "مجردة / ملاحظات"
-
-#: ucs/themes/default/detail_template.php:72
-msgid "Specific Detail Info"
-msgstr "معلومات تفصيلية محددة"
-
-#: ucs/themes/default/detail_template.php:76
-msgid "Image"
-msgstr "الصور"
-
-#: ucs/themes/default/detail_template.php:81
-msgid "Back To Previous"
-msgstr "إلى الوراء"
-
-#: ucs/themes/default/index_template.inc.php:24
-msgid "Home"
-msgstr " الصفحة الرئيسية"
-
-#: ucs/themes/default/index_template.inc.php:25
-#, fuzzy
-msgid "Union Catalog Information"
-msgstr "معلومات المكتبة"
-
-#: ucs/themes/default/index_template.inc.php:26
-msgid "Help"
-msgstr "مساعدة"
-
-#: ucs/themes/default/index_template.inc.php:38
-msgid "Select Language"
-msgstr "اختيار اللغة"
-
-#: ucs/themes/default/index_template.inc.php:47
-msgid "Advanced Search"
-msgstr "بحث متقدم"
-
-#: ucs/themes/default/index_template.inc.php:61
-msgid "Location"
-msgstr "موقع"
-
-#: ucs/themes/default/index_template.inc.php:66
-#: ucs/themes/default/index_template.inc.php:90
-msgid "Search"
-msgstr "بحث"
-
-#: ucs/themes/default/index_template.inc.php:88
-#, fuzzy
-msgid "Quick Search"
-msgstr "ارجاع ميسرة"
-
-#: ucs/themes/lightweight/detail_template.php:76
-msgid "File Attachment"
-msgstr "ملف مرفق"
-
-#: ucs/themes/lightweight/index_template.inc.php:21
-msgid "Library Information"
-msgstr "معلومات المكتبة"
-
-#: ucs/themes/lightweight/index_template.inc.php:22
-msgid "Help on Search"
-msgstr "مساعدة فى البحث"
-
-#: ucs/includes/localisation.php:57
-msgid "English"
+#: admin/default/home.php:39
+msgid ""
+"<strong>PHP GD</strong> extension is not installed. Please install it or "
+"application won't be able to create image thumbnail."
 msgstr ""
 
-#: ucs/includes/localisation.php:58
-msgid "Indonesian"
+#: admin/default/home.php:43
+msgid ""
+"The PATH for <strong>mysqldump</strong> program is not right! Please check "
+"configuration file or you won't be able to do any database backups."
 msgstr ""
 
-#: ucs/includes/common.inc.php:25
-msgid "All Locations"
-msgstr "كل اﻻماكن"
-
-#: ucs/includes/common.inc.php:33
-msgid "All GMD/Media"
-msgstr "كل الواد اﻷؤلية / الؤسائط"
-
-#: ucs/includes/contents/login.inc.php:48
-msgid "Please supply valid username and password"
-msgstr "اكتب اسم المستخدم وكلمةالسر صالحة"
-
-#: ucs/includes/contents/login.inc.php:61
-msgid "Welcome to Union Catalog Server administration,"
+#: admin/default/session_check.inc.php:32 admin/default/session_check.inc.php:44
+#: admin/modules/bibliography/export.php:40
+#: admin/modules/bibliography/index.php:46
+#: admin/modules/bibliography/index.php:221
+msgid "You are not authorized to view this section"
 msgstr ""
 
-#: ucs/includes/contents/login.inc.php:70
-msgid "Wrong Username or Password. ACCESS DENIED"
-msgstr "اسم المستخدم او كلمةالسر غير صحيحين. رفض الوصول."
+#: admin/default/session_check.inc.php:56
+msgid "Your Login Session has already timeout!"
+msgstr ""
 
-#: ucs/includes/contents/login.inc.php:82
-msgid "Your browser does not support Javascript or Javascript is disabled. Application won't run without Javascript!"
-msgstr "المتصفة غير مدعو مة Javascript او تم إيقاف Javascript. لن يعمل التطبيق بدون Javascript!"
-
-#: ucs/admin/index.php:57
-#, fuzzy
-msgid "Union Catalog Server administration console. you are currently logged in as"
-msgstr " إ هلا وسهلا! إلى التشغيل الآلي للمكتبة, قمت بتسجيل الدخول على النحو XXXX "
-
-#: ucs/admin/logout.php:32
-#, fuzzy
-msgid "You Have Been Logged Out From Union Catalog Server console"
-msgstr "لقد تم تسجيل الخروج من نظام أتمتة المكتبة"
-
-#: ucs/admin/default/submenu.php:21
+#: admin/default/submenu.php:21
 msgid "Panel"
-msgstr "لوحة التحكم"
+msgstr ""
 
-#: ucs/admin/default/submenu.php:22
+#: admin/default/submenu.php:22
 msgid "Change User Profiles"
-msgstr "تغيير اسم الوضع"
+msgstr ""
 
-#: ucs/admin/default/submenu.php:22
+#: admin/default/submenu.php:22
 msgid "Change Current User Profiles and Password"
-msgstr "تغييراسم الوضع و كلمة السر"
+msgstr ""
 
-#: ucs/admin/default/submenu.php:24
-#, fuzzy
+#: admin/default/submenu.php:24
 msgid "Bibliography List"
-msgstr "قائمة ببليوجرافي"
+msgstr ""
 
-#: ucs/admin/default/submenu.php:24
+#: admin/default/submenu.php:24
 msgid "View existing Union Server Catalog data"
 msgstr ""
 
-#: ucs/admin/default/home.php:30
-msgid "<strong>PHP GD</strong> extension is not installed. Please install it or application won't be able to create image thumbnail."
-msgstr ""
-
-#: ucs/admin/default/home.php:34
-msgid "The PATH for <strong>mysqldump</strong> program is not right! Please check configuration file or you won't be able to do any database backups."
-msgstr ""
-
-#: ucs/admin/default/session_check.inc.php:32
-#: ucs/admin/default/session_check.inc.php:44
-msgid "You are not authorized to view this section"
-msgstr "أنت غير مخول لعرض هذا القسم"
-
-#: ucs/admin/default/session_check.inc.php:56
-msgid "Your Login Session has already timeout!"
-msgstr "الدخول وسيتم تعدى الوقت"
-
-#: ucs/admin/modules/master_file/publisher.php:39
-#: ucs/admin/modules/master_file/publisher.php:131
-#: ucs/admin/modules/master_file/doc_language.php:38
-#: ucs/admin/modules/master_file/doc_language.php:134
-#: ucs/admin/modules/master_file/supplier.php:39
-#: ucs/admin/modules/master_file/supplier.php:139
-#: ucs/admin/modules/master_file/topic.php:39
-#: ucs/admin/modules/master_file/topic.php:134
-#: ucs/admin/modules/master_file/author.php:39
-#: ucs/admin/modules/master_file/author.php:133
-#: ucs/admin/modules/master_file/place.php:39
-#: ucs/admin/modules/master_file/place.php:131
-msgid "You don't have enough privileges to access this area!"
-msgstr ""
-
-#: ucs/admin/modules/master_file/publisher.php:47
-msgid "Publisher Name can't be empty"
-msgstr "ﻻ يمكن ترك اسم الناشر فارغاً"
-
-#: ucs/admin/modules/master_file/publisher.php:65
-msgid "Publisher Data Successfully Updated"
-msgstr "تم تحديث بيانات الناشر"
-
-#: ucs/admin/modules/master_file/publisher.php:67
-msgid "PUBLISHER Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث بيانات الناشر. رجاء الاتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/publisher.php:74
-msgid "New Publisher Data Successfully Saved"
-msgstr "تم حفظ بيانات الناشر الجديد"
-
-#: ucs/admin/modules/master_file/publisher.php:76
-msgid "Publisher Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم تحفظ بيانات الناشر. رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/publisher.php:103
-#: ucs/admin/modules/master_file/index.php:107
-#: ucs/admin/modules/master_file/doc_language.php:106
-#: ucs/admin/modules/master_file/supplier.php:111
-#: ucs/admin/modules/master_file/topic.php:106
-#: ucs/admin/modules/master_file/author.php:105
-#: ucs/admin/modules/master_file/frequency.php:104
-#: ucs/admin/modules/master_file/place.php:103
-#: ucs/admin/modules/bibliography/index.php:182
-msgid "All Data Successfully Deleted"
-msgstr "تم مسح كل البيانات"
-
-#: ucs/admin/modules/master_file/publisher.php:106
-#: ucs/admin/modules/master_file/index.php:110
-#: ucs/admin/modules/master_file/doc_language.php:109
-#: ucs/admin/modules/master_file/supplier.php:114
-#: ucs/admin/modules/master_file/topic.php:109
-#: ucs/admin/modules/master_file/author.php:108
-#: ucs/admin/modules/master_file/frequency.php:107
-#: ucs/admin/modules/master_file/place.php:106
-#: ucs/admin/modules/bibliography/index.php:185
+#: admin/index.php:62
 msgid ""
-"Some or All Data NOT deleted successfully!\\n"
-"Please contact system administrator"
-msgstr "لم يتم مسح كل البيانات او بعضها!//رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/publisher.php:117
-msgid "Add New Publisher"
-msgstr "اضافة الناشر الجديد"
-
-#: ucs/admin/modules/master_file/publisher.php:118
-msgid "Publisher List"
-msgstr "الناشر التفسيلى"
-
-#: ucs/admin/modules/master_file/publisher.php:140
-#: ucs/admin/modules/master_file/index.php:144
-#: ucs/admin/modules/master_file/doc_language.php:143
-#: ucs/admin/modules/master_file/supplier.php:148
-#: ucs/admin/modules/master_file/topic.php:143
-#: ucs/admin/modules/master_file/author.php:142
-#: ucs/admin/modules/master_file/frequency.php:141
-#: ucs/admin/modules/master_file/place.php:140
-#: ucs/admin/modules/bibliography/index.php:224
-msgid "Save"
-msgstr "حفظ"
-
-#: ucs/admin/modules/master_file/publisher.php:155
-#: ucs/admin/modules/master_file/index.php:159
-#: ucs/admin/modules/master_file/doc_language.php:158
-#: ucs/admin/modules/master_file/supplier.php:163
-#: ucs/admin/modules/master_file/topic.php:158
-#: ucs/admin/modules/master_file/author.php:157
-#: ucs/admin/modules/master_file/frequency.php:156
-#: ucs/admin/modules/master_file/place.php:155
-#: ucs/admin/modules/bibliography/index.php:241
-msgid "Update"
-msgstr "التحديث"
-
-#: ucs/admin/modules/master_file/publisher.php:160
-#: ucs/admin/modules/master_file/publisher.php:178
-#: ucs/admin/modules/master_file/publisher.php:182
-msgid "Publisher Name"
-msgstr "اسم الناشر"
-
-#: ucs/admin/modules/master_file/publisher.php:164
-msgid "You are going to edit publisher data"
-msgstr "ستعديل بيانات الناشر"
-
-#: ucs/admin/modules/master_file/publisher.php:164
-#: ucs/admin/modules/master_file/publisher.php:179
-#: ucs/admin/modules/master_file/publisher.php:184
-#: ucs/admin/modules/master_file/index.php:170
-#: ucs/admin/modules/master_file/index.php:185
-#: ucs/admin/modules/master_file/index.php:189
-#: ucs/admin/modules/master_file/doc_language.php:168
-#: ucs/admin/modules/master_file/doc_language.php:178
-#: ucs/admin/modules/master_file/doc_language.php:180
-#: ucs/admin/modules/master_file/supplier.php:182
-#: ucs/admin/modules/master_file/supplier.php:199
-#: ucs/admin/modules/master_file/supplier.php:205
-#: ucs/admin/modules/master_file/topic.php:174
-#: ucs/admin/modules/master_file/topic.php:192
-#: ucs/admin/modules/master_file/topic.php:197
-#: ucs/admin/modules/master_file/author.php:173
-#: ucs/admin/modules/master_file/author.php:191
-#: ucs/admin/modules/master_file/author.php:196
-#: ucs/admin/modules/master_file/frequency.php:181
-#: ucs/admin/modules/master_file/frequency.php:199
-#: ucs/admin/modules/master_file/frequency.php:205
-#: ucs/admin/modules/master_file/place.php:164
-#: ucs/admin/modules/master_file/place.php:178
-#: ucs/admin/modules/master_file/place.php:181
-#: ucs/admin/modules/bibliography/index.php:393
-#: ucs/admin/modules/bibliography/index.php:400
-msgid "Last Update"
-msgstr "آخر تحديث"
-
-#: ucs/admin/modules/master_file/publisher.php:204
-#: ucs/admin/modules/master_file/index.php:208
-#: ucs/admin/modules/master_file/doc_language.php:199
-#: ucs/admin/modules/master_file/supplier.php:226
-#: ucs/admin/modules/master_file/topic.php:236
-#: ucs/admin/modules/master_file/author.php:228
-#: ucs/admin/modules/master_file/frequency.php:224
-#: ucs/admin/modules/master_file/place.php:200
-#: ucs/admin/modules/bibliography/index.php:446
-msgid "Found <strong>{result->num_rows}</strong> from your keywords"
+"Union Catalog Server administration console. you are currently logged in as"
 msgstr ""
 
-#: ucs/admin/modules/master_file/index.php:42
-#: ucs/admin/modules/master_file/index.php:135
-#: ucs/admin/modules/master_file/frequency.php:38
-#: ucs/admin/modules/master_file/frequency.php:132
-msgid "You don't have enough privileges to view this section"
-msgstr "لست اﻹمتياز لنظرهذا المقطع"
-
-#: ucs/admin/modules/master_file/index.php:51
-msgid "GMD Code And Name can't be empty"
-msgstr "ﻻ يمكن ترك المواد الأولية فارغة"
-
-#: ucs/admin/modules/master_file/index.php:70
-msgid "GMD Data Successfully Updated"
-msgstr "تم تحديث المواد الأولية"
-
-#: ucs/admin/modules/master_file/index.php:72
-msgid "GMD Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث المواد الأولية"
-
-#: ucs/admin/modules/master_file/index.php:78
-msgid "New GMD Data Successfully Saved"
-msgstr "تم حفظ المواد الأولية"
-
-#: ucs/admin/modules/master_file/index.php:80
-msgid "GMD Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ المواد الأولية. رجاء الاتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/index.php:121
-msgid "Add New GMD"
-msgstr "اضافة المواد الأولية"
-
-#: ucs/admin/modules/master_file/index.php:122
-msgid "GMD List"
-msgstr "قائمة المواد الأولية"
-
-#: ucs/admin/modules/master_file/index.php:164
-#: ucs/admin/modules/master_file/index.php:183
-#: ucs/admin/modules/master_file/index.php:187
-msgid "GMD Code"
-msgstr "كود المواد الأولية"
-
-#: ucs/admin/modules/master_file/index.php:166
-#: ucs/admin/modules/master_file/index.php:184
-#: ucs/admin/modules/master_file/index.php:188
-msgid "GMD Name"
-msgstr "اسم المواد الأولية"
-
-#: ucs/admin/modules/master_file/index.php:170
-msgid "You are going to edit gmd data"
-msgstr "ستعديل بيانات المواد الأولية"
-
-#: ucs/admin/modules/master_file/doc_language.php:47
-msgid "Language ID or Name can't be empty"
-msgstr "ﻻ يمكن ترك تعريف اللغة فارغة"
-
-#: ucs/admin/modules/master_file/doc_language.php:66
-msgid "Language Data Successfully Updated"
-msgstr "تمت تحديث بيانات اللغة"
-
-#: ucs/admin/modules/master_file/doc_language.php:70
-msgid "Language Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث بيانات اللغة. رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/doc_language.php:77
-msgid "New Language Data Successfully Saved"
-msgstr "تم حفظ بيانات اللغة الجديدة"
-
-#: ucs/admin/modules/master_file/doc_language.php:79
-msgid "Language Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ بيانات اللغة الجديدة. رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/doc_language.php:120
-#: ucs/admin/modules/master_file/submenu.php:29
-msgid "Doc. Language"
-msgstr "لغة توثيق"
-
-#: ucs/admin/modules/master_file/doc_language.php:120
-msgid "Add New Language"
-msgstr "اضافة لغة جديدة"
-
-#: ucs/admin/modules/master_file/doc_language.php:121
-msgid "Language List"
-msgstr "قائمة اللغة"
-
-#: ucs/admin/modules/master_file/doc_language.php:163
-msgid "Language Code"
-msgstr "كود لغة"
-
-#: ucs/admin/modules/master_file/doc_language.php:168
-msgid "You are going to edit language data"
-msgstr "ستعديل لغة توثيق"
-
-#: ucs/admin/modules/master_file/supplier.php:47
-msgid "Supplier Name can't be empty"
-msgstr "ﻻ يمكن ترك اسم المورِّد فارغاً"
-
-#: ucs/admin/modules/master_file/supplier.php:71
-msgid "Supplier Data Successfully Updated"
-msgstr "تم تحديث بيانات مورِّد"
-
-#: ucs/admin/modules/master_file/supplier.php:73
-msgid "Supplier Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث بيانات مورِّد. رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/supplier.php:80
-msgid "New Supplier Data Successfully Saved"
-msgstr "تم حفظ بيانات مورِّد"
-
-#: ucs/admin/modules/master_file/supplier.php:83
-msgid "Supplier Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ بيانات مورِّد. رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/supplier.php:125
-msgid "Supplier"
-msgstr "مورِّد"
-
-#: ucs/admin/modules/master_file/supplier.php:125
-msgid "Add New Supplier"
-msgstr "اضافة مورِّد"
-
-#: ucs/admin/modules/master_file/supplier.php:126
-msgid "Supplier List"
-msgstr "قائمة المورِّد"
-
-#: ucs/admin/modules/master_file/supplier.php:168
-#: ucs/admin/modules/master_file/supplier.php:195
-#: ucs/admin/modules/master_file/supplier.php:201
-msgid "Supplier Name"
-msgstr "اسم المورِّد"
-
-#: ucs/admin/modules/master_file/supplier.php:170
-msgid "Address"
-msgstr "عنوان"
-
-#: ucs/admin/modules/master_file/supplier.php:172
-#: ucs/admin/modules/master_file/supplier.php:196
-#: ucs/admin/modules/master_file/supplier.php:202
-msgid "Contact"
-msgstr "اتصال"
-
-#: ucs/admin/modules/master_file/supplier.php:174
-#: ucs/admin/modules/master_file/supplier.php:197
-#: ucs/admin/modules/master_file/supplier.php:203
-msgid "Phone Number"
-msgstr "رقم هاتف"
-
-#: ucs/admin/modules/master_file/supplier.php:176
-#: ucs/admin/modules/master_file/supplier.php:198
-#: ucs/admin/modules/master_file/supplier.php:204
-msgid "Fax Number"
-msgstr "رقم فاكس"
-
-#: ucs/admin/modules/master_file/supplier.php:178
-msgid "Account Number"
-msgstr "رقم الحساب"
-
-#: ucs/admin/modules/master_file/supplier.php:182
-msgid "You are going to edit Supplier data"
-msgstr "ستعديل بيانات المورِّد"
-
-#: ucs/admin/modules/master_file/topic.php:47
-msgid "Subject can't be empty"
-msgstr "ﻻ يمكن ترك العنوان فارغاً"
-
-#: ucs/admin/modules/master_file/topic.php:67
-msgid "Subject Data Successfully Updated"
-msgstr "تم تخديث الموضوع"
-
-#: ucs/admin/modules/master_file/topic.php:69
-msgid "Subject Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تخديث الموضوع"
-
-#: ucs/admin/modules/master_file/topic.php:76
-msgid "New Subject Data Successfully Saved"
-msgstr "تم حفظ الموضوع الجديد"
-
-#: ucs/admin/modules/master_file/topic.php:78
-msgid "Subject Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ الموضوع الجديد. رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/topic.php:120
-#: ucs/admin/modules/master_file/topic.php:163
-#: ucs/admin/modules/master_file/topic.php:189
-#: ucs/admin/modules/master_file/topic.php:194
-#: ucs/admin/modules/master_file/submenu.php:27
-msgid "Subject"
-msgstr "الموضوع"
-
-#: ucs/admin/modules/master_file/topic.php:120
-msgid "Add New Subject"
-msgstr "اضافة الموضوع"
-
-#: ucs/admin/modules/master_file/topic.php:121
-msgid "Subject List"
-msgstr "قائمة الموضوع"
-
-#: ucs/admin/modules/master_file/topic.php:168
-#: ucs/admin/modules/master_file/topic.php:190
-#: ucs/admin/modules/master_file/topic.php:195
-msgid "Subject Type"
-msgstr "تصنيف الموضوع"
-
-#: ucs/admin/modules/master_file/topic.php:170
-#: ucs/admin/modules/master_file/topic.php:191
-#: ucs/admin/modules/master_file/topic.php:196
-#: ucs/admin/modules/master_file/submenu.php:23
-#: ucs/admin/modules/master_file/author.php:169
-#: ucs/admin/modules/master_file/author.php:190
-#: ucs/admin/modules/master_file/author.php:195
-msgid "Authority Files"
-msgstr "ملف إسناد الأسماء"
-
-#: ucs/admin/modules/master_file/topic.php:174
-msgid "You are going to edit Subject data"
-msgstr "ستعديل بيانات الموضوع"
-
-#: ucs/admin/modules/master_file/submenu.php:24
-msgid "General Material Designation"
-msgstr "المواد الأولية"
-
-#: ucs/admin/modules/master_file/submenu.php:25
-msgid "Document Publisher"
-msgstr "وثائق الناشر"
-
-#: ucs/admin/modules/master_file/submenu.php:26
-#: ucs/admin/modules/master_file/author.php:119
-msgid "Author"
-msgstr "المؤلف"
-
-#: ucs/admin/modules/master_file/submenu.php:26
-msgid "Document Authors"
-msgstr "وثيق المؤلف"
-
-#: ucs/admin/modules/master_file/submenu.php:28
-#: ucs/admin/modules/master_file/place.php:117
-msgid "Place"
-msgstr "مكان"
-
-#: ucs/admin/modules/master_file/submenu.php:28
-#: ucs/admin/modules/master_file/place.php:160
-#: ucs/admin/modules/master_file/place.php:177
-#: ucs/admin/modules/master_file/place.php:180
-msgid "Place Name"
-msgstr "اسم المكان"
-
-#: ucs/admin/modules/master_file/submenu.php:29
-msgid "Document Content Language"
-msgstr "توثيق لغة محتويات"
-
-#: ucs/admin/modules/master_file/submenu.php:30
-#: ucs/admin/modules/master_file/frequency.php:118
-#: ucs/admin/modules/master_file/frequency.php:161
-#: ucs/admin/modules/master_file/frequency.php:195
-#: ucs/admin/modules/master_file/frequency.php:201
-#: ucs/admin/modules/bibliography/index.php:275
-msgid "Frequency"
-msgstr "عدد مرات الصدور"
-
-#: ucs/admin/modules/master_file/author.php:47
-msgid "Author name can't be empty"
-msgstr "ﻻ يمكن ترك اسم المؤلف فارغاً"
-
-#: ucs/admin/modules/master_file/author.php:67
-msgid "Author Data Successfully Updated"
-msgstr "تم تحديث بيانات مؤلف"
-
-#: ucs/admin/modules/master_file/author.php:69
-msgid "Author Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث بيانات مؤلف. رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/author.php:76
-msgid "New Author Data Successfully Saved"
-msgstr "تم حفظ بيانات مؤلف"
-
-#: ucs/admin/modules/master_file/author.php:78
-msgid "Author Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ بيانات مؤلف. رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/author.php:119
-msgid "Add New Author"
-msgstr "اضافة مؤلف جديد"
-
-#: ucs/admin/modules/master_file/author.php:120
-msgid "Author List"
-msgstr "قائمة المؤلف"
-
-#: ucs/admin/modules/master_file/author.php:162
-#: ucs/admin/modules/master_file/author.php:188
-#: ucs/admin/modules/master_file/author.php:193
-msgid "Author Name"
-msgstr "اسم المؤلف"
-
-#: ucs/admin/modules/master_file/author.php:167
-#: ucs/admin/modules/master_file/author.php:189
-#: ucs/admin/modules/master_file/author.php:194
-msgid "Authority Type"
-msgstr "تصنيف إسناد الأسماء"
-
-#: ucs/admin/modules/master_file/author.php:173
-msgid "You are going to edit author data"
-msgstr "بصدد تعديل اعدات البيانات المؤلف"
-
-#: ucs/admin/modules/master_file/frequency.php:46
-#: ucs/admin/modules/bibliography/export.php:43
+#: admin/logout.php:34
+msgid "You Have Been Logged Out From Union Catalog Server console"
+msgstr ""
+
+#: admin/modules/bibliography/export.php:46
+#: admin/modules/master_file/frequency.php:49
 msgid "Required fields (*)  must be filled correctly!"
-msgstr "الحقول المطلوبة (*) يجب ان يكون شغلها بشكل صحيح!"
+msgstr ""
 
-#: ucs/admin/modules/master_file/frequency.php:67
-msgid "Frequency Data Successfully Updated"
-msgstr "تم تحديث عدد مرات الصدور"
-
-#: ucs/admin/modules/master_file/frequency.php:69
-msgid "Frequency Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث عدد مرات الصدور. رجاء الاتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/frequency.php:75
-msgid "New Frequency Data Successfully Saved"
-msgstr "تم حفظ عدد مرات الصدور"
-
-#: ucs/admin/modules/master_file/frequency.php:77
-msgid "Frequency Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ عدد مرات الصدورالجديد. رجاء الاتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/frequency.php:118
-msgid "Add New Frequency"
-msgstr "اضاف عدد مرات الصدورالجديد"
-
-#: ucs/admin/modules/master_file/frequency.php:119
-msgid "Frequency Available"
-msgstr "متاح عدد مرات الصدورالجديد"
-
-#: ucs/admin/modules/master_file/frequency.php:171
-#: ucs/admin/modules/master_file/frequency.php:197
-#: ucs/admin/modules/master_file/frequency.php:203
-msgid "Time Increment"
-msgstr "ازدياد الوقت"
-
-#: ucs/admin/modules/master_file/frequency.php:173
-msgid "Day"
-msgstr "يوم"
-
-#: ucs/admin/modules/master_file/frequency.php:174
-msgid "Week"
-msgstr "اسبوع"
-
-#: ucs/admin/modules/master_file/frequency.php:175
-msgid "Month"
-msgstr "شهر"
-
-#: ucs/admin/modules/master_file/frequency.php:176
-msgid "Year"
-msgstr "سنة"
-
-#: ucs/admin/modules/master_file/frequency.php:177
-#: ucs/admin/modules/master_file/frequency.php:198
-#: ucs/admin/modules/master_file/frequency.php:204
-msgid "Time Unit"
-msgstr "وحدةالوقت"
-
-#: ucs/admin/modules/master_file/frequency.php:181
-msgid "You are going to edit Frequency data"
-msgstr "ستعديل عدد مرات الصدور"
-
-#: ucs/admin/modules/master_file/place.php:47
-msgid "Place Name can't be empty"
-msgstr "ﻻيمكن ترك اسم المكان"
-
-#: ucs/admin/modules/master_file/place.php:65
-msgid "Place Data Successfully Updated"
-msgstr "تم تحديث بيانات مكان"
-
-#: ucs/admin/modules/master_file/place.php:67
-msgid "Place Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث بيانات مكان. رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/place.php:74
-msgid "New Place Data Successfully Saved"
-msgstr "تم حفظ بيانات مكان"
-
-#: ucs/admin/modules/master_file/place.php:76
-msgid "Place Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ بيانات مكان. رجاء اﻻتصال بنظام البيانات"
-
-#: ucs/admin/modules/master_file/place.php:117
-msgid "Add New Place"
-msgstr "اضافة مكان جديد"
-
-#: ucs/admin/modules/master_file/place.php:118
-msgid "Place List"
-msgstr "قائمة المكان"
-
-#: ucs/admin/modules/master_file/place.php:164
-msgid "You are going to edit place data"
-msgstr "ستعديل بيانات المكان"
-
-#: ucs/admin/modules/bibliography/export.php:102
+#: admin/modules/bibliography/export.php:105
 msgid "Error on query to database, Export FAILED!"
 msgstr ""
 
-#: ucs/admin/modules/bibliography/export.php:140
+#: admin/modules/bibliography/export.php:143
 msgid "There is no record in bibliographic database yet, Export FAILED!"
 msgstr ""
 
-#: ucs/admin/modules/bibliography/export.php:149
-msgid "EXPORT TOOL"
-msgstr "ادؤاات التصدير"
+#: admin/modules/bibliography/export.php:153
+msgid "Export Tool"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/export.php:151
+#: admin/modules/bibliography/export.php:156
 msgid "Export bibliographics data to CSV file"
-msgstr "ارسال بيانات ببليوجرافى الى ملف csv"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/export.php:158
+#: admin/modules/bibliography/export.php:164
 msgid "Export Now"
-msgstr "إرسال الآن"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/export.php:167
+#: admin/modules/bibliography/export.php:173
 msgid "Field Separator"
-msgstr "فاصل حقل"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/export.php:169
+#: admin/modules/bibliography/export.php:175
 msgid "Field Enclosed With"
-msgstr "الميدان محاطة"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/export.php:173
+#: admin/modules/bibliography/export.php:179
 msgid "Record Separator"
-msgstr "فاصل السجلات"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/export.php:175
+#: admin/modules/bibliography/export.php:181
 msgid "Number of Records To Export (0 for all records)"
-msgstr "عدد السجلات لتصدي ( 0 لكل حقل) "
+msgstr ""
 
-#: ucs/admin/modules/bibliography/export.php:177
+#: admin/modules/bibliography/export.php:183
 msgid "Start From Record"
-msgstr "ابداء من تسجيلة"
-
-#: ucs/admin/modules/bibliography/pop_attach.php:82
-msgid "Upload FAILED! Forbidden file type or file size too big!"
 msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_attach.php:131
-msgid "File Attachment data updated!"
-msgstr "تم تحديث ملف مرفق"
-
-#: ucs/admin/modules/bibliography/pop_attach.php:135
-msgid "File Attachment data FAILED to update!"
-msgstr "لم يتم تحديث ملف مرفق"
-
-#: ucs/admin/modules/bibliography/pop_attach.php:140
-#: ucs/admin/modules/bibliography/pop_attach.php:155
-msgid "File Attachment uploaded succesfully!"
-msgstr "تم ارسال ملف مرفق"
-
-#: ucs/admin/modules/bibliography/pop_attach.php:144
-msgid "File Attachment data FAILED to save!"
-msgstr "لم يتم حفظ ملف مرفق"
-
-#: ucs/admin/modules/bibliography/pop_attach.php:164
-msgid "Upload Now"
-msgstr "ارسال اﻵن"
-
-#: ucs/admin/modules/bibliography/pop_attach.php:194
-msgid "Repository ROOT"
+#: admin/modules/bibliography/iframe_author.php:47
+msgid "Are you sure to remove selected author?"
 msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_attach.php:204
-msgid "Repo. Directory"
+#: admin/modules/bibliography/iframe_author.php:47
+#: admin/modules/bibliography/iframe_topic.php:50
+msgid "Once deleted, it can't be restored!"
 msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_attach.php:208
-msgid "File To Attach"
-msgstr "ارفاق الملف"
+#: admin/modules/bibliography/iframe_author.php:64
+msgid "Author succesfully removed!"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_attach.php:211
-msgid "URL"
-msgstr "موقع"
+#: admin/modules/bibliography/iframe_author.php:75
+msgid "Author removed!"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_attach.php:213
-msgid "Description"
-msgstr "وصف"
+#: admin/modules/bibliography/iframe_topic.php:33
+#: admin/modules/bibliography/pop_topic.php:144
+msgid "Primary"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_attach.php:215
-msgid "Public"
-msgstr "الجمهور"
+#: admin/modules/bibliography/iframe_topic.php:34
+#: admin/modules/bibliography/pop_topic.php:145
+msgid "Additional"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_attach.php:216
-msgid "Private"
-msgstr "خاصّ"
+#: admin/modules/bibliography/iframe_topic.php:37
+msgid "Topic List"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_attach.php:217
-msgid "Access"
-msgstr "الوصل"
+#: admin/modules/bibliography/iframe_topic.php:50
+msgid "Are you sure to remove selected topic?"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_attach.php:224
-msgid "Access Limit by Member Type"
-msgstr "حد الوصول بأنواع الأعضاء"
+#: admin/modules/bibliography/iframe_topic.php:67
+msgid "Topic removed!"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:51
+#: admin/modules/bibliography/iframe_topic.php:78
+msgid "Topic successfully removed!"
+msgstr ""
+
+#: admin/modules/bibliography/iframe_topic.php:100
+msgid "Delete"
+msgstr ""
+
+#: admin/modules/bibliography/iframe_topic.php:124
+msgid "Remove"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:54
 msgid "Title can not be empty"
-msgstr "ﻻ يمكن ترك عنوان فارغاً"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:115
-#: ucs/admin/modules/bibliography/index.php:119
+#: admin/modules/bibliography/index.php:118
+#: admin/modules/bibliography/index.php:122
 msgid "Image Uploaded Successfully"
-msgstr "تمت تحصيل الصور"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:135
+#: admin/modules/bibliography/index.php:138
 msgid "Bibliography Data Successfully Updated"
-msgstr "تم تحديث بيانات ببليوجرافى"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:146
+#: admin/modules/bibliography/index.php:149
 msgid "Bibliography Data FAILED to Updated. Please Contact System Administrator"
-msgstr "فشل تحديث بيانات ببليوجرافى. رجاء اﻹتصال بنظام البيانات"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:196
-#: ucs/admin/modules/bibliography/submenu.php:23
+#: admin/modules/bibliography/index.php:185
+#: admin/modules/master_file/author.php:108
+#: admin/modules/master_file/doc_language.php:109
+#: admin/modules/master_file/frequency.php:107
+#: admin/modules/master_file/index.php:110 admin/modules/master_file/place.php:106
+#: admin/modules/master_file/publisher.php:106
+#: admin/modules/master_file/supplier.php:114
+#: admin/modules/master_file/topic.php:109 admin/modules/system/app_user.php:147
+#: admin/modules/system/content.php:119 admin/modules/system/module.php:124
+#: admin/modules/system/user_group.php:147
+msgid "All Data Successfully Deleted"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:188
+#: admin/modules/master_file/author.php:111
+#: admin/modules/master_file/doc_language.php:112
+#: admin/modules/master_file/frequency.php:110
+#: admin/modules/master_file/index.php:113 admin/modules/master_file/place.php:109
+#: admin/modules/master_file/publisher.php:109
+#: admin/modules/master_file/supplier.php:117
+#: admin/modules/master_file/topic.php:112 admin/modules/system/app_user.php:150
+#: admin/modules/system/content.php:122 admin/modules/system/module.php:127
+#: admin/modules/system/user_group.php:150
+msgid ""
+"Some or All Data NOT deleted successfully!\\nPlease contact system administrator"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:200
+#: admin/modules/bibliography/submenu.php:23
+#: admin/modules/master_file/place.php:121
 msgid "Bibliographic"
-msgstr "ببليوجرافي"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:196
-#: ucs/admin/modules/bibliography/submenu.php:24
+#: admin/modules/bibliography/index.php:204
+#: admin/modules/bibliography/submenu.php:24
 msgid "Bibliographic List"
-msgstr "قائمة ببليوجرافي"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:200
+#: admin/modules/bibliography/index.php:205
+msgid "Add New Bibliography"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:207
+#: admin/modules/bibliography/index.php:210
+#: admin/modules/master_file/author.php:130
+#: admin/modules/master_file/author.php:132
+#: admin/modules/master_file/doc_language.php:131
+#: admin/modules/master_file/doc_language.php:133
+#: admin/modules/master_file/frequency.php:129
+#: admin/modules/master_file/frequency.php:131
+#: admin/modules/master_file/index.php:132 admin/modules/master_file/index.php:134
+#: admin/modules/master_file/place.php:128 admin/modules/master_file/place.php:130
+#: admin/modules/master_file/publisher.php:128
+#: admin/modules/master_file/publisher.php:130
+#: admin/modules/master_file/supplier.php:131
+#: admin/modules/master_file/supplier.php:133
+#: admin/modules/master_file/topic.php:131 admin/modules/master_file/topic.php:133
+#: admin/modules/system/app_user.php:170 admin/modules/system/app_user.php:172
+#: admin/modules/system/backup.php:51 admin/modules/system/backup.php:53
+#: admin/modules/system/content.php:141 admin/modules/system/content.php:143
+#: admin/modules/system/module.php:146 admin/modules/system/module.php:148
+#: admin/modules/system/nodes_poll.php:67 admin/modules/system/nodes_poll.php:69
+#: admin/modules/system/sys_log.php:80 admin/modules/system/sys_log.php:82
+#: admin/modules/system/user_group.php:169 admin/modules/system/user_group.php:171
+#: themes/classic/index_template.inc.php:66
+#: themes/classic/index_template.inc.php:90
+#: themes/default/index_template.inc.php:59
+#: themes/default/index_template.inc.php:104
+#: themes/lightweight/index_template.inc.php:39
+#: themes/litevo-rtl/index_template.inc.php:82
+#: themes/litevo/index_template.inc.php:82
+msgid "Search"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:209
 msgid "All Fields"
-msgstr "كل الحقول"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:200
+#: admin/modules/bibliography/index.php:209
 msgid "Title/Series Title"
-msgstr "عنوان / عنوان السلسلة"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:200
+#: admin/modules/bibliography/index.php:209
 msgid "Topics"
-msgstr "الموضوع"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:200
+#: admin/modules/bibliography/index.php:209
 msgid "Authors"
-msgstr "مؤلف"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:254
+#: admin/modules/bibliography/index.php:209
+#: admin/modules/bibliography/index.php:287
+#: admin/modules/bibliography/index.php:402
+#: admin/modules/bibliography/index.php:409
+#: themes/classic/custom_frontpage_record.inc.php:8
+#: themes/classic/detail_template.php:24 themes/classic/index_template.inc.php:55
+#: themes/default/custom_frontpage_record.inc.php:8
+#: themes/default/detail_template.php:21 themes/default/index_template.inc.php:91
+#: themes/lightweight/custom_frontpage_record.inc.php:8
+#: themes/lightweight/detail_template.php:24
+#: themes/litevo-rtl/detail_template.php:26 themes/litevo/detail_template.php:26
+msgid "ISBN/ISSN"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:209
+#: admin/modules/bibliography/index.php:296
+#: admin/modules/bibliography/index.php:301
+#: admin/modules/master_file/publisher.php:121
+#: admin/modules/master_file/submenu.php:25 themes/classic/detail_template.php:52
+#: themes/default/detail_template.php:49 themes/lightweight/detail_template.php:52
+#: themes/litevo-rtl/detail_template.php:33 themes/litevo/detail_template.php:33
+msgid "Publisher"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:234
+#: admin/modules/master_file/author.php:151
+#: admin/modules/master_file/doc_language.php:152
+#: admin/modules/master_file/frequency.php:150
+#: admin/modules/master_file/index.php:153 admin/modules/master_file/place.php:149
+#: admin/modules/master_file/publisher.php:149
+#: admin/modules/master_file/supplier.php:151
+#: admin/modules/master_file/topic.php:152 admin/modules/system/app_user.php:197
+#: admin/modules/system/content.php:162 admin/modules/system/module.php:164
+#: admin/modules/system/user_group.php:187
+msgid "Save"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:251
+#: admin/modules/master_file/author.php:166
+#: admin/modules/master_file/doc_language.php:167
+#: admin/modules/master_file/frequency.php:165
+#: admin/modules/master_file/index.php:168 admin/modules/master_file/place.php:164
+#: admin/modules/master_file/publisher.php:164
+#: admin/modules/master_file/supplier.php:166
+#: admin/modules/master_file/topic.php:167 admin/modules/system/app_user.php:218
+#: admin/modules/system/content.php:178 admin/modules/system/module.php:179
+#: admin/modules/system/user_group.php:202
+msgid "Update"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:258
+#: admin/modules/bibliography/index.php:401
+#: admin/modules/bibliography/index.php:408
+#: admin/modules/bibliography/pop_attach.php:188
+#: themes/classic/detail_template.php:8 themes/classic/index_template.inc.php:49
+#: themes/default/index_template.inc.php:79
+#: themes/lightweight/detail_template.php:8
+#: themes/litevo-rtl/index_template.inc.php:120
+#: themes/litevo/index_template.inc.php:120
+msgid "Title"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:260
+#: themes/classic/custom_frontpage_record.inc.php:7
+#: themes/classic/detail_template.php:16
+#: themes/default/custom_frontpage_record.inc.php:7
+#: themes/default/detail_template.php:13
+#: themes/lightweight/custom_frontpage_record.inc.php:7
+#: themes/lightweight/detail_template.php:16
+#: themes/litevo-rtl/detail_template.php:24 themes/litevo/detail_template.php:24
+msgid "Edition"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:262 themes/classic/detail_template.php:72
+#: themes/default/detail_template.php:69 themes/lightweight/detail_template.php:72
+#: themes/litevo-rtl/detail_template.php:38 themes/litevo/detail_template.php:38
+msgid "Specific Detail Info"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:264
+msgid "Authors/Roles"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:264
 msgid "Add Author(s)"
-msgstr "إضافة المؤلف"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:268
+#: admin/modules/bibliography/index.php:266 lib/biblio_list_model.inc.php:221
+#: themes/classic/detail_template.php:29 themes/classic/index_template.inc.php:51
+#: themes/default/detail_template.php:26 themes/default/index_template.inc.php:83
+#: themes/lightweight/detail_template.php:29
+#: themes/litevo-rtl/detail_template.php:27 themes/litevo/detail_template.php:27
+msgid "Author(s)"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:274
+#: admin/modules/master_file/submenu.php:24 themes/classic/detail_template.php:44
+#: themes/classic/index_template.inc.php:57 themes/default/detail_template.php:41
+#: themes/default/index_template.inc.php:95
+#: themes/lightweight/detail_template.php:44
+#: themes/litevo-rtl/detail_template.php:31 themes/litevo/detail_template.php:31
+msgid "GMD"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:278
 msgid "Not Applicable"
-msgstr "غير ملائم"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:274
+#: admin/modules/bibliography/index.php:284
 msgid "Use this for Serial publication"
-msgstr "استخدم هذا المطبوعات المسلسلة"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:313
+#: admin/modules/bibliography/index.php:285
+#: admin/modules/master_file/frequency.php:122
+#: admin/modules/master_file/frequency.php:170
+#: admin/modules/master_file/frequency.php:204
+#: admin/modules/master_file/frequency.php:210
+#: admin/modules/master_file/submenu.php:30
+msgid "Frequency"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:289 themes/classic/detail_template.php:37
+#: themes/default/detail_template.php:34 themes/lightweight/detail_template.php:37
+#: themes/litevo-rtl/detail_template.php:29 themes/litevo/detail_template.php:29
+msgid "Classification"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:303 themes/classic/detail_template.php:56
+#: themes/default/detail_template.php:53 themes/lightweight/detail_template.php:56
+#: themes/litevo-rtl/detail_template.php:34 themes/litevo/detail_template.php:34
+msgid "Publishing Year"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:311
+#: admin/modules/bibliography/index.php:315 themes/classic/detail_template.php:60
+#: themes/default/detail_template.php:57 themes/lightweight/detail_template.php:60
+#: themes/litevo-rtl/detail_template.php:35 themes/litevo/detail_template.php:35
+msgid "Publishing Place"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:317
+#: themes/classic/custom_frontpage_record.inc.php:9
+#: themes/classic/detail_template.php:64
+#: themes/default/custom_frontpage_record.inc.php:9
+#: themes/default/detail_template.php:61
+#: themes/lightweight/custom_frontpage_record.inc.php:9
+#: themes/lightweight/detail_template.php:64
+#: themes/litevo-rtl/detail_template.php:36 themes/litevo/detail_template.php:36
+msgid "Collation"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:319
+#: themes/classic/custom_frontpage_record.inc.php:10
+#: themes/classic/detail_template.php:41
+#: themes/default/custom_frontpage_record.inc.php:10
+#: themes/default/detail_template.php:38
+#: themes/lightweight/custom_frontpage_record.inc.php:10
+#: themes/lightweight/detail_template.php:41
+#: themes/litevo-rtl/detail_template.php:30 themes/litevo/detail_template.php:30
+msgid "Series Title"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:321
+#: themes/classic/custom_frontpage_record.inc.php:11
+#: themes/classic/detail_template.php:20
+#: themes/default/custom_frontpage_record.inc.php:11
+#: themes/default/detail_template.php:17
+#: themes/lightweight/custom_frontpage_record.inc.php:11
+#: themes/lightweight/detail_template.php:20
+#: themes/litevo-rtl/detail_template.php:25 themes/litevo/detail_template.php:25
+msgid "Call Number"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:323
+msgid "Subjects/Topics"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:323
 msgid "Add Subject(s)"
-msgstr "إضافة موضوع"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:338
+#: admin/modules/bibliography/index.php:325 themes/classic/detail_template.php:33
+#: themes/classic/index_template.inc.php:53 themes/default/detail_template.php:30
+#: themes/default/index_template.inc.php:87
+#: themes/lightweight/detail_template.php:33
+#: themes/litevo-rtl/detail_template.php:28 themes/litevo/detail_template.php:28
+msgid "Subject(s)"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:333
+#: admin/modules/master_file/doc_language.php:174
+#: admin/modules/master_file/doc_language.php:187
+#: admin/modules/master_file/doc_language.php:189
+#: admin/modules/master_file/frequency.php:178
+#: admin/modules/master_file/frequency.php:205
+#: admin/modules/master_file/frequency.php:211
+#: themes/classic/detail_template.php:48 themes/default/detail_template.php:45
+#: themes/lightweight/detail_template.php:48
+#: themes/litevo-rtl/detail_template.php:32
+#: themes/litevo-rtl/index_template.inc.php:109
+#: themes/litevo/detail_template.php:32 themes/litevo/index_template.inc.php:109
+msgid "Language"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:335 themes/classic/detail_template.php:68
+#: themes/default/detail_template.php:65 themes/lightweight/detail_template.php:68
+#: themes/litevo-rtl/detail_template.php:37 themes/litevo/detail_template.php:37
+msgid "Abstract/Notes"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:340
+#: admin/modules/bibliography/index.php:345 themes/classic/detail_template.php:76
+#: themes/default/detail_template.php:73 themes/lightweight/detail_template.php:76
+msgid "Image"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:348
 msgid "Show"
-msgstr "عرض"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:339
+#: admin/modules/bibliography/index.php:349
 msgid "Hide"
-msgstr "خفاء"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:340
+#: admin/modules/bibliography/index.php:350
 msgid "Hide in OPAC"
-msgstr "إخفاء في كتالوج إلكتروني"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:345
+#: admin/modules/bibliography/index.php:355
 msgid "You are going to edit biblio data"
-msgstr "بصدد تعديل إعدادات البيانات ببليوغرافيا"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:345
+#: admin/modules/bibliography/index.php:355 admin/modules/system/content.php:191
+#: admin/modules/system/content.php:218 admin/modules/system/content.php:222
 msgid "Last Updated"
-msgstr "آخر تحديث"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:392
-#: ucs/admin/modules/bibliography/index.php:399
-#, fuzzy
+#: admin/modules/bibliography/index.php:403
+#: admin/modules/bibliography/index.php:410 admin/modules/system/nodes_poll.php:94
 msgid "Node"
-msgstr "لا يوجد"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:447
+#: admin/modules/bibliography/index.php:404
+#: admin/modules/bibliography/index.php:411
+#: admin/modules/master_file/author.php:182
+#: admin/modules/master_file/author.php:200
+#: admin/modules/master_file/author.php:205
+#: admin/modules/master_file/doc_language.php:177
+#: admin/modules/master_file/doc_language.php:187
+#: admin/modules/master_file/doc_language.php:189
+#: admin/modules/master_file/frequency.php:190
+#: admin/modules/master_file/frequency.php:208
+#: admin/modules/master_file/frequency.php:214
+#: admin/modules/master_file/index.php:179 admin/modules/master_file/index.php:194
+#: admin/modules/master_file/index.php:198 admin/modules/master_file/place.php:173
+#: admin/modules/master_file/place.php:187 admin/modules/master_file/place.php:190
+#: admin/modules/master_file/publisher.php:173
+#: admin/modules/master_file/publisher.php:188
+#: admin/modules/master_file/publisher.php:193
+#: admin/modules/master_file/supplier.php:185
+#: admin/modules/master_file/supplier.php:202
+#: admin/modules/master_file/supplier.php:208
+#: admin/modules/master_file/topic.php:183 admin/modules/master_file/topic.php:201
+#: admin/modules/master_file/topic.php:206 admin/modules/system/app_user.php:248
+#: admin/modules/system/app_user.php:270 admin/modules/system/app_user.php:275
+#: admin/modules/system/user_group.php:223 admin/modules/system/user_group.php:235
+msgid "Last Update"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:457
+#: admin/modules/master_file/author.php:237
+#: admin/modules/master_file/doc_language.php:208
+#: admin/modules/master_file/frequency.php:233
+#: admin/modules/master_file/index.php:217 admin/modules/master_file/place.php:209
+#: admin/modules/master_file/publisher.php:213
+#: admin/modules/master_file/supplier.php:229
+#: admin/modules/master_file/topic.php:245 admin/modules/system/app_user.php:296
+#: admin/modules/system/content.php:243 admin/modules/system/module.php:223
+#: admin/modules/system/nodes_poll.php:130 admin/modules/system/sys_log.php:136
+#: admin/modules/system/user_group.php:255
+msgid "Found <strong>{result->num_rows}</strong> from your keywords"
+msgstr ""
+
+#: admin/modules/bibliography/index.php:458 lib/contents/default.inc.php:150
 msgid "Query took"
-msgstr "استفسلر"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/index.php:447
+#: admin/modules/bibliography/index.php:458 lib/contents/default.inc.php:150
 msgid "second(s) to complete"
 msgstr ""
 
-#: ucs/admin/modules/bibliography/submenu.php:24
-msgid "Show Existing Bibliographic Data"
-msgstr "اعرض بيانات ببليوجرافى الموجودة"
+#: admin/modules/bibliography/nodes_removal.php:35
+msgid "ERROR ON PROCESSING DATA REMOVAL REQUEST"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/submenu.php:25
-msgid "Tools"
-msgstr "الأدوات"
+#: admin/modules/bibliography/nodes_removal.php:47
+#, php-format
+msgid "%d records of %s removed succesfully from database"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/submenu.php:26
-msgid "Export Data"
-msgstr "إرسال بيانات"
+#: admin/modules/bibliography/nodes_removal.php:61
+#: admin/modules/bibliography/submenu.php:27
+msgid "Nodes Data Removal"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/submenu.php:26
-msgid "Export Bibliographic Data To CSV format"
-msgstr "ارسال بيانات ببليوجغرارمن ملف CSV"
+#: admin/modules/bibliography/nodes_removal.php:64
+#: admin/modules/bibliography/nodes_removal.php:65
+msgid "Select Node"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/iframe_author.php:61
-msgid "Author succesfully removed!"
-msgstr "تم مسح المؤلف"
+#: admin/modules/bibliography/nodes_removal.php:72
+msgid "Remove All Selected Node's Data"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/iframe_author.php:72
-msgid "Author removed!"
-msgstr "مسح مؤلف"
+#: admin/modules/bibliography/nodes_removal.php:95
+#, php-format
+msgid ""
+"There is %d records found.<br /> Are you sure to REMOVE ALL DATA of %s node? "
+"Once it done there is no way you can undo this action!"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_author.php:88
+#: admin/modules/bibliography/nodes_removal.php:100
+msgid "I'm Very Sure to Remove ALL DATA"
+msgstr ""
+
+#: admin/modules/bibliography/nodes_removal.php:101
+msgid "CANCEL"
+msgstr ""
+
+#: admin/modules/bibliography/nodes_removal.php:108
+#, php-format
+msgid "Node %s doesn't have any record to remove!"
+msgstr ""
+
+#: admin/modules/bibliography/nodes_removal.php:111
+msgid "Node Undefined on server!"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:85
+msgid "Upload FAILED! Forbidden file type or file size too big!"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:134
+msgid "File Attachment data updated!"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:138
+msgid "File Attachment data FAILED to update!"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:143
+#: admin/modules/bibliography/pop_attach.php:158
+msgid "File Attachment uploaded succesfully!"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:147
+msgid "File Attachment data FAILED to save!"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:167
+msgid "Upload Now"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:197
+msgid "Repository ROOT"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:207
+msgid "Repo. Directory"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:211
+msgid "File To Attach"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:214
+msgid "URL"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:216
+msgid "Description"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:218
+msgid "Public"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:219
+msgid "Private"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:220
+msgid "Access"
+msgstr ""
+
+#: admin/modules/bibliography/pop_attach.php:227
+msgid "Access Limit by Member Type"
+msgstr ""
+
+#: admin/modules/bibliography/pop_author.php:91
 msgid "Author succesfully updated!"
-msgstr "تم تحديث مؤلف!"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_author.php:92
+#: admin/modules/bibliography/pop_author.php:95
 msgid "Author FAILED to Add. Please Contact System Administrator"
-msgstr "فشل ﻹضافةمؤلف! إتصل مديرالبيانات"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_author.php:117
+#: admin/modules/bibliography/pop_author.php:120
 msgid "Author added!"
-msgstr "تمت إضافةمؤلف"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_author.php:128
+#: admin/modules/bibliography/pop_author.php:131
 msgid "Add Author"
-msgstr "إضافةمؤلف"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_author.php:146
+#: admin/modules/bibliography/pop_author.php:136
+#: admin/modules/master_file/author.php:171
+#: admin/modules/master_file/author.php:197
+#: admin/modules/master_file/author.php:202
+msgid "Author Name"
+msgstr ""
+
+#: admin/modules/bibliography/pop_author.php:149
 msgid "Type to search for existing authors or to add a new one"
 msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_author.php:148
-#: ucs/admin/modules/bibliography/pop_topic.php:149
+#: admin/modules/bibliography/pop_author.php:151
+#: admin/modules/bibliography/pop_topic.php:152
 msgid "Insert To Bibliography"
-msgstr "ادراج فى ببليوجرافى"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_topic.php:91
+#: admin/modules/bibliography/pop_topic.php:35
+#: admin/modules/master_file/topic.php:129
+msgid "Subject List"
+msgstr ""
+
+#: admin/modules/bibliography/pop_topic.php:90
+msgid "Topic successfully updated!"
+msgstr ""
+
+#: admin/modules/bibliography/pop_topic.php:94
 msgid "Subject FAILED to Add. Please Contact System Administrator"
-msgstr "لم يتم اصاف الموضوع"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_topic.php:116
+#: admin/modules/bibliography/pop_topic.php:119
 msgid "Subject added!"
-msgstr "تم اضاف الموضوع"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_topic.php:127
+#: admin/modules/bibliography/pop_topic.php:130
 msgid "Add Subject"
-msgstr "اضاف الموضوع"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_topic.php:133
+#: admin/modules/bibliography/pop_topic.php:136
 msgid "Keyword"
-msgstr "الكلمات الأساسية"
+msgstr ""
 
-#: ucs/admin/modules/bibliography/pop_topic.php:147
+#: admin/modules/bibliography/pop_topic.php:150
 msgid "Type to search for existing topics or to add a new one"
 msgstr ""
 
-#: ucs/admin/modules/system/sys_log.php:58
-msgid "System Log data completely cleared!"
+#: admin/modules/bibliography/submenu.php:24
+msgid "Show Existing Bibliographic Data"
 msgstr ""
 
-#: ucs/admin/modules/system/sys_log.php:67
-#: ucs/admin/modules/system/submenu.php:36
-msgid "System Log"
+#: admin/modules/bibliography/submenu.php:25
+msgid "Tools"
 msgstr ""
 
-#: ucs/admin/modules/system/sys_log.php:69
-msgid "Are you SURE to completely clear system log data? This action cannot be undo!"
+#: admin/modules/bibliography/submenu.php:26
+msgid "Export Data"
 msgstr ""
 
-#: ucs/admin/modules/system/sys_log.php:69
-msgid "CLEAR LOGS"
+#: admin/modules/bibliography/submenu.php:26
+msgid "Export Bibliographic Data To CSV format"
 msgstr ""
 
-#: ucs/admin/modules/system/sys_log.php:70
-msgid "Save Logs record to file?"
+#: admin/modules/bibliography/submenu.php:27
+msgid "Mass Nodes Data Removal"
 msgstr ""
 
-#: ucs/admin/modules/system/sys_log.php:70
-msgid "Save Logs To File"
+#: admin/modules/master_file/author.php:42
+#: admin/modules/master_file/author.php:142
+#: admin/modules/master_file/doc_language.php:41
+#: admin/modules/master_file/doc_language.php:143
+#: admin/modules/master_file/place.php:42 admin/modules/master_file/place.php:140
+#: admin/modules/master_file/publisher.php:42
+#: admin/modules/master_file/publisher.php:140
+#: admin/modules/master_file/supplier.php:42
+#: admin/modules/master_file/supplier.php:142
+#: admin/modules/master_file/topic.php:42 admin/modules/master_file/topic.php:143
+msgid "You don't have enough privileges to access this area!"
 msgstr ""
 
-#: ucs/admin/modules/system/sys_log.php:94
-msgid "Time"
-msgstr "وقت"
-
-#: ucs/admin/modules/system/sys_log.php:96
-msgid "Message"
-msgstr "الرسالة"
-
-#: ucs/admin/modules/system/module_priv_form.inc.php:26
-#: ucs/admin/modules/system/module.php:175
-#: ucs/admin/modules/system/module.php:195
-msgid "Module Name"
-msgstr "اسم وحدة نمطية"
-
-#: ucs/admin/modules/system/module_priv_form.inc.php:26
-msgid "Read"
-msgstr "قراءة"
-
-#: ucs/admin/modules/system/module_priv_form.inc.php:26
-msgid "Write"
-msgstr "كتابة"
-
-#: ucs/admin/modules/system/backup.php:41
-#: ucs/admin/modules/system/submenu.php:37
-msgid "Database Backup"
-msgstr "وحدة نمطية احتياطي"
-
-#: ucs/admin/modules/system/backup.php:41
-msgid "Start New Backup"
-msgstr "ابداء احتياطي جديد "
-
-#: ucs/admin/modules/system/module.php:47
-msgid "Module name and path can't be empty"
-msgstr "ﻻ يمكن ترك وحدة نمطية ومسار فارغاً"
-
-#: ucs/admin/modules/system/module.php:70
-msgid "Module Data Successfully Updated"
-msgstr "تمت تحديث بيانات وحدة نمطية "
-
-#: ucs/admin/modules/system/module.php:72
-msgid "Module Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث بيانات وحدة نمطية. رجاء  اﻻتصال بنظام البيانات "
-
-#: ucs/admin/modules/system/module.php:83
-msgid "New Module Data Successfully Saved"
-msgstr "تمت حفظ بيانات وحدة نمطية جديدة "
-
-#: ucs/admin/modules/system/module.php:85
-msgid "Module Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ بيانات وحدة نمطية. رجاء  اﻻتصال بنظام البيانات "
-
-#: ucs/admin/modules/system/module.php:135
-#: ucs/admin/modules/system/submenu.php:31
-msgid "Modules"
-msgstr "نمائط"
-
-#: ucs/admin/modules/system/module.php:135
-msgid "Add New Modules"
-msgstr "اضافة نمائط جديدة"
-
-#: ucs/admin/modules/system/module.php:136
-msgid "Modules List"
-msgstr "قائمة "
-
-#: ucs/admin/modules/system/module.php:177
-msgid "Module Path"
-msgstr "مساروحدة نمطية "
-
-#: ucs/admin/modules/system/module.php:179
-#: ucs/admin/modules/system/module.php:196
-msgid "Module Description"
-msgstr "وصف وحدة نمطية "
-
-#: ucs/admin/modules/system/module.php:183
-msgid "You are going to edit data"
+#: admin/modules/master_file/author.php:50
+msgid "Author name can't be empty"
 msgstr ""
-
-#: ucs/admin/modules/system/content.php:49
-msgid "Title or Path can't be empty!"
-msgstr "لا يمكن ترك عنوان الكتاب ومسار فارغأً"
-
-#: ucs/admin/modules/system/content.php:71
-msgid "Content data updated"
-msgstr "تمت تحديث بيانات محتوى"
-
-#: ucs/admin/modules/system/content.php:73
-msgid "Content data FAILED to update!"
-msgstr "لم يتمت تحديث بيانات محتوى"
-
-#: ucs/admin/modules/system/content.php:81
-msgid "Content data saved"
-msgstr "تمت حفظ بيانات محتوى"
-
-#: ucs/admin/modules/system/content.php:83
-msgid "Content data FAILED to save!"
-msgstr "لم يتمت حفظ بيانات محتوى"
-
-#: ucs/admin/modules/system/content.php:130
-#: ucs/admin/modules/system/submenu.php:28
-msgid "Content"
-msgstr "محتوى"
 
-#: ucs/admin/modules/system/content.php:130
-msgid "Add New Content"
-msgstr "اضافة محتوى جديد"
-
-#: ucs/admin/modules/system/content.php:131
-msgid "Content List"
-msgstr "قائمة محتوى"
-
-#: ucs/admin/modules/system/content.php:174
-#: ucs/admin/modules/system/content.php:207
-#: ucs/admin/modules/system/content.php:211
-msgid "Content Title"
-msgstr "محتوى عنوان الكتاب"
-
-#: ucs/admin/modules/system/content.php:176
-#: ucs/admin/modules/system/content.php:208
-#: ucs/admin/modules/system/content.php:212
-msgid "Path (Must be unique)"
-msgstr "مسار"
-
-#: ucs/admin/modules/system/content.php:178
-msgid "Content Description"
-msgstr "وصف محتوى"
-
-#: ucs/admin/modules/system/content.php:182
-msgid "You are going to update Content data"
+#: admin/modules/master_file/author.php:70
+msgid "Author Data Successfully Updated"
 msgstr ""
 
-#: ucs/admin/modules/system/index.php:46
-#: ucs/admin/modules/system/submenu.php:26
-msgid "System Configuration"
+#: admin/modules/master_file/author.php:72
+msgid "Author Data FAILED to Updated. Please Contact System Administrator"
 msgstr ""
 
-#: ucs/admin/modules/system/index.php:46
-msgid "Modify global application preferences"
+#: admin/modules/master_file/author.php:79
+msgid "New Author Data Successfully Saved"
 msgstr ""
 
-#: ucs/admin/modules/system/index.php:90
-msgid "Settings saved. Refreshing page"
+#: admin/modules/master_file/author.php:81
+msgid "Author Data FAILED to Save. Please Contact System Administrator"
 msgstr ""
 
-#: ucs/admin/modules/system/index.php:97
-msgid "Save Settings"
+#: admin/modules/master_file/author.php:123
+#: admin/modules/master_file/submenu.php:26
+#: themes/litevo-rtl/index_template.inc.php:121
+#: themes/litevo/index_template.inc.php:121
+msgid "Author"
 msgstr ""
 
-#: ucs/admin/modules/system/index.php:111
-msgid "Library Name"
-msgstr "اسم المكتبة"
-
-#: ucs/admin/modules/system/index.php:114
-msgid "Library Subname"
-msgstr "اسم الفرعية للمكتبة"
-
-#: ucs/admin/modules/system/index.php:128
-msgid "OPAC Template"
+#: admin/modules/master_file/author.php:127
+msgid "Add New Author"
 msgstr ""
 
-#: ucs/admin/modules/system/index.php:132
-msgid "Default App. Language"
+#: admin/modules/master_file/author.php:128
+msgid "Author List"
 msgstr ""
 
-#: ucs/admin/modules/system/index.php:140
-msgid "Number Of Collections To Show In OPAC Result List"
+#: admin/modules/master_file/author.php:176
+#: admin/modules/master_file/author.php:198
+#: admin/modules/master_file/author.php:203
+msgid "Authority Type"
 msgstr ""
-
-#: ucs/admin/modules/system/index.php:144
-#: ucs/admin/modules/system/index.php:150
-msgid "Disable"
-msgstr "حجب"
 
-#: ucs/admin/modules/system/index.php:145
-#: ucs/admin/modules/system/index.php:151
-msgid "Enable"
+#: admin/modules/master_file/author.php:178
+#: admin/modules/master_file/author.php:199
+#: admin/modules/master_file/author.php:204
+#: admin/modules/master_file/submenu.php:23
+#: admin/modules/master_file/topic.php:179 admin/modules/master_file/topic.php:200
+#: admin/modules/master_file/topic.php:205
+msgid "Authority Files"
 msgstr ""
 
-#: ucs/admin/modules/system/index.php:146
-msgid "OPAC XML Detail"
+#: admin/modules/master_file/author.php:182
+msgid "You are going to edit author data"
 msgstr ""
 
-#: ucs/admin/modules/system/index.php:152
-msgid "OPAC XML Result"
+#: admin/modules/master_file/doc_language.php:50
+msgid "Language ID or Name can't be empty"
 msgstr ""
 
-#: ucs/admin/modules/system/index.php:155
-msgid "Session Login Timeout"
+#: admin/modules/master_file/doc_language.php:69
+msgid "Language Data Successfully Updated"
 msgstr ""
 
-#: ucs/admin/modules/system/nodes_poll.php:46
-msgid "Nodes poll cleared!"
+#: admin/modules/master_file/doc_language.php:73
+msgid "Language Data FAILED to Updated. Please Contact System Administrator"
 msgstr ""
 
-#: ucs/admin/modules/system/nodes_poll.php:55
-msgid "NODES POLL"
+#: admin/modules/master_file/doc_language.php:80
+msgid "New Language Data Successfully Saved"
 msgstr ""
 
-#: ucs/admin/modules/system/nodes_poll.php:57
-msgid "Are you SURE to completely clear nodes poll!"
+#: admin/modules/master_file/doc_language.php:82
+msgid "Language Data FAILED to Save. Please Contact System Administrator"
 msgstr ""
 
-#: ucs/admin/modules/system/nodes_poll.php:57
-msgid "CLEAR ALL NODES POLL"
+#: admin/modules/master_file/doc_language.php:124
+msgid "Document Language"
 msgstr ""
-
-#: ucs/admin/modules/system/nodes_poll.php:87
-#, fuzzy
-msgid "IP Address"
-msgstr "عنوان"
-
-#: ucs/admin/modules/system/nodes_poll.php:88
-msgid "Request Start"
-msgstr "ابداء طلب"
-
-#: ucs/admin/modules/system/nodes_poll.php:89
-msgid "Request End"
-msgstr "انتهاء طلب"
 
-#: ucs/admin/modules/system/nodes_poll.php:90
-msgid "Status"
-msgstr "حالة"
-
-#: ucs/admin/modules/system/submenu.php:23
-msgid "System"
-msgstr "نظام"
-
-#: ucs/admin/modules/system/submenu.php:26
-msgid "Configure Global System Preferences"
+#: admin/modules/master_file/doc_language.php:128
+msgid "Add New Language"
 msgstr ""
 
-#: ucs/admin/modules/system/submenu.php:31
-msgid "Configure Application Modules"
+#: admin/modules/master_file/doc_language.php:129
+msgid "Language List"
 msgstr ""
 
-#: ucs/admin/modules/system/submenu.php:32
-#: ucs/admin/modules/system/app_user.php:159
-msgid "System Users"
+#: admin/modules/master_file/doc_language.php:172
+msgid "Language Code"
 msgstr ""
 
-#: ucs/admin/modules/system/submenu.php:32
-msgid "Manage Application User or Library Staff"
+#: admin/modules/master_file/doc_language.php:177
+msgid "You are going to edit language data"
 msgstr ""
 
-#: ucs/admin/modules/system/submenu.php:33
-#: ucs/admin/modules/system/user_group.php:158
-msgid "User Group"
+#: admin/modules/master_file/frequency.php:41
+#: admin/modules/master_file/frequency.php:141
+#: admin/modules/master_file/index.php:45 admin/modules/master_file/index.php:144
+#: admin/modules/system/app_user.php:50 admin/modules/system/app_user.php:184
+#: admin/modules/system/app_user.php:256 admin/modules/system/backup.php:38
+#: admin/modules/system/backup_proc.php:43
+#: admin/modules/system/biblio_indexes.php:39
+#: admin/modules/system/biblio_indexes.php:45 admin/modules/system/content.php:43
+#: admin/modules/system/content.php:152 admin/modules/system/module.php:35
+#: admin/modules/system/nodes_poll.php:43 admin/modules/system/sys_log.php:43
+#: admin/modules/system/user_group.php:35
+msgid "You don't have enough privileges to view this section"
 msgstr ""
 
-#: ucs/admin/modules/system/submenu.php:33
-msgid "Manage Group of Application User"
+#: admin/modules/master_file/frequency.php:70
+msgid "Frequency Data Successfully Updated"
 msgstr ""
 
-#: ucs/admin/modules/system/submenu.php:34
-msgid "Nodes Poll"
+#: admin/modules/master_file/frequency.php:72
+msgid "Frequency Data FAILED to Updated. Please Contact System Administrator"
 msgstr ""
 
-#: ucs/admin/modules/system/submenu.php:34
-msgid "View Nodes Poll/Request"
+#: admin/modules/master_file/frequency.php:78
+msgid "New Frequency Data Successfully Saved"
 msgstr ""
 
-#: ucs/admin/modules/system/submenu.php:36
-msgid "View Application System Log"
+#: admin/modules/master_file/frequency.php:80
+msgid "Frequency Data FAILED to Save. Please Contact System Administrator"
 msgstr ""
 
-#: ucs/admin/modules/system/submenu.php:37
-msgid "Backup Application Database"
+#: admin/modules/master_file/frequency.php:126
+msgid "Add New Frequency"
 msgstr ""
 
-#: ucs/admin/modules/system/user_group.php:46
-msgid "Group name can't be empty"
+#: admin/modules/master_file/frequency.php:127
+msgid "Frequency Available"
 msgstr ""
 
-#: ucs/admin/modules/system/user_group.php:81
-msgid "Group Data Successfully Updated"
+#: admin/modules/master_file/frequency.php:180
+#: admin/modules/master_file/frequency.php:206
+#: admin/modules/master_file/frequency.php:212
+msgid "Time Increment"
 msgstr ""
 
-#: ucs/admin/modules/system/user_group.php:83
-msgid "Group Data FAILED to Updated. Please Contact System Administrator"
+#: admin/modules/master_file/frequency.php:182
+msgid "Day"
 msgstr ""
 
-#: ucs/admin/modules/system/user_group.php:109
-msgid "New Group Data Successfully Saved"
+#: admin/modules/master_file/frequency.php:183
+msgid "Week"
 msgstr ""
 
-#: ucs/admin/modules/system/user_group.php:111
-msgid "Group Data FAILED to Save. Please Contact System Administrator"
+#: admin/modules/master_file/frequency.php:184
+#: simbio2/simbio_GUI/form_maker/simbio_form_element.inc.php:270
+msgid "Month"
 msgstr ""
 
-#: ucs/admin/modules/system/user_group.php:158
-msgid "Add New Group"
+#: admin/modules/master_file/frequency.php:185
+msgid "Year"
 msgstr ""
 
-#: ucs/admin/modules/system/user_group.php:159
-msgid "Group List"
+#: admin/modules/master_file/frequency.php:186
+#: admin/modules/master_file/frequency.php:207
+#: admin/modules/master_file/frequency.php:213
+msgid "Time Unit"
 msgstr ""
 
-#: ucs/admin/modules/system/user_group.php:198
-#: ucs/admin/modules/system/user_group.php:225
-msgid "Group Name"
+#: admin/modules/master_file/frequency.php:190
+msgid "You are going to edit Frequency data"
 msgstr ""
 
-#: ucs/admin/modules/system/user_group.php:209
-msgid "Privileges"
+#: admin/modules/master_file/index.php:54
+msgid "GMD Code And Name can't be empty"
 msgstr ""
 
-#: ucs/admin/modules/system/user_group.php:214
-msgid "You are going to edit Group data"
+#: admin/modules/master_file/index.php:73
+msgid "GMD Data Successfully Updated"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:59
-msgid "User Name or Real Name can't be empty"
+#: admin/modules/master_file/index.php:75
+msgid "GMD Data FAILED to Updated. Please Contact System Administrator"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:62
-msgid "Login username or Real Name is probihited!"
+#: admin/modules/master_file/index.php:81
+msgid "New GMD Data Successfully Saved"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:65
-msgid "Password confirmation does not match. See if your Caps Lock key is on!"
+#: admin/modules/master_file/index.php:83
+msgid "GMD Data FAILED to Save. Please Contact System Administrator"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:99
-msgid "User Data Successfully Updated"
+#: admin/modules/master_file/index.php:125
+msgid "GMD (General Materi Designation)"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:101
-msgid "User Data FAILED to Updated. Please Contact System Administrator"
+#: admin/modules/master_file/index.php:129
+msgid "Add New GMD"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:109
-msgid "New User Data Successfully Saved"
+#: admin/modules/master_file/index.php:130
+msgid "GMD List"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:111
-msgid "User Data FAILED to Save. Please Contact System Administrator"
+#: admin/modules/master_file/index.php:173 admin/modules/master_file/index.php:192
+#: admin/modules/master_file/index.php:196
+msgid "GMD Code"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:159
-msgid "Add New User"
+#: admin/modules/master_file/index.php:175 admin/modules/master_file/index.php:193
+#: admin/modules/master_file/index.php:197
+msgid "GMD Name"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:160
-msgid "User List"
+#: admin/modules/master_file/index.php:179
+msgid "You are going to edit gmd data"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:214
-#: ucs/admin/modules/system/app_user.php:259
-msgid "Login Username"
+#: admin/modules/master_file/place.php:50
+msgid "Place Name can't be empty"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:216
-#: ucs/admin/modules/system/app_user.php:258
-#: ucs/admin/modules/system/app_user.php:263
-#: ucs/admin/modules/system/app_user.php:264
-msgid "Real Name"
+#: admin/modules/master_file/place.php:68
+msgid "Place Data Successfully Updated"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:230
-msgid "Group(s)"
+#: admin/modules/master_file/place.php:70
+msgid "Place Data FAILED to Updated. Please Contact System Administrator"
 msgstr ""
-
-#: ucs/admin/modules/system/app_user.php:233
-msgid "New Password"
-msgstr "كلمة السر جديدة"
 
-#: ucs/admin/modules/system/app_user.php:235
-msgid "Confirm New Password"
+#: admin/modules/master_file/place.php:77
+msgid "New Place Data Successfully Saved"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:239
-msgid "You are going to edit user profile"
+#: admin/modules/master_file/place.php:79
+msgid "Place Data FAILED to Save. Please Contact System Administrator"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:240
-msgid "Leave Password field blank if you don't want to change the password"
+#: admin/modules/master_file/place.php:125
+msgid "Add New Place"
 msgstr ""
 
-#: ucs/admin/modules/system/app_user.php:260
-#: ucs/admin/modules/system/app_user.php:265
-msgid "Last Login"
+#: admin/modules/master_file/place.php:126
+msgid "Place List"
 msgstr ""
 
-#: admin/index.php:60
-msgid "Welcome To The Library Automation System, you are currently logged in as"
+#: admin/modules/master_file/place.php:169 admin/modules/master_file/place.php:186
+#: admin/modules/master_file/place.php:189
+#: admin/modules/master_file/submenu.php:28
+msgid "Place Name"
 msgstr ""
-
-#: admin/logout.php:32
-msgid "You Have Been Logged Out From Library Automation System"
-msgstr "لقد تم تسجيل الخروج من نظام أتمتة المكتبة"
-
-#: admin/default/submenu.php:24
-msgid "Add New Bibliography"
-msgstr "إضافة ببليوجرافي جديدة"
-
-#: admin/default/submenu.php:24
-msgid "Add New Bibliographic Data/Catalog"
-msgstr "اضافة بيانات ببليوجرافى جديدة"
 
-#: admin/default/submenu.php:27
-msgid "Start Transaction"
-msgstr "ابداع اﻹجراء"
+#: admin/modules/master_file/place.php:173
+msgid "You are going to edit place data"
+msgstr ""
 
-#: admin/default/submenu.php:27
-msgid "Start Circulation Transaction Proccess"
-msgstr "ابداع اجراء اﻹعارة "
+#: admin/modules/master_file/publisher.php:50
+msgid "Publisher Name can't be empty"
+msgstr ""
 
-#: admin/default/submenu.php:30
-msgid "Quick Return"
-msgstr "ارجاع ميسرة"
+#: admin/modules/master_file/publisher.php:68
+msgid "Publisher Data Successfully Updated"
+msgstr ""
 
-#: admin/default/submenu.php:30
-msgid "Quick Return Collection"
-msgstr "ارجاع الكتاب ميسرة"
+#: admin/modules/master_file/publisher.php:70
+msgid "PUBLISHER Data FAILED to Updated. Please Contact System Administrator"
+msgstr ""
 
-#: admin/default/submenu.php:33
-msgid "Add New Member"
-msgstr "اضافة اعضاع جديدة"
+#: admin/modules/master_file/publisher.php:77
+msgid "New Publisher Data Successfully Saved"
+msgstr ""
 
-#: admin/default/submenu.php:33
-msgid "Add New Library Member Data"
-msgstr "اضافة اعضاع المكتبة الجديدة"
+#: admin/modules/master_file/publisher.php:79
+msgid "Publisher Data FAILED to Save. Please Contact System Administrator"
+msgstr ""
 
-#: admin/default/home.php:30
-msgid "<strong>PHP GD</strong> extension is not installed. Please install it or application won't be able to create image thumbnail and barcode."
+#: admin/modules/master_file/publisher.php:125
+msgid "Add New Publisher"
 msgstr ""
 
-#: admin/default/home.php:34
-msgid "<strong>Freetype</strong> support is not enabled in PHP GD extension. Rebuild PHP GD extension with Freetype support or application won't be able to create barcode."
+#: admin/modules/master_file/publisher.php:126
+msgid "Publisher List"
 msgstr ""
 
-#: admin/default/home.php:41
-msgid "There is currently <strong>{num_overdue}</strong> library members having overdue. Please check at <b>Circulation</b> module at <b>Overdues</b> section for more detail"
+#: admin/modules/master_file/publisher.php:169
+#: admin/modules/master_file/publisher.php:187
+#: admin/modules/master_file/publisher.php:191
+msgid "Publisher Name"
 msgstr ""
 
-#: admin/default/home.php:46
-msgid "<strong>Images</strong> directory and directories under it is not writable. Make sure it is writable by changing its permission or you won't be able to upload any images and create barcodes"
+#: admin/modules/master_file/publisher.php:173
+msgid "You are going to edit publisher data"
 msgstr ""
 
-#: admin/default/home.php:50
-msgid "<strong>Repository</strong> directory is not writable. Make sure it is writable (and all directories under it) by changing its permission or you won't be able to upload any bibliographic attachments."
+#: admin/modules/master_file/submenu.php:24
+msgid "General Material Designation"
 msgstr ""
 
-#: admin/default/home.php:54
-msgid "<strong>File upload</strong> directory is not writable. Make sure it is writable (and all directories under it) by changing its permission or you won't be able to upload any file, create report files and create database backups."
+#: admin/modules/master_file/submenu.php:25
+msgid "Document Publisher"
 msgstr ""
 
 #: admin/modules/master_file/submenu.php:26
-msgid "Item Supplier"
-msgstr "عنصر المورِّد"
+msgid "Document Authors"
+msgstr ""
+
+#: admin/modules/master_file/submenu.php:27
+#: admin/modules/master_file/topic.php:124 admin/modules/master_file/topic.php:172
+#: admin/modules/master_file/topic.php:198 admin/modules/master_file/topic.php:203
+#: themes/litevo-rtl/index_template.inc.php:122
+#: themes/litevo/index_template.inc.php:122
+msgid "Subject"
+msgstr ""
+
+#: admin/modules/master_file/submenu.php:28
+msgid "Place"
+msgstr ""
 
 #: admin/modules/master_file/submenu.php:29
-msgid "Item Location"
-msgstr "عنصرالمكان"
-
-#: admin/modules/master_file/submenu.php:30
-msgid "Lookup Files"
-msgstr "بحث الملفات"
-
-#: admin/modules/master_file/submenu.php:32
-#: admin/modules/master_file/item_status.php:144
-#: admin/modules/master_file/item_status.php:145
-msgid "Item Status"
-msgstr "عنصرحالة"
-
-#: admin/modules/master_file/submenu.php:33
-#: admin/modules/master_file/coll_type.php:137
-#: admin/modules/master_file/coll_type.php:179
-#: admin/modules/master_file/coll_type.php:195
-#: admin/modules/master_file/coll_type.php:197
-#: admin/modules/stock_take/init.php:164
-msgid "Collection Type"
-msgstr "نوع من كوكتيل"
-
-#: admin/modules/master_file/submenu.php:35
-#: admin/modules/master_file/label.php:157
-msgid "Label"
-msgstr "رقعة الكتاب"
-
-#: admin/modules/master_file/submenu.php:35
-msgid "Special Labels for Titles to Show Up On Homepage"
+msgid "Doc. Language"
 msgstr ""
 
-#: admin/modules/master_file/label.php:106
-msgid "Label Data Successfully Updated"
-msgstr "تم تحديث رقعة الكتاب"
-
-#: admin/modules/master_file/label.php:108
-msgid "Label Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث رقعة الكتاب. رجاء الاتصال بنظام البيانات"
-
-#: admin/modules/master_file/label.php:114
-msgid "New Label Data Successfully Saved"
-msgstr "تم حفظ رقعة الكتاب"
-
-#: admin/modules/master_file/label.php:116
-msgid "Label Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ رقعة الكتاب. رجاء الاتصال بنظام البيانات"
-
-#: admin/modules/master_file/label.php:157
-msgid "Add New Label"
-msgstr "اضافة رقعة الكتاب"
-
-#: admin/modules/master_file/label.php:158
-msgid "Label List"
-msgstr "قائمة رقعة الكتاب"
-
-#: admin/modules/master_file/label.php:200
-#: admin/modules/master_file/label.php:231
-#: admin/modules/master_file/label.php:235
-msgid "Label Name"
-msgstr "اسم رقعة الكتاب"
-
-#: admin/modules/master_file/label.php:213
-#: admin/modules/master_file/label.php:230
-#: admin/modules/master_file/label.php:234
-msgid "Label Description"
-msgstr "وصف رقعة الكتاب"
-
-#: admin/modules/master_file/label.php:217
-msgid "You are going to edit Label data"
-msgstr "ستعديل بيانات رقعة الكتاب"
-
-#: admin/modules/master_file/item_status.php:43
-msgid "No Loan Transaction"
-msgstr "يتعذر اجراءاﻹعارة"
-
-#: admin/modules/master_file/item_status.php:44
-msgid "Skipped By Stock Take"
-msgstr "تخطي بالجرد"
-
-#: admin/modules/master_file/item_status.php:52
-msgid "Item Status ID and Name can't be empty"
-msgstr "ﻻ يمكن ترك تعريف عنصرحالة و اسم الحالة فارغة"
-
-#: admin/modules/master_file/item_status.php:90
-msgid "Item Status Data Successfully Updated"
-msgstr "تم تحديث بيانات عنصرحالة"
-
-#: admin/modules/master_file/item_status.php:94
-msgid "Item Status Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث بيانات عنصرحالة. رجاء الاتصال بنظام البيانات"
-
-#: admin/modules/master_file/item_status.php:101
-msgid "New Item Status Data Successfully Saved"
-msgstr "تم حفظ بيانات عنصرحالة"
-
-#: admin/modules/master_file/item_status.php:103
-msgid "Item Status Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ بيانات عنصرحالة. رجاء الاتصال بنظام البيانات"
-
-#: admin/modules/master_file/item_status.php:144
-msgid "Add New Item Status"
-msgstr "اضافة عنصرحالة جديدة"
-
-#: admin/modules/master_file/item_status.php:187
-#: admin/modules/master_file/item_status.php:215
-#: admin/modules/master_file/item_status.php:219
-msgid "Item Status Code"
-msgstr "كودعنصرحالة"
-
-#: admin/modules/master_file/item_status.php:189
-#: admin/modules/master_file/item_status.php:216
-#: admin/modules/master_file/item_status.php:220
-msgid "Item Status Name"
-msgstr "اسم عنصرحالة"
-
-#: admin/modules/master_file/item_status.php:198
-msgid "Rules"
-msgstr "قاعدة"
-
-#: admin/modules/master_file/item_status.php:202
-msgid "You are going to edit Item Status data"
-msgstr "ستعديل عنصرحالة"
-
-#: admin/modules/master_file/location.php:48
-msgid "Location ID and Name can't be empty"
-msgstr "ﻻ يمكن تعريف موقع فارغاً"
-
-#: admin/modules/master_file/location.php:67
-msgid "Location Data Successfully Updated"
-msgstr "تم تحديث بيانات موقع "
-
-#: admin/modules/master_file/location.php:71
-msgid "Location Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث بيانات موقع. رجاء اﻻتصال بنظام البيانات"
-
-#: admin/modules/master_file/location.php:78
-msgid "New Location Data Successfully Saved"
-msgstr "تم حفظ بيانات موقع "
-
-#: admin/modules/master_file/location.php:80
-msgid "Location Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ بيانات موقع. رجاء اﻻتصال بنظام البيانات"
-
-#: admin/modules/master_file/location.php:110
-#: admin/modules/master_file/coll_type.php:106
-msgid "Location ({item_name}) still used by {number_items} item(s)"
+#: admin/modules/master_file/submenu.php:29
+msgid "Document Content Language"
 msgstr ""
 
-#: admin/modules/master_file/location.php:122
-#: admin/modules/master_file/coll_type.php:118
-msgid "Below data can not be deleted:"
-msgstr "ﻻ يمكن مسح بيانات فى اسفل"
-
-#: admin/modules/master_file/location.php:141
-msgid "Add New Location"
-msgstr "اضافة موقع جديد"
-
-#: admin/modules/master_file/location.php:142
-msgid "Location List"
-msgstr "قائمة الموقع"
-
-#: admin/modules/master_file/location.php:184
-#: admin/modules/master_file/location.php:203
-#: admin/modules/master_file/location.php:207
-msgid "Location Code"
-msgstr "كود موقع"
-
-#: admin/modules/master_file/location.php:186
-#: admin/modules/master_file/location.php:204
-#: admin/modules/master_file/location.php:208
-msgid "Location Name"
-msgstr "اسم الموقع"
-
-#: admin/modules/master_file/location.php:190
-msgid "You are going to edit location data"
-msgstr "ستعديل بيانات المكان"
-
-#: admin/modules/master_file/coll_type.php:47
-msgid "Collection type name can't be empty"
-msgstr "ﻻ يمكن ترك اسم انواع المجموعة فارغة"
-
-#: admin/modules/master_file/coll_type.php:65
-msgid "Colllection Type Data Successfully Updated"
-msgstr "تمت تحديث انواع المجموعة"
-
-#: admin/modules/master_file/coll_type.php:67
-msgid "Colllection Type Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث انواع المجموعة. رجاء الاتصال بنظام البيانات"
-
-#: admin/modules/master_file/coll_type.php:74
-msgid "New Colllection Type Data Successfully Saved"
-msgstr "تمت حفظ انواع المجموعة"
-
-#: admin/modules/master_file/coll_type.php:137
-msgid "Add New Collection Type"
-msgstr "اضافة انواع المجموعة"
-
-#: admin/modules/master_file/coll_type.php:138
-msgid "Collection Type List"
-msgstr "قائمة انواع المجموعة"
-
-#: admin/modules/master_file/coll_type.php:183
-msgid "You are going to edit collection type data"
-msgstr "ستعديل بيانات انواع المجموعة"
-
-#: admin/modules/stock_take/st_log.php:48
-msgid "Stock Take Log"
-msgstr "سجل الجرد"
-
-#: admin/modules/stock_take/init.php:43
-msgid "There is already stock taking proccess running!"
+#: admin/modules/master_file/supplier.php:50
+msgid "Supplier Name can't be empty"
 msgstr ""
 
-#: admin/modules/stock_take/init.php:47
-msgid "Stock Take Name must be filled!"
-msgstr "يلزم تدخل اسم الجرد"
+#: admin/modules/master_file/supplier.php:74
+msgid "Supplier Data Successfully Updated"
+msgstr ""
 
-#: admin/modules/stock_take/init.php:126
-msgid "Stock Taking Initialized"
-msgstr "تم شغل الجرد"
+#: admin/modules/master_file/supplier.php:76
+msgid "Supplier Data FAILED to Updated. Please Contact System Administrator"
+msgstr ""
 
-#: admin/modules/stock_take/init.php:131
+#: admin/modules/master_file/supplier.php:83
+msgid "New Supplier Data Successfully Saved"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:86
+msgid "Supplier Data FAILED to Save. Please Contact System Administrator"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:128
+msgid "Supplier"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:128
+msgid "Add New Supplier"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:129
+msgid "Supplier List"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:171
+#: admin/modules/master_file/supplier.php:198
+#: admin/modules/master_file/supplier.php:204
+msgid "Supplier Name"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:173
+msgid "Address"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:175
+#: admin/modules/master_file/supplier.php:199
+#: admin/modules/master_file/supplier.php:205
+msgid "Contact"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:177
+#: admin/modules/master_file/supplier.php:200
+#: admin/modules/master_file/supplier.php:206
+msgid "Phone Number"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:179
+#: admin/modules/master_file/supplier.php:201
+#: admin/modules/master_file/supplier.php:207
+msgid "Fax Number"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:181
+msgid "Account Number"
+msgstr ""
+
+#: admin/modules/master_file/supplier.php:185
+msgid "You are going to edit Supplier data"
+msgstr ""
+
+#: admin/modules/master_file/topic.php:50
+msgid "Subject can't be empty"
+msgstr ""
+
+#: admin/modules/master_file/topic.php:70
+msgid "Subject Data Successfully Updated"
+msgstr ""
+
+#: admin/modules/master_file/topic.php:72
+msgid "Subject Data FAILED to Updated. Please Contact System Administrator"
+msgstr ""
+
+#: admin/modules/master_file/topic.php:79
+msgid "New Subject Data Successfully Saved"
+msgstr ""
+
+#: admin/modules/master_file/topic.php:81
+msgid "Subject Data FAILED to Save. Please Contact System Administrator"
+msgstr ""
+
+#: admin/modules/master_file/topic.php:128
+msgid "Add New Subject"
+msgstr ""
+
+#: admin/modules/master_file/topic.php:177 admin/modules/master_file/topic.php:199
+#: admin/modules/master_file/topic.php:204
+msgid "Subject Type"
+msgstr ""
+
+#: admin/modules/master_file/topic.php:183
+msgid "You are going to edit Subject data"
+msgstr ""
+
+#: admin/modules/system/app_user.php:62
+msgid "User Name or Real Name can't be empty"
+msgstr ""
+
+#: admin/modules/system/app_user.php:65
+msgid "Login username or Real Name is probihited!"
+msgstr ""
+
+#: admin/modules/system/app_user.php:68
+msgid "Password confirmation does not match. See if your Caps Lock key is on!"
+msgstr ""
+
+#: admin/modules/system/app_user.php:102
+msgid "User Data Successfully Updated"
+msgstr ""
+
+#: admin/modules/system/app_user.php:104
+msgid "User Data FAILED to Updated. Please Contact System Administrator"
+msgstr ""
+
+#: admin/modules/system/app_user.php:112
+msgid "New User Data Successfully Saved"
+msgstr ""
+
+#: admin/modules/system/app_user.php:114
+msgid "User Data FAILED to Save. Please Contact System Administrator"
+msgstr ""
+
+#: admin/modules/system/app_user.php:163 admin/modules/system/submenu.php:33
+msgid "System Users"
+msgstr ""
+
+#: admin/modules/system/app_user.php:167
+msgid "Add New User"
+msgstr ""
+
+#: admin/modules/system/app_user.php:168
+msgid "User List"
+msgstr ""
+
+#: admin/modules/system/app_user.php:223 admin/modules/system/app_user.php:268
+msgid "Login Username"
+msgstr ""
+
+#: admin/modules/system/app_user.php:225 admin/modules/system/app_user.php:267
+#: admin/modules/system/app_user.php:272 admin/modules/system/app_user.php:273
+msgid "Real Name"
+msgstr ""
+
+#: admin/modules/system/app_user.php:239
+msgid "Group(s)"
+msgstr ""
+
+#: admin/modules/system/app_user.php:242
+msgid "New Password"
+msgstr ""
+
+#: admin/modules/system/app_user.php:244
+msgid "Confirm New Password"
+msgstr ""
+
+#: admin/modules/system/app_user.php:248
+msgid "You are going to edit user profile"
+msgstr ""
+
+#: admin/modules/system/app_user.php:249
+msgid "Leave Password field blank if you don't want to change the password"
+msgstr ""
+
+#: admin/modules/system/app_user.php:269 admin/modules/system/app_user.php:274
+msgid "Last Login"
+msgstr ""
+
+#: admin/modules/system/backup.php:45 admin/modules/system/submenu.php:38
+msgid "Database Backup"
+msgstr ""
+
+#: admin/modules/system/backup.php:49
+msgid "Start New Backup"
+msgstr ""
+
+#: admin/modules/system/biblio_indexes.php:53
+#: admin/modules/system/ucs_biblio_indexes.sh.php:60
+msgid "Index table truncated!"
+msgstr ""
+
+#: admin/modules/system/biblio_indexes.php:55
+#: admin/modules/system/ucs_biblio_indexes.sh.php:62
+msgid "Index table FAILED to truncated, probably because of database query error!"
+msgstr ""
+
+#: admin/modules/system/biblio_indexes.php:69
+#, php-format
 msgid ""
-"Stock Taking FAILED to Initialized.\\n"
-"No item to stock take!"
-msgstr "لم يتم شغل الجرد"
-
-#: admin/modules/stock_take/init.php:139
-msgid "Initialize Stock Take"
-msgstr "شغل الجرد"
-
-#: admin/modules/stock_take/init.php:148
-msgid "Stock Take Name"
-msgstr "اسم الجرد"
-
-#: admin/modules/stock_take/init.php:152
-#: admin/modules/stock_take/init.php:160
-#: admin/modules/stock_take/init.php:168
-msgid "ALL"
-msgstr "لكل"
-
-#: admin/modules/stock_take/init.php:174
-msgid "Shelf Location"
-msgstr "مكان الرفوق"
-
-#: admin/modules/stock_take/init.php:177
-msgid "Separate each class comma sign. Use * for wildcard"
-msgstr ""
-
-#: admin/modules/stock_take/st_report.php:46
-#: admin/modules/stock_take/current.php:49
-#: admin/modules/stock_take/st_upload.php:40
-msgid "NO stock taking proccess initialized yet!"
-msgstr ""
-
-#: admin/modules/stock_take/st_report.php:55
-msgid "CURRENT STOCK TAKE REPORT"
-msgstr "تقرير عملية الجر"
-
-#: admin/modules/stock_take/st_report.php:58
-msgid "Download Report"
-msgstr "تقريراﻹنزال"
-
-#: admin/modules/stock_take/st_report.php:69
-#: admin/modules/stock_take/index.php:63
-msgid "Total Item Stock Taked"
-msgstr "مجموع بيانات الجرد"
-
-#: admin/modules/stock_take/st_report.php:71
-#: admin/modules/stock_take/st_report.php:72
-#: admin/modules/stock_take/st_report.php:73
-#: admin/modules/stock_take/index.php:64
-msgid "Total Item Lost"
-msgstr "مجموع بيانات المفقود"
-
-#: admin/modules/stock_take/st_report.php:73
-#: admin/modules/stock_take/st_report.php:77
-msgid "None"
-msgstr "لا يوجد"
-
-#: admin/modules/stock_take/st_report.php:77
-#: admin/modules/stock_take/st_report.php:79
-#: admin/modules/stock_take/index.php:66
-msgid "Total Item On Loan"
-msgstr "مجموع بيانات المعار"
-
-#: admin/modules/stock_take/st_report.php:85
-msgid "Total Checked/Scanned Items"
-msgstr "العرض المفحوص"
-
-#: admin/modules/stock_take/st_report.php:87
-#: admin/modules/stock_take/st_report.php:92
-#: admin/modules/stock_take/st_report.php:97
-#: admin/modules/stock_take/index.php:67
-msgid "Stock Take Participants"
-msgstr "الجرد المشاركون"
-
-#: admin/modules/stock_take/st_report.php:92
-msgid "items already checked"
-msgstr "تم حفص عناصر"
-
-#: admin/modules/stock_take/st_report.php:99
-#: admin/modules/stock_take/index.php:60
-#: admin/modules/stock_take/index.php:109
-msgid "Start Date"
-msgstr "تاريخ البداية"
-
-#: admin/modules/stock_take/st_report.php:101
-#: admin/modules/stock_take/index.php:61
-#: admin/modules/stock_take/index.php:110
-msgid "End Date"
-msgstr "تاريخ النهاية"
-
-#: admin/modules/stock_take/st_report.php:122
-#: admin/modules/stock_take/st_report.php:160
-msgid "Lost Items"
-msgstr "عناصرالمفقود"
-
-#: admin/modules/stock_take/st_report.php:123
-#: admin/modules/stock_take/st_report.php:161
-msgid "Existing Items"
-msgstr "عنلصر الموجودة"
-
-#: admin/modules/stock_take/st_report.php:124
-#: admin/modules/stock_take/st_report.php:162
-msgid "On Loan Items"
-msgstr "عناصر المعار"
-
-#: admin/modules/stock_take/st_report.php:127
-msgid " classes"
-msgstr "اﻻقسام"
-
-#: admin/modules/stock_take/current.php:61
-msgid "STOCK TAKE PROCCESS - Insert Item Code/Barcode with keyboard or barcode scanner"
-msgstr ""
-
-#: admin/modules/stock_take/current.php:63
-#: admin/modules/stock_take/current.php:90
-#: admin/modules/stock_take/lost_item_list.php:57
-#: admin/modules/stock_take/lost_item_list.php:119
-#: admin/modules/bibliography/checkout_item.php:61
-msgid "Item Code"
-msgstr "رمزالعناصر"
-
-#: admin/modules/stock_take/current.php:63
-msgid "Change Status"
-msgstr "تغييرالحالة"
-
-#: admin/modules/stock_take/current.php:64
-msgid "List stocktakes by"
-msgstr ""
-
-#: admin/modules/stock_take/current.php:65
-msgid "Current User Only"
-msgstr "مستخدم الحالية فقط"
-
-#: admin/modules/stock_take/current.php:66
-msgid "All User"
-msgstr "كل المستخدم"
-
-#: admin/modules/stock_take/current.php:70
-msgid "Current Missing/Lost Items"
-msgstr ""
-
-#: admin/modules/stock_take/current.php:94
-msgid "Exists"
-msgstr "موجود"
-
-#: admin/modules/stock_take/current.php:94
-msgid "On Loan"
-msgstr "معار"
-
-#: admin/modules/stock_take/current.php:94
-msgid "Missing"
-msgstr "مفقود"
-
-#: admin/modules/stock_take/index.php:47
-#: admin/modules/stock_take/submenu.php:23
-msgid "Stock Take"
-msgstr "جرد"
-
-#: admin/modules/stock_take/index.php:62
-msgid "Initializer"
-msgstr "المعدّ"
-
-#: admin/modules/stock_take/index.php:65
-msgid "Total Item Exists"
-msgstr "عنصر الموجود الكليا"
-
-#: admin/modules/stock_take/index.php:69
-#: admin/modules/stock_take/index.php:111
-msgid "Report"
-msgstr "تقرير"
-
-#: admin/modules/stock_take/index.php:85
-msgid "Currently Active"
-msgstr "نشط حاليا"
-
-#: admin/modules/stock_take/finish.php:43
-msgid "NO stock taking proccess running!"
-msgstr ""
-
-#: admin/modules/stock_take/finish.php:144
-msgid "Stock Take Proccess Finished!"
-msgstr "تم يتعذّر تغيير هذه الخانة الجرد"
-
-#: admin/modules/stock_take/finish.php:153
-#: admin/modules/stock_take/finish.php:161
-#: admin/modules/stock_take/submenu.php:30
-msgid "Finish Stock Take"
-msgstr "يتعذّر تغيير هذه الخانة الجرد"
-
-#: admin/modules/stock_take/finish.php:154
-msgid "Are you sure to end current stock take proccess? Once it finished there is no way you can rollback this stock take"
-msgstr ""
-
-#: admin/modules/stock_take/finish.php:170
-msgid "Yes"
-msgstr "نعم"
-
-#: admin/modules/stock_take/finish.php:171
-msgid "Purge Lost Item"
-msgstr "عناصرالمفقود نهاية الصلاحية"
-
-#: admin/modules/stock_take/st_upload.php:83
-msgid "Succesfully upload stock take file"
-msgstr "تم ارسال ملف الجرد"
-
-#: admin/modules/stock_take/st_upload.php:83
-msgid " item codes scanned!"
-msgstr "تمت كود مقروء ضوئيا"
-
-#: admin/modules/stock_take/st_upload.php:101
-msgid "STOCK TAKE UPLOAD - Upload a plain text file (.txt) containing list of Item Code to stock take. Each Item Code separated by line."
-msgstr ""
-
-#: admin/modules/stock_take/st_upload.php:103
-msgid " File"
-msgstr "ملف"
-
-#: admin/modules/stock_take/st_upload.php:104
-msgid "Upload File"
-msgstr "ارسال ملف"
-
-#: admin/modules/stock_take/submenu.php:24
-msgid "Stock Take History"
-msgstr "التاريخ الجرد"
-
-#: admin/modules/stock_take/submenu.php:24
-msgid "View Stock Take History"
-msgstr "عرض التاريخ الجرد"
-
-#: admin/modules/stock_take/submenu.php:28
-msgid "Current Stock Take"
-msgstr "جرد حاليا"
-
-#: admin/modules/stock_take/submenu.php:28
-msgid "View Current Stock Take Process"
-msgstr ""
-
-#: admin/modules/stock_take/submenu.php:29
-msgid "Stock Take Report"
-msgstr "تقرير الجرد"
-
-#: admin/modules/stock_take/submenu.php:29
-msgid "View Current Stock Take Report"
-msgstr "عرض تقرير الجرد الحالي"
-
-#: admin/modules/stock_take/submenu.php:30
-msgid "Finish Current Stock Take Proccess"
-msgstr "يتعذّر تغييرالعملية هذه الخانة الجرد"
-
-#: admin/modules/stock_take/submenu.php:31
-#: admin/modules/stock_take/lost_item_list.php:45
-msgid "Current Lost Item"
-msgstr "عناصر المفقود الحالي"
-
-#: admin/modules/stock_take/submenu.php:31
-msgid "View Lost Item in Current Stock Take Proccess"
-msgstr "عرض المفقود الحالي فى عملية الجرد"
-
-#: admin/modules/stock_take/submenu.php:32
-msgid "View Log of Current Stock Take Proccess"
-msgstr "عرض سجلعملية الجرد"
-
-#: admin/modules/stock_take/submenu.php:33
-msgid "Resynchronize"
-msgstr "أعاد المزامنة"
-
-#: admin/modules/stock_take/submenu.php:33
-msgid "Resynchronize bibliographic data with current stock take"
-msgstr "أعاد المزامنة بيانات ببليوجرافى بعملية الجرد"
-
-#: admin/modules/stock_take/submenu.php:34
-msgid "Upload List"
-msgstr "قائمة اﻻرسال"
-
-#: admin/modules/stock_take/submenu.php:34
-msgid "Upload List in text file"
-msgstr "قائمة اﻻرسال فى نص الملف"
-
-#: admin/modules/stock_take/submenu.php:36
-msgid "Initialize"
-msgstr "شغّل"
-
-#: admin/modules/stock_take/submenu.php:36
-msgid "Initialize New Stock Take Proccess"
-msgstr "شغّل الجرد الجديد"
-
-#: admin/modules/stock_take/resync.php:58
-msgid "Re-synchronize will only update current stock take's item data. It won't update any new bibliographic or item data that were inserted in the middle of stock take proccess"
-msgstr ""
-
-#: admin/modules/stock_take/resync.php:61
-msgid "Resynchronize Now"
-msgstr "أعاد المزامنة اﻵن"
-
-#: admin/modules/stock_take/lost_item_list.php:45
-msgid "Report Filter"
-msgstr "تقرير الترشيح"
-
-#: admin/modules/stock_take/lost_item_list.php:49
-msgid "Title/ISBN"
-msgstr "عنوان / رقم الكتاب"
-
-#: admin/modules/stock_take/lost_item_list.php:101
-msgid "Apply Filter"
-msgstr "تطبيق الترشيح"
-
-#: admin/modules/stock_take/lost_item_list.php:102
-msgid "Show More Filter Options"
-msgstr "عرض اختيار ترشيح الميزاد"
-
-#: admin/modules/stock_take/lost_item_list.php:102
-msgid "Hide Filter Options"
-msgstr "اخفاء اختيار ترشيح"
-
-#: admin/modules/bibliography/iframe_item_list.php:70
-msgid "Item data can not be deleted because still on hold by members"
-msgstr ""
-
-#: admin/modules/bibliography/iframe_item_list.php:76
-msgid "Item succesfully removed!"
-msgstr "تم حذف عناصر"
-
-#: admin/modules/bibliography/iframe_item_list.php:81
-msgid "Item FAILED to removed!"
-msgstr "لم يتم حذف عناصر"
-
-#: admin/modules/bibliography/z3950.php:338
-msgid "* Please make sure you have a working Internet connection."
-msgstr ""
-
-#: admin/modules/bibliography/dl_print.php:82
-msgid "Selected items NOT ADDED to print queue. Only {max_print} can be printed at once"
-msgstr "لم يتم اضافة اختيار العناصر فى الطابور الطباعة"
-
-#: admin/modules/bibliography/dl_print.php:87
-msgid "Selected items added to print queue"
-msgstr ""
-
-#: admin/modules/bibliography/dl_print.php:94
-msgid "Print queue cleared!"
-msgstr "تم مسح طابورالطباعة"
-
-#: admin/modules/bibliography/dl_print.php:104
-msgid "There is no data to print!"
-msgstr "ﻻ توجد بيانات فالطباعة"
-
-#: admin/modules/bibliography/dl_print.php:204
-msgid "Labels Printing"
-msgstr "طباعة رقعة الكتاب "
-
-#: admin/modules/bibliography/dl_print.php:204
-msgid "Print Labels for Selected Data"
-msgstr ""
-
-#: admin/modules/bibliography/dl_print.php:205
-msgid "Clear Print Queue"
-msgstr "مسح طابور الطباعة"
-
-#: admin/modules/bibliography/dl_print.php:213
-msgid "Maximum"
-msgstr ""
-
-#: admin/modules/bibliography/dl_print.php:213
-msgid "records can be printed at once. Currently there is"
-msgstr ""
-
-#: admin/modules/bibliography/dl_print.php:217
-msgid "in queue waiting to be printed."
-msgstr "فى الطابور الطباعة"
-
-#: admin/modules/bibliography/dl_print.php:260
-msgid "Add"
-msgstr "اضافة"
-
-#: admin/modules/bibliography/dl_print.php:261
-msgid "Add To Print Queue"
-msgstr "اضافة فى الطابورالطباعة"
-
-#: admin/modules/bibliography/dl_print.php:262
-msgid "Add to print queue?"
-msgstr "هل تؤكد بإضافة فى الطابورالطباعة؟"
-
-#: admin/modules/bibliography/checkout_item.php:43
-msgid "Checkout Items"
-msgstr "استعارة العناصر"
-
-#: admin/modules/bibliography/checkout_item.php:62
-msgid "Member ID"
-msgstr "تعريف الأعضاء"
-
-#: admin/modules/bibliography/checkout_item.php:64
-msgid "Loan Date"
-msgstr "تاريخ الإعارة"
-
-#: admin/modules/bibliography/checkout_item.php:65
-msgid "Due Date"
-msgstr "تاريخ انتهاء الإعارة"
-
-#: admin/modules/bibliography/ucs_upload.php:28
-msgid "UCS is not enabled! Change global system configuration to enable UCS"
-msgstr ""
-
-#: admin/modules/bibliography/index.php:192
-msgid "New Bibliography Data Successfully Saved"
-msgstr "تم ح"
-
-#: admin/modules/bibliography/index.php:204
-msgid "Bibliography Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ بيانات ببليوجرافى. رجاء الاتصال بنظام البيانات"
-
-#: admin/modules/bibliography/index.php:287
-#, fuzzy
-msgid "Upload Selected Bibliographic data to Union Catalog Server*"
-msgstr "اضافة بيانات ببليوجرافى جديدة"
-
-#: admin/modules/bibliography/index.php:354
-msgid "Add New Items"
-msgstr "إضافة عناصر جديدة "
-
-#: admin/modules/bibliography/index.php:443
-msgid "Add Attachment"
-msgstr "إضافة مرفق"
-
-#: admin/modules/bibliography/index.php:451
-msgid "Don't Promote"
-msgstr "ﻻ تعزز"
-
-#: admin/modules/bibliography/index.php:452
-msgid "Promote"
-msgstr "تعزز"
-
-#: admin/modules/bibliography/index.php:453
-msgid "Promote To Homepage"
-msgstr ""
-
-#: admin/modules/bibliography/index.php:529
-#: admin/modules/bibliography/index.php:535
-msgid "Copies"
-msgstr "عدد النسخ المطبوعة"
-
-#: admin/modules/bibliography/submenu.php:26
-#: admin/modules/bibliography/item.php:190
-msgid "Items"
-msgstr "العناصر"
-
-#: admin/modules/bibliography/submenu.php:27
-msgid "Item List"
-msgstr "قائمة عنصر  "
-
-#: admin/modules/bibliography/submenu.php:27
-msgid "Show List of Library Items"
-msgstr "اعرض قائدة العناصر المكبة"
-
-#: admin/modules/bibliography/submenu.php:28
-msgid "Show List of Checkout Items"
-msgstr ""
-
-#: admin/modules/bibliography/submenu.php:30
-msgid "Z3950 Service"
-msgstr "Z3950 خدمة "
-
-#: admin/modules/bibliography/submenu.php:30
-msgid "Grab Bibliographic Data from Z3950 Web Services"
-msgstr ""
-
-#: admin/modules/bibliography/submenu.php:31
-msgid "Print Document Labels"
-msgstr ""
-
-#: admin/modules/bibliography/submenu.php:32
-#: admin/modules/bibliography/item_barcode_generator.php:198
-msgid "Item Barcodes Printing"
-msgstr "عنصر الباركود طباعة"
-
-#: admin/modules/bibliography/submenu.php:32
-msgid "Print Item Barcodes"
-msgstr ""
-
-#: admin/modules/bibliography/submenu.php:33
-msgid "Import Data"
-msgstr "جلب بيانات"
-
-#: admin/modules/bibliography/submenu.php:33
-msgid "Import Data to Bibliographic Database from CSV file"
-msgstr ""
-
-#: admin/modules/bibliography/submenu.php:35
-#, fuzzy
-msgid "Item Import"
-msgstr "ملف للاستيراد"
-
-#: admin/modules/bibliography/submenu.php:35
-msgid "Import Data to Item/Copies database from CSV file"
-msgstr "استيراد بيانات الى عناصر قاعدة البيانات من ملف CSV"
-
-#: admin/modules/bibliography/submenu.php:36
-#, fuzzy
-msgid "Item Export"
-msgstr "رمزالعناصر"
-
-#: admin/modules/bibliography/submenu.php:36
-msgid "Export Item/Copies data To CSV format"
-msgstr "ارسال بيانات العناصرمن ملف CSV"
-
-#: admin/modules/bibliography/item.php:53
-msgid "Item Code can't be empty!"
-msgstr "ﻻ يمكن ترك عنصر كون فارغأً"
-
-#: admin/modules/bibliography/item.php:99
-msgid "Item Data Successfully Updated"
-msgstr "تمت تحديث  عنصرالبيانات"
-
-#: admin/modules/bibliography/item.php:106
-#: admin/modules/bibliography/item.php:122
-msgid "Item Data FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم حفظ عنصرالبيانات. رجاء اﻵتصال بنظام البيانات"
-
-#: admin/modules/bibliography/item.php:115
-msgid "New Item Data Successfully Saved"
-msgstr "تم حفظ عنصزالبيانات الجديدة"
-
-#: admin/modules/bibliography/item.php:275
-msgid "Inventory Code"
-msgstr ""
-
-#: admin/modules/bibliography/item.php:297
-msgid "Available"
-msgstr "متاح"
-
-#: admin/modules/bibliography/item.php:303
-msgid "Order Number"
-msgstr "رقم الطلب"
-
-#: admin/modules/bibliography/item.php:305
-msgid "Order Date"
-msgstr "تاريخ الطلب"
-
-#: admin/modules/bibliography/item.php:307
-msgid "Receiving Date"
-msgstr "تاريخ اﻻستقبال"
-
-#: admin/modules/bibliography/item.php:317
-msgid "Buy"
-msgstr "شراء"
-
-#: admin/modules/bibliography/item.php:318
-msgid "Prize/Grant"
-msgstr "هبة"
-
-#: admin/modules/bibliography/item.php:319
-msgid "Source"
-msgstr "اصل"
-
-#: admin/modules/bibliography/item.php:321
-msgid "Invoice"
-msgstr "الفاطرة"
-
-#: admin/modules/bibliography/item.php:323
-msgid "Invoice Date"
-msgstr "تاريج الفاطرة"
-
-#: admin/modules/bibliography/item.php:327
-msgid "Price"
-msgstr "سعر"
-
-#: admin/modules/bibliography/item.php:331
-msgid "You are going to edit Item data"
-msgstr ""
-
-#: admin/modules/bibliography/import.php:45
-#: admin/modules/bibliography/item_import.php:45
-msgid "Please select the file to import!"
-msgstr "اختار الملف للاستيراد"
-
-#: admin/modules/bibliography/import.php:69
-#: admin/modules/bibliography/item_import.php:69
-msgid "Upload failed! File type not allowed or the size is more than"
-msgstr "فشل إيداع! نوع الملف غير مسموح به أو حجم هو أكثر من"
-
-#: admin/modules/bibliography/import.php:215
-msgid "IMPORT TOOL"
-msgstr "أداة استيراد"
-
-#: admin/modules/bibliography/import.php:217
-msgid "Import for bibliographics data from CSV file. For guide on CVS fields order and format please refer to documentation or visit <a href=\"http://senayan.diknas.go.id\" target=\"_blank\">Official Website</a>"
-msgstr "استيراد البيانات الببليوغرافية من ملف CSV. لدليل على CSV حقول النظام وتنسيق يرجى الرجوع إلى وثائق أو زيارة <a href=\"http://senayan.diknas.go.id\" target=\"_blank\">Official Website</a>"
-
-#: admin/modules/bibliography/import.php:225
-#: admin/modules/bibliography/item_import.php:180
-msgid "Import Now"
-msgstr "استيراد الآن!"
-
-#: admin/modules/bibliography/import.php:236
-#: admin/modules/bibliography/item_import.php:190
-msgid "File To Import"
-msgstr "ملف للاستيراد"
-
-#: admin/modules/bibliography/iframe_attach.php:67
-msgid "Attachment removed!"
-msgstr "مسح ملف مرفق"
-
-#: admin/modules/bibliography/item_barcode_generator.php:198
-msgid "Print Barcodes for Selected Data"
-msgstr ""
-
-#: admin/modules/bibliography/item_import.php:171
-#, fuzzy
-msgid "ITEM IMPORT TOOL"
-msgstr "أداة استيراد"
-
-#: admin/modules/bibliography/item_import.php:173
-msgid "Import for item data from CSV file"
-msgstr "استيراد عناصربيانات من ملف csv "
-
-#: admin/modules/bibliography/item_export.php:123
-msgid "There is no record in item database yet, Export FAILED!"
-msgstr ""
-
-#: admin/modules/bibliography/item_export.php:132
-#, fuzzy
-msgid "ITEM EXPORT TOOL"
-msgstr "ادؤاات التصدير"
-
-#: admin/modules/bibliography/item_export.php:134
-msgid "Export item data to CSV file"
-msgstr ""
-
-#: admin/modules/circulation/loan.php:113
-msgid "Insert Item Code/Barcode"
-msgstr "ادراج كود عنصر "
-
-#: admin/modules/circulation/loan.php:115
-msgid "Loan"
-msgstr "اعارة"
-
-#: admin/modules/circulation/loan.php:129
-msgid "Remove"
-msgstr "مسح"
-
-#: admin/modules/circulation/loan.php:142
-msgid "Click To Change Loan Date"
-msgstr "اذقر لتغيير تاريخ اﻹعارة"
-
-#: admin/modules/circulation/loan.php:143
-msgid "Click To Change Due Date"
-msgstr "اذقر لتغيير تاريخ التأخير"
-
-#: admin/modules/circulation/loan_rules.php:66
-msgid "Loan Rules Successfully Updated"
-msgstr "تمت تحديث قواعد الإعارة"
-
-#: admin/modules/circulation/loan_rules.php:68
-msgid "Loan Rules FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث قواعد الإعارة. رجاء اﻻتصال بنظام البيانات"
-
-#: admin/modules/circulation/loan_rules.php:74
-msgid "New Loan Rules Successfully Saved"
-msgstr "تمت اضافة قواعد الإعارة الجديدة"
-
-#: admin/modules/circulation/loan_rules.php:76
-msgid "Loan Rules FAILED to Save. Please Contact System Administrator"
-msgstr "لم يتم تحديث قواعد الإعارة. رجاء اﻻتصال بنظام البيانات"
-
-#: admin/modules/circulation/loan_rules.php:117
-#: admin/modules/circulation/submenu.php:26
-msgid "Loan Rules"
-msgstr "قواعد الإعارة"
-
-#: admin/modules/circulation/loan_rules.php:117
-msgid "Add New Loan Rules"
-msgstr "اضافة قواعد الإعارة الجديدة"
-
-#: admin/modules/circulation/loan_rules.php:118
-msgid "Loan Rules List"
-msgstr "قائمة القواعد الإعارة"
-
-#: admin/modules/circulation/loan_rules.php:168
-#: admin/modules/circulation/loan_rules.php:215
-#: admin/modules/circulation/loan_rules.php:222
-#: admin/modules/circulation/circulation_action.php:454
-msgid "Member Type"
-msgstr "أنواع الأعضاء"
-
-#: admin/modules/circulation/loan_rules.php:187
-#: admin/modules/circulation/loan_rules.php:218
-#: admin/modules/circulation/loan_rules.php:225
-msgid "Loan Limit"
-msgstr "حد اﻻعارة"
-
-#: admin/modules/circulation/loan_rules.php:189
-#: admin/modules/circulation/loan_rules.php:219
-#: admin/modules/circulation/loan_rules.php:226
-msgid "Loan Period"
-msgstr "فترة اﻻعارة"
-
-#: admin/modules/circulation/loan_rules.php:191
-msgid "Reborrow Limit"
-msgstr "حدعدد اﻻعارة"
-
-#: admin/modules/circulation/loan_rules.php:193
-msgid "Fines Each Day"
-msgstr "غرامة فى كل يوم"
-
-#: admin/modules/circulation/loan_rules.php:195
-msgid "Overdue Grace Periode"
-msgstr ""
-
-#: admin/modules/circulation/loan_rules.php:199
-msgid "You are going to edit loan rules"
-msgstr "دخول الى تحرير نظام الاعارة"
-
-#: admin/modules/circulation/member_loan_hist.php:55
-msgid "Not Returned Yet"
-msgstr "لم يرجع"
-
-#: admin/modules/circulation/member_loan_hist.php:55
-msgid "Returned Date"
-msgstr "تاريخ الرجاع"
-
-#: admin/modules/circulation/fines_list.php:56
-msgid "Fines Description and Debet value can't be empty"
-msgstr ""
-
-#: admin/modules/circulation/fines_list.php:58
-msgid "Value of Credit can not be higher that Debet Value"
+"<strong>%d</strong> records (from total of <strong>%d</strong>) re-indexed. "
+"Finished in %d minutes %d second(s)"
 msgstr ""
-
-#: admin/modules/circulation/fines_list.php:76
-msgid "Fines Data Successfully Updated"
-msgstr "بيا تة الغرم كملة من تجديد"
 
-#: admin/modules/circulation/fines_list.php:77
-msgid "Fines Data FAILED to Updated. Please Contact System Administrator"
-msgstr "لم يتم تحديث بيانات الغرم, رجاء  اﻻتصال بنظام البيانات "
-
-#: admin/modules/circulation/fines_list.php:83
-msgid "New Fines Data Successfully Saved"
+#: admin/modules/system/biblio_indexes.php:71
+#: admin/modules/system/biblio_indexes.php:93
+#, php-format
+msgid "<strong>%d</strong> index records failed to indexed. The IDs are: %s"
 msgstr ""
 
-#: admin/modules/circulation/fines_list.php:84
-msgid "Fines Data FAILED to Save. Please Contact System Administrator"
+#: admin/modules/system/biblio_indexes.php:83
+#: admin/modules/system/ucs_biblio_indexes.sh.php:93
+msgid "Please empty the Index first before re-creating the Index"
 msgstr ""
 
-#: admin/modules/circulation/fines_list.php:120
-msgid "Add New Fines"
+#: admin/modules/system/biblio_indexes.php:91
+#, php-format
+msgid ""
+"<strong>%d</strong> records (from total of <strong>%d</strong>) re-indexed. "
+"Finished in %d second(s)"
 msgstr ""
-
-#: admin/modules/circulation/fines_list.php:121
-msgid "Fines List"
-msgstr "غرام الكشف"
 
-#: admin/modules/circulation/fines_list.php:122
-msgid "View Balanced Overdue"
+#: admin/modules/system/biblio_indexes.php:104
+msgid "UCS Bibliographic Index"
 msgstr ""
 
-#: admin/modules/circulation/fines_list.php:159
-#: admin/modules/circulation/fines_list.php:183
-msgid "Fines Date"
-msgstr "غرام التاريخ"
-
-#: admin/modules/circulation/fines_list.php:161
-#: admin/modules/circulation/fines_list.php:182
-msgid "Description/Name"
+#: admin/modules/system/biblio_indexes.php:109
+msgid "Emptying Index"
 msgstr ""
 
-#: admin/modules/circulation/fines_list.php:163
-#: admin/modules/circulation/fines_list.php:184
-msgid "Debit"
+#: admin/modules/system/biblio_indexes.php:110
+msgid "Re-create Index"
 msgstr ""
 
-#: admin/modules/circulation/fines_list.php:165
-#: admin/modules/circulation/fines_list.php:185
-msgid "Credit"
+#: admin/modules/system/biblio_indexes.php:111
+msgid "Update Index"
 msgstr ""
 
-#: admin/modules/circulation/fines_list.php:169
-msgid "You are going to edit fines data"
+#: admin/modules/system/biblio_indexes.php:114
+msgid "Bibliographic Index will speed up UCS catalog search"
 msgstr ""
 
-#: admin/modules/circulation/quick_return.php:41
-msgid "Quick Return is disabled"
-msgstr "عجر فى سريع إعارة"
-
-#: admin/modules/circulation/quick_return.php:47
-msgid "Insert an item ID to return collection with keyboard or barcode reader"
+#: admin/modules/system/biblio_indexes.php:128
+#: admin/modules/system/ucs_biblio_indexes.sh.php:46
+#, php-format
+msgid "Total data on bibliography: %d records."
 msgstr ""
-
-#: admin/modules/circulation/quick_return.php:50
-msgid "Item ID"
-msgstr "مادة مماثلة"
 
-#: admin/modules/circulation/quick_return.php:52
-#: admin/modules/circulation/pop_loan_receipt.php:101
-#: admin/modules/circulation/loan_list.php:83
-msgid "Return"
-msgstr "اعادة"
-
-#: admin/modules/circulation/index.php:48
-msgid "CIRCULATION - Insert a member ID to start transaction with keyboard or barcode reader"
+#: admin/modules/system/biblio_indexes.php:129
+#: admin/modules/system/ucs_biblio_indexes.sh.php:47
+#, php-format
+msgid "Total indexed data: %d records."
 msgstr ""
 
-#: admin/modules/circulation/index.php:66
-msgid "Transaction with member {member_id} is completed"
+#: admin/modules/system/biblio_indexes.php:130
+#: admin/modules/system/ucs_biblio_indexes.sh.php:48
+#, php-format
+msgid "Unindexed data: %d records."
 msgstr ""
-
-#: admin/modules/circulation/submenu.php:23
-msgid "Circulation"
-msgstr "الاستعارة"
 
-#: admin/modules/circulation/submenu.php:26
-msgid "View and Modify Circulation Loan Rules"
+#: admin/modules/system/content.php:52
+msgid "Title or Path can't be empty!"
 msgstr ""
 
-#: admin/modules/circulation/submenu.php:27
-#: admin/modules/circulation/circulation_action.php:486
-msgid "Loan History"
-msgstr "تاريخ اﻹعارة"
-
-#: admin/modules/circulation/submenu.php:27
-msgid "Loan History Overview"
+#: admin/modules/system/content.php:74
+msgid "Content data updated"
 msgstr ""
-
-#: admin/modules/circulation/submenu.php:28
-msgid "Overdued List"
-msgstr "قائمة تأخير"
 
-#: admin/modules/circulation/submenu.php:28
-msgid "View Members Having Overdues"
+#: admin/modules/system/content.php:76
+msgid "Content data FAILED to update!"
 msgstr ""
 
-#: admin/modules/circulation/submenu.php:29
-msgid "Reservation"
+#: admin/modules/system/content.php:84
+msgid "Content data saved"
 msgstr ""
 
-#: admin/modules/circulation/loan_list.php:50
-msgid "Are you sure you want to return the item"
+#: admin/modules/system/content.php:86
+msgid "Content data FAILED to save!"
 msgstr ""
 
-#: admin/modules/circulation/loan_list.php:52
-msgid "Are you sure to extend loan for"
+#: admin/modules/system/content.php:134 admin/modules/system/submenu.php:28
+msgid "Content"
 msgstr ""
 
-#: admin/modules/circulation/loan_list.php:83
-msgid "Extend"
-msgstr "يمدّ"
-
-#: admin/modules/circulation/loan_list.php:92
-msgid "Return this item"
+#: admin/modules/system/content.php:138
+msgid "Add New Content"
 msgstr ""
-
-#: admin/modules/circulation/loan_list.php:96
-#: admin/modules/circulation/loan_list.php:100
-#: admin/modules/circulation/loan_list.php:102
-msgid "No Extend"
-msgstr "غير متطاول"
-
-#: admin/modules/circulation/loan_list.php:104
-msgid "Extend loan for this item"
-msgstr "طويل الاعارة اهذالمادة"
 
-#: admin/modules/circulation/loan_list.php:109
-msgid "Extended"
-msgstr "متطاول"
-
-#: admin/modules/circulation/loan_list.php:115
-msgid "OVERDUED for"
-msgstr "تأخير ل"
-
-#: admin/modules/circulation/loan_list.php:115
-msgid "days(s) with fines value"
+#: admin/modules/system/content.php:139
+msgid "Content List"
 msgstr ""
 
-#: admin/modules/circulation/loan_list.php:149
-#: admin/modules/circulation/circulation_action.php:257
-msgid "Item {itemCode} is being reserved by member {member}"
+#: admin/modules/system/content.php:183 admin/modules/system/content.php:216
+#: admin/modules/system/content.php:220
+msgid "Content Title"
 msgstr ""
-
-#: admin/modules/circulation/circulation_action.php:46
-msgid "ERROR! Loan data can't be saved to database"
-msgstr "خطأ ! ﻻ يعل حفظ من بيانة اﻻعارة الى قاعدة البيانات"
-
-#: admin/modules/circulation/circulation_action.php:53
-msgid "Transaction finished"
-msgstr "كلمة اﻻعارة"
 
-#: admin/modules/circulation/circulation_action.php:80
-#: admin/modules/circulation/circulation_action.php:102
-msgid "Overdue fines inserted to fines database"
+#: admin/modules/system/content.php:185 admin/modules/system/content.php:217
+#: admin/modules/system/content.php:221
+msgid "Path (Must be unique)"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:93
-msgid "Item CANNOT BE Extended! This Item is being reserved by other member"
+#: admin/modules/system/content.php:187
+msgid "Content Description"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:100
-msgid "Loan Extended"
-msgstr "مدّ اﻻعارة"
-
-#: admin/modules/circulation/circulation_action.php:128
-#: admin/modules/circulation/circulation_action.php:135
-msgid "Loan Limit Reached!"
-msgstr "درك الا عارة"
-
-#: admin/modules/circulation/circulation_action.php:128
-#: admin/modules/circulation/circulation_action.php:149
-msgid "Do You Want To Overide This?"
+#: admin/modules/system/content.php:191
+msgid "You are going to update Content data"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:149
-msgid "WARNING! This Item is reserved by another member"
+#: admin/modules/system/index.php:49 admin/modules/system/submenu.php:26
+msgid "System Configuration"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:159
-msgid "This Item is not registered in database"
+#: admin/modules/system/index.php:93
+msgid "Settings saved. Refreshing page"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:164
-msgid "This Item is currently not available"
+#: admin/modules/system/index.php:100
+msgid "Save Settings"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:169
-msgid "Loan NOT PERMITTED! Membership already EXPIRED!"
+#: admin/modules/system/index.php:114
+msgid "Library Name"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:174
-msgid "Loan NOT PERMITTED! Membership under PENDING State!"
+#: admin/modules/system/index.php:117
+msgid "Library Subname"
 msgstr ""
-
-#: admin/modules/circulation/circulation_action.php:179
-msgid "Loan Forbidden for this Item!"
-msgstr "ممنوع الا عارة لهذا المادة"
 
-#: admin/modules/circulation/circulation_action.php:216
-msgid "Item {removeID} removed from session"
+#: admin/modules/system/index.php:131
+msgid "OPAC Template"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:233
-msgid "This is item already returned or not exists in loan database"
+#: admin/modules/system/index.php:135
+msgid "Default App. Language"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:244
-msgid "OVERDUED for {overdueDays} days(s) with fines value of"
+#: admin/modules/system/index.php:143
+msgid "Number Of Collections To Show In OPAC Result List"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:268
-msgid " successfully returned on"
+#: admin/modules/system/index.php:147 admin/modules/system/index.php:153
+msgid "Disable"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:270
-#: admin/modules/circulation/circulation_action.php:441
-msgid "Member Name"
-msgstr "اسم الأعضاء"
-
-#: admin/modules/circulation/circulation_action.php:296
-msgid "NO DATA Selected to reserve!"
+#: admin/modules/system/index.php:148 admin/modules/system/index.php:154
+msgid "Enable"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:309
-msgid "Can not add more reservation. Maximum limit reached"
+#: admin/modules/system/index.php:149
+msgid "OPAC XML Detail"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:327
-msgid "Can't reserve this Item. Loan Forbidden!"
+#: admin/modules/system/index.php:155
+msgid "OPAC XML Result"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:345
-msgid "Reservation added"
+#: admin/modules/system/index.php:158
+msgid "Session Login Timeout"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:350
-msgid "Item for this title is already available or already on hold by this member!"
+#: admin/modules/system/module.php:50
+msgid "Module name and path can't be empty"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:369
-msgid "Reservation removed"
+#: admin/modules/system/module.php:73
+msgid "Module Data Successfully Updated"
 msgstr ""
 
-#: admin/modules/circulation/circulation_action.php:384
-msgid "Fines data removed"
+#: admin/modules/system/module.php:75
+msgid "Module Data FAILED to Updated. Please Contact System Administrator"
 msgstr ""
-
-#: admin/modules/circulation/circulation_action.php:408
-msgid " not valid (unregistered in database)"
-msgstr "غير صحيح"
-
-#: admin/modules/circulation/circulation_action.php:437
-msgid "Finish Transaction"
-msgstr "يتعذّر تغيير هذه الخانة اﻹجرائية"
-
-#: admin/modules/circulation/circulation_action.php:437
-msgid "Are you sure want to finish current transaction?"
-msgstr "اتريد انكمل ةذا الا جراء حقيقة"
 
-#: admin/modules/circulation/circulation_action.php:453
-msgid "Member Email"
-msgstr "عنوان البريد الإلكتروني"
-
-#: admin/modules/circulation/circulation_action.php:457
-msgid "Register Date"
-msgstr "تاريخ التسجيل"
-
-#: admin/modules/circulation/circulation_action.php:461
-msgid "Membership Already Expired"
-msgstr "انتهى في الضوية"
-
-#: admin/modules/circulation/circulation_action.php:463
-msgid "Expiry Date"
-msgstr "تاريخ الانتهاء"
-
-#: admin/modules/circulation/circulation_action.php:473
-msgid "Membership currently in pending state, loan transaction is locked."
+#: admin/modules/system/module.php:86
+msgid "New Module Data Successfully Saved"
 msgstr ""
-
-#: admin/modules/circulation/circulation_action.php:480
-msgid "Loans"
-msgstr "اعارة "
-
-#: admin/modules/circulation/circulation_action.php:481
-msgid "Current Loans"
-msgstr "حضرة الﻻعارة"
-
-#: admin/modules/circulation/circulation_action.php:483
-msgid "Reserve"
-msgstr "حجز"
 
-#: admin/modules/circulation/circulation_action.php:485
-msgid "Fines"
-msgstr "يعرم"
-
-#: admin/modules/circulation/reserve_list.php:46
-msgid "Are you sure to remove reservation for"
-msgstr "اتو ريد ان تعيد المادة"
-
-#: admin/modules/circulation/reserve_list.php:60
-msgid "Search Collection"
+#: admin/modules/system/module.php:88
+msgid "Module Data FAILED to Save. Please Contact System Administrator"
 msgstr ""
 
-#: admin/modules/circulation/reserve_list.php:67
-msgid "Add Reserve"
+#: admin/modules/system/module.php:139 admin/modules/system/submenu.php:32
+msgid "Modules"
 msgstr ""
 
-#: admin/modules/circulation/reserve_list.php:87
-msgid "Reserve Date"
+#: admin/modules/system/module.php:143
+msgid "Add New Modules"
 msgstr ""
 
-#: admin/modules/circulation/reserve_list.php:105
-msgid "ALREADY EXPIRED"
+#: admin/modules/system/module.php:144
+msgid "Modules List"
 msgstr ""
 
-#: admin/modules/system/index.php:166
-msgid "Public Template"
+#: admin/modules/system/module.php:184 admin/modules/system/module.php:204
+#: admin/modules/system/module_priv_form.inc.php:25
+msgid "Module Name"
 msgstr ""
 
-#: admin/modules/system/index.php:179
-msgid "Admin Template"
+#: admin/modules/system/module.php:186
+msgid "Module Path"
 msgstr ""
 
-#: admin/modules/system/index.php:195
-msgid "Show Promoted Titles at Homepage"
+#: admin/modules/system/module.php:188 admin/modules/system/module.php:205
+msgid "Module Description"
 msgstr ""
-
-#: admin/modules/system/index.php:205
-#, fuzzy
-msgid "Don't Print"
-msgstr "ﻻ تعزز"
 
-#: admin/modules/system/index.php:206
-#, fuzzy
-msgid "Print"
-msgstr "هبة"
-
-#: admin/modules/system/index.php:207
-#, fuzzy
-msgid "Print Circulation Receipt"
-msgstr "الاستعارة"
-
-#: admin/modules/system/index.php:213
-msgid "Loan and Due Date Manual Change"
+#: admin/modules/system/module.php:192
+msgid "You are going to edit data"
 msgstr ""
 
-#: admin/modules/system/index.php:219
-msgid "Loan Limit Override"
+#: admin/modules/system/module_priv_form.inc.php:25
+msgid "Read"
 msgstr ""
 
-#: admin/modules/system/index.php:235
-msgid "Forbid"
+#: admin/modules/system/module_priv_form.inc.php:25
+msgid "Write"
 msgstr ""
 
-#: admin/modules/system/index.php:236
-msgid "Allow"
+#: admin/modules/system/nodes_poll.php:49
+msgid "Nodes poll cleared!"
 msgstr ""
 
-#: admin/modules/system/index.php:237
-msgid "Allow OPAC File Download"
+#: admin/modules/system/nodes_poll.php:59 admin/modules/system/submenu.php:35
+msgid "Nodes Poll"
 msgstr ""
 
-#: admin/modules/system/index.php:243
-#, fuzzy
-msgid "Barcode Encoding"
-msgstr "عنصر الباركود طباعة"
-
-#: admin/modules/system/holiday.php:64
-msgid "Holiday Data Successfully updated"
+#: admin/modules/system/nodes_poll.php:64
+msgid "Are you SURE to completely clear nodes poll!"
 msgstr ""
 
-#: admin/modules/system/holiday.php:70
-msgid "Holiday FAILED to update. Please Contact System Administrator"
+#: admin/modules/system/nodes_poll.php:64
+msgid "CLEAR ALL NODES POLL"
 msgstr ""
 
-#: admin/modules/system/holiday.php:76
-msgid "New Holiday Successfully Saved"
+#: admin/modules/system/nodes_poll.php:95
+msgid "IP Address"
 msgstr ""
 
-#: admin/modules/system/holiday.php:103
-msgid "Holiday FAILED to Save. Please Contact System Administrator"
+#: admin/modules/system/nodes_poll.php:96
+msgid "Request Start"
 msgstr ""
 
-#: admin/modules/system/holiday.php:149
-#: admin/modules/system/submenu.php:35
-msgid "Holiday Setting"
+#: admin/modules/system/nodes_poll.php:97
+msgid "Request End"
 msgstr ""
 
-#: admin/modules/system/holiday.php:151
-msgid "Set holiday"
+#: admin/modules/system/nodes_poll.php:98
+msgid "Status"
 msgstr ""
 
-#: admin/modules/system/holiday.php:152
-msgid "Special holiday"
+#: admin/modules/system/submenu.php:23
+msgid "System"
 msgstr ""
 
-#: admin/modules/system/holiday.php:153
-msgid "Add Special holiday"
+#: admin/modules/system/submenu.php:26
+msgid "Configure Global System Preferences"
 msgstr ""
 
-#: admin/modules/system/holiday.php:186
-#: admin/modules/system/holiday.php:210
-#: admin/modules/system/holiday.php:214
-msgid "Holiday Date Start"
+#: admin/modules/system/submenu.php:31
+msgid "Biblio Indexes"
 msgstr ""
 
-#: admin/modules/system/holiday.php:189
-msgid "Holiday Date End"
+#: admin/modules/system/submenu.php:31
+msgid "Bibliographic Indexes management"
 msgstr ""
 
-#: admin/modules/system/holiday.php:192
-#: admin/modules/system/holiday.php:211
-#: admin/modules/system/holiday.php:215
-msgid "Holiday Description"
+#: admin/modules/system/submenu.php:32
+msgid "Configure Application Modules"
 msgstr ""
 
-#: admin/modules/system/holiday.php:196
-msgid "You are going to edit holiday data"
+#: admin/modules/system/submenu.php:33
+msgid "Manage Application User or Library Staff"
 msgstr ""
-
-#: admin/modules/system/holiday.php:209
-#: admin/modules/system/holiday.php:213
-msgid "Day name"
-msgstr "اسم اليوم"
 
-#: admin/modules/system/holiday.php:248
-msgid "Maximum 6 day can be set as holiday!"
+#: admin/modules/system/submenu.php:34 admin/modules/system/user_group.php:162
+msgid "User Group"
 msgstr ""
 
-#: admin/modules/system/holiday.php:261
-msgid "Holiday settings saved"
+#: admin/modules/system/submenu.php:34
+msgid "Manage Group of Application User"
 msgstr ""
-
-#: admin/modules/system/holiday.php:290
-msgid "Monday"
-msgstr "إثنين"
-
-#: admin/modules/system/holiday.php:291
-msgid "Tuesday"
-msgstr "ثلث"
-
-#: admin/modules/system/holiday.php:292
-msgid "Wednesday"
-msgstr "رابع"
-
-#: admin/modules/system/holiday.php:294
-msgid "Thursday"
-msgstr "خمس"
-
-#: admin/modules/system/holiday.php:295
-msgid "Friday"
-msgstr "جمعة"
-
-#: admin/modules/system/holiday.php:296
-msgid "Saturday"
-msgstr "سبت"
-
-#: admin/modules/system/holiday.php:298
-msgid "Sunday"
-msgstr "أحد"
 
 #: admin/modules/system/submenu.php:35
-msgid "Configure Holiday Setting"
+msgid "View Nodes Poll/Request"
 msgstr ""
 
-#: admin/modules/system/submenu.php:36
-#: admin/modules/system/barcode_generator.php:113
-msgid "Barcode Generator"
+#: admin/modules/system/submenu.php:37 admin/modules/system/sys_log.php:71
+msgid "System Log"
 msgstr ""
 
-#: admin/modules/system/barcode_generator.php:98
-msgid "Error creating barcode!"
+#: admin/modules/system/submenu.php:37
+msgid "View Application System Log"
 msgstr ""
 
-#: admin/modules/system/barcode_generator.php:103
-msgid "Barcode generation finished"
+#: admin/modules/system/submenu.php:38
+msgid "Backup Application Database"
 msgstr ""
 
-#: admin/modules/system/barcode_generator.php:113
-msgid "Type barcodes text to one or more text field below and click"
+#: admin/modules/system/sys_log.php:51
+msgid "SENAYAN system logs record"
 msgstr ""
 
-#: admin/modules/system/barcode_generator.php:113
-#: admin/modules/system/barcode_generator.php:143
-msgid "Generate Barcodes"
+#: admin/modules/system/sys_log.php:61
+msgid "System Log data completely cleared!"
 msgstr ""
 
-#: admin/modules/system/barcode_generator.php:127
-msgid "Barcode Size"
+#: admin/modules/system/sys_log.php:76
+msgid ""
+"Are you SURE to completely clear system log data? This action cannot be undo!"
 msgstr ""
 
-#: admin/modules/system/barcode_generator.php:127
-msgid "Small"
+#: admin/modules/system/sys_log.php:76
+msgid "CLEAR LOGS"
 msgstr ""
 
-#: admin/modules/system/barcode_generator.php:128
-msgid "Medium"
+#: admin/modules/system/sys_log.php:77
+msgid "Save Logs record to file?"
 msgstr ""
 
-#: admin/modules/system/barcode_generator.php:129
-msgid "Big"
+#: admin/modules/system/sys_log.php:77
+msgid "Save Logs To File"
 msgstr ""
 
-#: admin/modules/serial_control/subscription.php:61
-msgid "Error inserting subscription data, Subscription Date must be filled!"
+#: admin/modules/system/sys_log.php:102
+msgid "Time"
 msgstr ""
 
-#: admin/modules/serial_control/subscription.php:81
-msgid "Subscription Data Successfully Updated"
+#: admin/modules/system/sys_log.php:103 themes/classic/index_template.inc.php:61
+#: themes/default/index_template.inc.php:99
+msgid "Location"
 msgstr ""
 
-#: admin/modules/serial_control/subscription.php:83
-msgid "Subscription Data FAILED to Updated. Please Contact System Administrator"
+#: admin/modules/system/sys_log.php:104
+msgid "Message"
 msgstr ""
 
-#: admin/modules/serial_control/subscription.php:97
-msgid "New Subscription Data Successfully Saved"
-msgstr "كملة الحفظ على اشراك البيانات جديدة"
-
-#: admin/modules/serial_control/subscription.php:99
-msgid "Subscription Data FAILED to Save. Please Contact System Administrator"
-msgstr ""
-
-#: admin/modules/serial_control/subscription.php:135
-msgid "Subscription data successfully deleted"
-msgstr ""
-
-#: admin/modules/serial_control/subscription.php:137
-msgid "Subscription data FAILED to deleted!"
-msgstr ""
-
-#: admin/modules/serial_control/subscription.php:173
-#: admin/modules/serial_control/subscription.php:216
-msgid "Subscription Start"
-msgstr "ابداء اﻻشتراك"
-
-#: admin/modules/serial_control/subscription.php:176
-msgid "Total Exemplar Expected"
-msgstr ""
-
-#: admin/modules/serial_control/subscription.php:179
-#: admin/modules/serial_control/subscription.php:215
-msgid "Period Name"
-msgstr "دورالسم"
-
-#: admin/modules/serial_control/subscription.php:181
-#: admin/modules/serial_control/subscription.php:217
-msgid "Subscription Notes"
-msgstr "اشتراك الملاحظة"
-
-#: admin/modules/serial_control/subscription.php:195
-msgid "You are going to edit Subscription data"
-msgstr ""
-
-#: admin/modules/serial_control/subscription.php:205
-msgid "View/Edit Kardex Detail"
-msgstr ""
-
-#: admin/modules/serial_control/index.php:50
-#: admin/modules/serial_control/submenu.php:23
-msgid "Serial Control"
-msgstr ""
-
-#: admin/modules/serial_control/index.php:75
-msgid "Add New Subscription"
-msgstr "زيادة اكتناب جديد"
-
-#: admin/modules/serial_control/index.php:77
-msgid "View Subscriptions"
-msgstr "ابصار اﻻسرال"
-
-#: admin/modules/serial_control/index.php:79
-msgid "CLOSE"
-msgstr "اقفل"
-
-#: admin/modules/serial_control/index.php:87
-msgid "Serial Title"
-msgstr "عنوان المطبوعات المسلسلة"
-
-#: admin/modules/serial_control/submenu.php:24
-msgid "Subscription"
-msgstr ""
-
-#: admin/modules/serial_control/submenu.php:24
-msgid "Manage Subscription"
-msgstr ""
-
-#: admin/modules/serial_control/serial_base_lib.inc.php:146
-msgid "Date Expected"
-msgstr "تاريخ التوقع"
-
-#: admin/modules/serial_control/serial_base_lib.inc.php:147
-msgid "Date Received"
-msgstr "تاريخ اﻻستقبال"
-
-#: admin/modules/serial_control/serial_base_lib.inc.php:147
-msgid "Seq. Number"
-msgstr ""
-
-#: admin/modules/serial_control/serial_base_lib.inc.php:148
-msgid "Note"
-msgstr "ملا حظة"
-
-#: admin/modules/serial_control/serial_base_lib.inc.php:196
-msgid "Kardex Detail for subscription"
-msgstr ""
-
-#: admin/modules/serial_control/kardex.php:58
-msgid "Kardex data updated!"
-msgstr ""
-
-#: admin/modules/serial_control/kardex.php:64
-msgid "Kardex data deleted!"
-msgstr ""
-
-#: admin/modules/membership/export.php:102
-msgid "There is no record in membership database yet, Export FAILED!"
-msgstr ""
-
-#: admin/modules/membership/export.php:112
-msgid "Export member(s) data to CSV file"
-msgstr "ارسال بيانات العضوية من ملف CSV"
-
-#: admin/modules/membership/member_type.php:47
-msgid "Member Type Name can't be empty"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:73
-msgid "Member Type Successfully Updated"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:78
-#: admin/modules/membership/member_type.php:86
-msgid "Member Type Data FAILED to Save/Update. Please Contact System Administrator"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:84
-msgid "New Member Type Successfully Saved"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:127
-msgid "Add New Member Type"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:128
-msgid "Member Type List"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:170
-msgid "Member Type Name"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:174
-msgid "Loan Periode (In Days)"
-msgstr "دورة الاعارة"
-
-#: admin/modules/membership/member_type.php:180
-msgid "Reserve Limit"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:182
-#: admin/modules/membership/member_type.php:207
-#: admin/modules/membership/member_type.php:213
-msgid "Membership Periode (In Days)"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:186
-msgid "Fine Each Day"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:192
-#: admin/modules/membership/index.php:380
-msgid "You are going to edit member data"
-msgstr ""
-
-#: admin/modules/membership/member_type.php:205
-#: admin/modules/membership/member_type.php:211
-#: admin/modules/membership/index.php:340
-#: admin/modules/membership/index.php:404
-#: admin/modules/membership/index.php:410
-#: admin/modules/membership/member_card_generator.php:168
-#: admin/modules/membership/member_card_generator.php:225
-msgid "Membership Type"
-msgstr ""
-
-#: admin/modules/membership/index.php:55
-msgid "Member ID and Name can't be empty"
-msgstr ""
-
-#: admin/modules/membership/index.php:132
-msgid "Member Data Successfully Updated"
-msgstr ""
-
-#: admin/modules/membership/index.php:142
-#: admin/modules/membership/index.php:166
-msgid "Image FAILED to upload"
-msgstr ""
-
-#: admin/modules/membership/index.php:148
-#: admin/modules/membership/index.php:172
-msgid "Member Data FAILED to Save/Update. Please Contact System Administrator"
-msgstr ""
-
-#: admin/modules/membership/index.php:156
-msgid "New Member Data Successfully Saved"
-msgstr ""
-
-#: admin/modules/membership/index.php:235
-msgid "Below member data can't be deleted because still have unreturned item(s)"
-msgstr ""
-
-#: admin/modules/membership/index.php:254
-#: admin/modules/membership/submenu.php:23
-msgid "Membership"
-msgstr "عضوية"
-
-#: admin/modules/membership/index.php:255
-#: admin/modules/reporting/customs/customs_report_list.inc.php:28
-msgid "Member List"
-msgstr ""
-
-#: admin/modules/membership/index.php:256
-msgid "View Expired Member"
-msgstr ""
-
-#: admin/modules/membership/index.php:258
-msgid "Member Search"
-msgstr ""
-
-#: admin/modules/membership/index.php:306
-msgid "Extend Membership"
-msgstr ""
-
-#: admin/modules/membership/index.php:317
-msgid "Birth Date"
-msgstr "تاريج ميلاد"
-
-#: admin/modules/membership/index.php:319
-msgid "Member Since"
-msgstr ""
-
-#: admin/modules/membership/index.php:326
-msgid "Auto Set"
-msgstr ""
-
-#: admin/modules/membership/index.php:332
-msgid "Institution"
-msgstr "مؤسسة"
-
-#: admin/modules/membership/index.php:342
-msgid "Male"
-msgstr "مذكر"
-
-#: admin/modules/membership/index.php:343
-msgid "Female"
-msgstr "مؤنث"
-
-#: admin/modules/membership/index.php:344
-msgid "Gender"
-msgstr "جنس"
-
-#: admin/modules/membership/index.php:348
-msgid "Postal Code"
-msgstr "رقم البريدي"
-
-#: admin/modules/membership/index.php:354
-msgid "Personal ID Number"
-msgstr "رقم السر لتعريف الشخصى"
-
-#: admin/modules/membership/index.php:356
-msgid "Notes"
-msgstr "ملا حظة"
-
-#: admin/modules/membership/index.php:358
-msgid "Pending Membership"
-msgstr "اثناء العضوية"
-
-#: admin/modules/membership/index.php:364
-#: admin/modules/membership/index.php:368
-msgid "Photo"
-msgstr "صورة"
-
-#: admin/modules/membership/index.php:371
-#: admin/modules/membership/index.php:405
-#: admin/modules/membership/index.php:411
-msgid "E-mail"
-msgstr "بريد الإلكتروني"
-
-#: admin/modules/membership/index.php:440
-msgid "Expired Member List"
-msgstr "انتهت كشف اﻷعضائيات"
-
-#: admin/modules/membership/index.php:441
-msgid "Extend Selected Member(s)"
-msgstr "امداد مختار اﻷعضائيات"
-
-#: admin/modules/membership/index.php:441
-msgid "Are you sure to EXTEND membership for selected members?"
-msgstr "اتريد ان تمدّ العضوية الختيار اﻷعضائية"
-
-#: admin/modules/membership/index.php:443
-msgid "members extended!"
-msgstr "مدّ العضوية"
-
-#: admin/modules/membership/index.php:447
-#: admin/modules/membership/member_card_generator.php:258
-msgid "Found"
-msgstr "يوجد"
-
-#: admin/modules/membership/index.php:447
-#: admin/modules/membership/member_card_generator.php:258
-msgid "from your search with keyword"
-msgstr ""
-
-#: admin/modules/membership/submenu.php:24
-msgid "View Member List"
-msgstr ""
-
-#: admin/modules/membership/submenu.php:24
-msgid "View Library Member List"
-msgstr ""
-
-#: admin/modules/membership/submenu.php:26
-msgid "View and modify member type"
-msgstr ""
-
-#: admin/modules/membership/submenu.php:28
-#: admin/modules/membership/member_card_generator.php:196
-msgid "Member Card Printing"
-msgstr "طبع بطاقة العضوية"
-
-#: admin/modules/membership/submenu.php:28
-msgid "Print Member Card"
-msgstr "طبع بطاقة العضوية"
-
-#: admin/modules/membership/submenu.php:29
-msgid "Import Members Data From CSV File"
-msgstr "جلب بيانات العضوية من ملف CSV"
-
-#: admin/modules/membership/submenu.php:30
-msgid "Export Members Data To CSV File"
-msgstr "ارسال بيانات العضوية من ملف CSV"
-
-#: admin/modules/membership/import.php:158
-msgid "records inserted successfully to members database, from record"
-msgstr ""
-
-#: admin/modules/membership/import.php:168
-msgid "Import for members data from CSV file"
-msgstr ""
-
-#: admin/modules/membership/member_card_generator.php:196
-msgid "Print Member Cards for Selected Data"
-msgstr ""
-
-#: admin/modules/reporting/loan_report.php:46
-msgid "Total Loan"
-msgstr "مجموع اﻹعارة"
-
-#: admin/modules/reporting/loan_report.php:58
-msgid "Total Loan By GMD/Medium"
-msgstr ""
-
-#: admin/modules/reporting/loan_report.php:69
-msgid "Total Loan By Collection Type"
-msgstr ""
-
-#: admin/modules/reporting/loan_report.php:77
-#: admin/modules/reporting/loan_report.php:83
-msgid "Total Loan Transactions"
-msgstr ""
-
-#: admin/modules/reporting/loan_report.php:83
-msgid "Transaction Average (Per Day)"
-msgstr ""
-
-#: admin/modules/reporting/loan_report.php:86
-msgid "Total Peak Transaction"
-msgstr ""
-
-#: admin/modules/reporting/loan_report.php:91
-#: admin/modules/reporting/loan_report.php:98
-msgid "Members Already Had Loans"
-msgstr ""
-
-#: admin/modules/reporting/loan_report.php:98
-msgid "Members Never Have Loans Yet"
-msgstr ""
-
-#: admin/modules/reporting/loan_report.php:104
-msgid "Total Overdued Loans"
-msgstr ""
-
-#: admin/modules/reporting/loan_report.php:107
-msgid "Loan Data Summary"
-msgstr ""
-
-#: admin/modules/reporting/loan_report.php:135
-#: admin/modules/reporting/loan_report.php:152
-#: admin/modules/reporting/submenu.php:25
-msgid "Loan Report"
-msgstr ""
-
-#: admin/modules/reporting/report_dbgrid.inc.php:83
-msgid "record(s) found. Currently displaying page"
-msgstr ""
-
-#: admin/modules/reporting/report_dbgrid.inc.php:83
-msgid "record each page"
-msgstr ""
-
-#: admin/modules/reporting/report_dbgrid.inc.php:83
-#: admin/modules/reporting/customs/class_recap.php:255
-msgid "Print Current Page"
-msgstr ""
-
-#: admin/modules/reporting/index.php:49
-msgid "Total Titles"
-msgstr ""
-
-#: admin/modules/reporting/index.php:54
-#: admin/modules/reporting/index.php:64
-msgid "Total Items/Copies"
-msgstr ""
-
-#: admin/modules/reporting/index.php:61
-#: admin/modules/reporting/index.php:64
-msgid "Total Checkout Items"
-msgstr ""
-
-#: admin/modules/reporting/index.php:64
-msgid "Total Items In Library"
-msgstr ""
-
-#: admin/modules/reporting/index.php:76
-msgid "Total Titles By Medium/GMD"
-msgstr ""
-
-#: admin/modules/reporting/index.php:90
-msgid "Total Items By Collection Type"
-msgstr ""
-
-#: admin/modules/reporting/index.php:102
-msgid "10 Most Popular Titles"
-msgstr ""
-
-#: admin/modules/reporting/index.php:105
-msgid "Collection Statistic Summary"
-msgstr ""
-
-#: admin/modules/reporting/index.php:133
-msgid "Collection Statistic Report"
-msgstr ""
-
-#: admin/modules/reporting/index.php:150
-#: admin/modules/reporting/submenu.php:24
-msgid "Collection Statistic"
-msgstr ""
-
-#: admin/modules/reporting/submenu.php:23
-msgid "Reporting"
-msgstr ""
-
-#: admin/modules/reporting/submenu.php:24
-msgid "View Library Collection Statistic"
-msgstr ""
-
-#: admin/modules/reporting/submenu.php:25
-msgid "View Library Loan Report"
-msgstr ""
-
-#: admin/modules/reporting/submenu.php:26
-#: admin/modules/reporting/member_report.php:111
-#: admin/modules/reporting/member_report.php:128
-msgid "Membership Report"
-msgstr ""
-
-#: admin/modules/reporting/submenu.php:26
-msgid "View Membership Report"
-msgstr ""
-
-#: admin/modules/reporting/submenu.php:27
-msgid "Other Reports"
-msgstr ""
-
-#: admin/modules/reporting/member_report.php:46
-msgid "Total Registered Members"
-msgstr ""
-
-#: admin/modules/reporting/member_report.php:52
-msgid "Total Active Member"
-msgstr ""
-
-#: admin/modules/reporting/member_report.php:63
-msgid "Total Members By Membership Type"
-msgstr ""
-
-#: admin/modules/reporting/member_report.php:69
-msgid "Total Expired Member"
-msgstr ""
-
-#: admin/modules/reporting/member_report.php:80
-msgid "10 most active members"
-msgstr ""
-
-#: admin/modules/reporting/member_report.php:83
-msgid "Membership Data Summary"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_titles_list.php:54
-#: admin/modules/reporting/customs/customs_report_list.inc.php:25
-msgid "Items Title List"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_titles_list.php:118
-msgid "Record each page"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_titles_list.php:119
-msgid "Set between 20 and 200"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:53
-#: admin/modules/reporting/customs/customs_report_list.inc.php:26
-msgid "Items Usage Statistics"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:102
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Jan"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:103
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Feb"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:104
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Mar"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:105
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Apr"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:106
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "May"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:107
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Jun"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:108
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Jul"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:109
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Aug"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:110
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Sep"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:111
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Oct"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:112
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Nov"
-msgstr ""
-
-#: admin/modules/reporting/customs/item_usage.php:113
-#: admin/modules/reporting/customs/item_usage.php:170
-msgid "Dec"
-msgstr ""
-
-#: admin/modules/reporting/customs/class_recap.php:53
-#: admin/modules/reporting/customs/customs_report_list.inc.php:23
-msgid "Custom Recapitulations"
-msgstr ""
-
-#: admin/modules/reporting/customs/class_recap.php:57
-msgid "Recap By"
-msgstr ""
-
-#: admin/modules/reporting/customs/class_recap.php:255
-msgid "Title and Collection Recap by"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:23
-msgid "Title and Collection recapitulation based on classification and others"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:24
-msgid "Title List"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:24
-msgid "List of bibliographic titles"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:25
-msgid "List of collection/items"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:26
-msgid "List of Collection/items usage statistic"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:27
-msgid "Loans by Classification"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:27
-msgid "Loan statistic by classification"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:28
-msgid "List of library member/patron"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:29
-msgid "Loan List by Member"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:29
-msgid "List of loan by each member"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:32
-msgid "Staff Activity"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:32
-msgid "Staff activity log recapitulation"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:33
-msgid "Visitor Statistic"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:34
-msgid "Visitor Statistic (by Day)"
-msgstr ""
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:35
-#, fuzzy
-msgid "Visitor List"
-msgstr "قائمة المؤلف"
-
-#: admin/modules/reporting/customs/customs_report_list.inc.php:36
-#, fuzzy
-msgid "Fines Report"
-msgstr "تقرير"
-
-#: admin/modules/reporting/customs/staff_act.php:57
-msgid "Activity Date From"
-msgstr ""
-
-#: admin/modules/reporting/customs/staff_act.php:63
-msgid "Activity Date Until"
-msgstr ""
-
-#: admin/modules/reporting/customs/staff_act.php:90
-msgid "Bibliography Data Entry"
-msgstr ""
-
-#: admin/modules/reporting/customs/staff_act.php:91
-msgid "Item Data Entry"
+#: admin/modules/system/ucs_biblio_indexer.inc.php:105
+msgid "Indexing: "
 msgstr ""
 
-#: admin/modules/reporting/customs/staff_act.php:92
-msgid "Member Data Entry"
+#: admin/modules/system/ucs_biblio_indexer.inc.php:177
+msgid "indexed"
 msgstr ""
 
-#: admin/modules/reporting/customs/staff_act.php:93
-msgid "Circulation Tasks"
+#: admin/modules/system/ucs_biblio_indexer.inc.php:180
+msgid "FAILED! (Error: "
 msgstr ""
-
-#: admin/modules/reporting/customs/visitor_report_day.php:64
-#, fuzzy
-msgid "Visitor Report"
-msgstr "تقرير"
 
-#: admin/modules/reporting/customs/visitor_list.php:65
-msgid "NON-Member visitor"
+#: admin/modules/system/ucs_biblio_indexes.sh.php:33
+msgid "Usage: "
 msgstr ""
 
-#: admin/modules/reporting/customs/visitor_list.php:74
-msgid "Visitor ID"
+#: admin/modules/system/ucs_biblio_indexes.sh.php:34
+msgid "<option>"
 msgstr ""
 
-#: admin/modules/reporting/customs/visitor_list.php:74
-#: admin/modules/reporting/customs/visitor_list.php:124
-#, fuzzy
-msgid "Visitor Name"
-msgstr "اسم المؤلف"
-
-#: admin/modules/reporting/customs/visitor_list.php:86
-msgid "Visit Date From"
+#: admin/modules/system/ucs_biblio_indexes.sh.php:35
+msgid "Where <option> can be one of: (reindex|empty|update)"
 msgstr ""
 
-#: admin/modules/reporting/customs/visitor_list.php:92
-msgid "Visit Date Until"
+#: admin/modules/system/ucs_biblio_indexes.sh.php:36
+msgid "Index Information: "
 msgstr ""
-
-#: admin/modules/reporting/customs/visitor_list.php:127
-#, fuzzy
-msgid "Visit Date"
-msgstr "غرام التاريخ"
 
-#: admin/modules/reporting/customs/overdued_list.php:66
-#: admin/modules/reporting/customs/member_loan_list.php:66
-#: admin/modules/reporting/customs/loan_history.php:81
-msgid "Loan Date From"
+#: admin/modules/system/ucs_biblio_indexes.sh.php:71
+msgid "Updating index. Please wait..."
 msgstr ""
 
-#: admin/modules/reporting/customs/overdued_list.php:74
-#: admin/modules/reporting/customs/member_loan_list.php:74
-#: admin/modules/reporting/customs/loan_history.php:89
-msgid "Loan Date Until"
+#: admin/modules/system/ucs_biblio_indexes.sh.php:77
+#: admin/modules/system/ucs_biblio_indexes.sh.php:102
+#, php-format
+msgid ""
+"%d records (from total of %d) re-indexed. Finished in %d minutes %d second(s)"
 msgstr ""
 
-#: admin/modules/reporting/customs/overdued_list.php:170
-msgid "Overdue"
-msgstr "التأخير"
-
-#: admin/modules/reporting/customs/overdued_list.php:170
-msgid "day(s)"
+#: admin/modules/system/ucs_biblio_indexes.sh.php:79
+#: admin/modules/system/ucs_biblio_indexes.sh.php:104
+#, php-format
+msgid "%d index records failed to indexed. The IDs are: %s"
 msgstr ""
 
-#: admin/modules/reporting/customs/titles_list.php:85
-msgid "Press Ctrl and click to select multiple entries"
+#: admin/modules/system/ucs_biblio_indexes.sh.php:88
+msgid "Recreating index table. Please wait..."
 msgstr ""
 
-#: admin/modules/reporting/customs/visitor_report.php:49
-msgid "Library Visitor Report"
+#: admin/modules/system/user_group.php:49
+msgid "Group name can't be empty"
 msgstr ""
 
-#: admin/modules/reporting/customs/visitor_report.php:141
-msgid "NON-Member Visitor"
+#: admin/modules/system/user_group.php:84
+msgid "Group Data Successfully Updated"
 msgstr ""
 
-#: admin/modules/reporting/customs/visitor_report.php:158
-#, fuzzy
-msgid "Total visit/month"
-msgstr "مجموع بيانات المفقود"
-
-#: admin/modules/reporting/customs/loan_history.php:97
-#: admin/modules/reporting/customs/loan_history.php:134
-msgid "Loan Status"
+#: admin/modules/system/user_group.php:86
+msgid "Group Data FAILED to Updated. Please Contact System Administrator"
 msgstr ""
-
-#: admin/modules/reporting/customs/loan_history.php:99
-#: admin/modules/reporting/customs/loan_history.php:184
-msgid "Returned"
-msgstr "معيد"
 
-#: admin/modules/reporting/customs/member_list.php:96
-msgid "Register Date From"
+#: admin/modules/system/user_group.php:112
+msgid "New Group Data Successfully Saved"
 msgstr ""
 
-#: admin/modules/reporting/customs/member_list.php:102
-msgid "Register Date Until"
+#: admin/modules/system/user_group.php:114
+msgid "Group Data FAILED to Save. Please Contact System Administrator"
 msgstr ""
-
-#: admin/modules/reporting/customs/loan_by_class.php:56
-msgid "0 Classes"
-msgstr " صفوف 0"
-
-#: admin/modules/reporting/customs/loan_by_class.php:57
-msgid "1 Classes"
-msgstr " صفوف 1"
-
-#: admin/modules/reporting/customs/loan_by_class.php:58
-msgid "2 Classes"
-msgstr "صفوف 2"
-
-#: admin/modules/reporting/customs/loan_by_class.php:59
-msgid "2X Classes (Islamic Related)"
-msgstr "صفوف 2"
-
-#: admin/modules/reporting/customs/loan_by_class.php:60
-msgid "3 Classes"
-msgstr "صفوف 3"
-
-#: admin/modules/reporting/customs/loan_by_class.php:61
-msgid "4 Classes"
-msgstr "صفوف 4"
-
-#: admin/modules/reporting/customs/loan_by_class.php:62
-msgid "5 Classes"
-msgstr "صفوف 5"
-
-#: admin/modules/reporting/customs/loan_by_class.php:63
-msgid "6 Classes"
-msgstr "صفوف 6"
-
-#: admin/modules/reporting/customs/loan_by_class.php:64
-msgid "7 Classes"
-msgstr "صفوف 7"
-
-#: admin/modules/reporting/customs/loan_by_class.php:65
-msgid "8 Classes"
-msgstr "صفوف 8"
 
-#: admin/modules/reporting/customs/loan_by_class.php:66
-msgid "9 Classes"
-msgstr "صفوف 9"
-
-#: admin/modules/reporting/customs/loan_by_class.php:67
-msgid "NON Decimal Classes"
-msgstr "ﻻ عشرى الصفوف"
-
-#: admin/modules/reporting/customs/reserve_list.php:75
-msgid "Reserve Date From"
+#: admin/modules/system/user_group.php:166
+msgid "Add New Group"
 msgstr ""
 
-#: admin/modules/reporting/customs/reserve_list.php:83
-msgid "Reserve Date Until"
+#: admin/modules/system/user_group.php:167
+msgid "Group List"
 msgstr ""
-
-#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:81
-msgid "DELETE"
-msgstr "مسح "
-
-#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:82
-msgid "EDIT"
-msgstr "تعديل"
 
-#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:97
-msgid "Are You Sure Want to DELETE Selected Data?"
+#: admin/modules/system/user_group.php:207 admin/modules/system/user_group.php:234
+msgid "Group Name"
 msgstr ""
 
-#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:101
-msgid "Delete Selected Data"
+#: admin/modules/system/user_group.php:218
+msgid "Privileges"
 msgstr ""
 
-#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:126
-msgid "ascendingly"
-msgstr "تصاعديا"
-
-#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:136
-msgid "descendingly"
-msgstr "تنازليًا"
-
-#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:204
-msgid "Order list by"
+#: admin/modules/system/user_group.php:223
+msgid "You are going to edit Group data"
 msgstr ""
-
-#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:357
-msgid "Check All"
-msgstr "تفحص الكل"
-
-#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:358
-msgid "Uncheck All"
-msgstr "غير محدود كلها"
-
-#: simbio2/simbio_GUI/form_maker/simbio_form_element.inc.php:257
-msgid "Date"
-msgstr "تاريخ"
 
-#: simbio2/simbio_GUI/form_maker/simbio_form_table_AJAX.inc.php:87
-#: simbio2/simbio_GUI/form_maker/simbio_form_table.inc.php:95
-msgid "Delete Record"
-msgstr "مسح السجل"
-
-#: simbio2/simbio_GUI/form_maker/simbio_form_table_AJAX.inc.php:88
-#: simbio2/simbio_GUI/form_maker/simbio_form_table.inc.php:96
-msgid "Cancel"
-msgstr "إلغاء"
-
-#: simbio2/simbio_GUI/paging/simbio_paging.inc.php:111
-msgid "First Page"
-msgstr "الصفحة الأولى"
-
-#: simbio2/simbio_GUI/paging/simbio_paging.inc.php:113
-msgid "Previous"
+#: index.php:33
+msgid ""
+"Web Online Public Access Catalog - Use the search options to find documents "
+"quickly"
 msgstr ""
-
-#: simbio2/simbio_GUI/paging/simbio_paging.inc.php:134
-msgid "Next"
-msgstr "التالي"
-
-#: simbio2/simbio_GUI/paging/simbio_paging.inc.php:142
-msgid "Last Page"
-msgstr "الصفحة الأخيرة"
-
-#: simbio2/simbio_GUI/table/simbio_table.inc.php:213
-msgid "No Data"
-msgstr "لا توجد البيانات"
-
-#: template/invention/detail_template.php:80
-msgid "Availability"
-msgstr "توافر الخدمة"
-
-#: template/invention/index_template.inc.php:29
-msgid "Member Area"
-msgstr "عضو المنطقة"
-
-#: template/invention/index_template.inc.php:30
-msgid "Librarian LOGIN"
-msgstr "تسجيل الدخول أمين المكتبة"
-
-#: template/default/index_template.inc.php:60
-#: template/green/index_template.inc.php:60
-msgid "Simple Search"
-msgstr "بحث بسيط"
 
-#: lib/biblio_list.inc.php:348
-#: lib/biblio_list.inc.php:369
+#: lib/biblio_list_model.inc.php:179 lib/biblio_list_model.inc.php:200
+#: themes/litevo-rtl/detail_template.php:19 themes/litevo/detail_template.php:19
 msgid "Record Detail"
-msgstr "تسجيل تفصيلي"
-
-#: lib/member_logon.inc.php:59
-#: lib/admin_logon.inc.php:64
-msgid "Error authenticating user and password to database"
 msgstr ""
 
-#: lib/detail.inc.php:152
-msgid "Click to view others documents with this author"
-msgstr "اذقر لعرض المستندات الخرى بهذالمؤلف"
-
-#: lib/detail.inc.php:166
-msgid "Click to view others documents with this subject"
-msgstr "اذقر لعزض المستنداث اخرى بهذاالموصوغ"
-
-#: lib/detail.inc.php:203
-msgid "View node catalog data"
+#: lib/biblio_list_model.inc.php:281
+msgid "Put marked selection into basket"
 msgstr ""
 
-#: lib/lang/localisation.php:60
-msgid "Arabic"
+#: lib/common.inc.php:25 lib/contents/common.inc.php:32
+msgid "All Locations"
 msgstr ""
 
-#: lib/lang/localisation.php:61
-msgid "German"
+#: lib/common.inc.php:33 lib/contents/common.inc.php:50
+msgid "All GMD/Media"
 msgstr ""
 
-#: lib/lang/localisation.php:63
-msgid "Espanol"
+#: lib/content_list.inc.php:97
+msgid "There is no template for content list yet"
 msgstr ""
 
-#: lib/contents/login.inc.php:63
-#, fuzzy
-msgid "Welcome to Library Automation, "
-msgstr "لقد تم تسجيل الخروج من نظام أتمتة المكتبة"
-
-#: lib/contents/visitor.inc.php:83
-msgid ", thank you for inserting your data to our visitor log"
+#: lib/contents/common.inc.php:41
+msgid "All Collections"
 msgstr ""
 
-#: lib/contents/visitor.inc.php:85
-msgid "Sorry, Please fill institution field if you are not library member"
+#: lib/contents/connection-test.inc.php:12
+msgid "SAHA / UCS"
 msgstr ""
 
-#: lib/contents/visitor.inc.php:87
-msgid "Error inserting counter data to database!"
+#: lib/contents/connection-test.inc.php:13
+msgid "آزمایش اتصال کتابخانه"
 msgstr ""
 
-#: lib/contents/visitor.inc.php:96
-msgid "Visitor Counter"
+#: lib/contents/connection-test.inc.php:14
+msgid ""
+"اطلاعات کتابخانه و رکوردهای آزمایشی را وارد کنید؛ داده‌ها از طریق رابط اصلی UCS "
+"به همین سرور ارسال می‌شوند."
 msgstr ""
 
-#: lib/contents/visitor.inc.php:98
-msgid "Please insert your library member ID or your name if you don't have it yet"
+#: lib/contents/connection-test.inc.php:19
+msgid "اطلاعات کتابخانه"
 msgstr ""
 
-#: lib/contents/default.inc.php:109
-#: lib/contents/default.inc.php:120
+#: lib/contents/connection-test.inc.php:21
+msgid "نام کتابخانه"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:21
+msgid "مثلاً کتابخانه مرکزی"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:22
+msgid "شناسه گره (Node ID)"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:22
+msgid "مثلاً node01"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:23
+msgid "رمز اتصال"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:23
+msgid "رمز تعریف‌شده برای این گره در تنظیمات UCS"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:24
+msgid "نشانی کتابخانه / سامانه"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:26
+msgid ""
+"شناسه و رمز باید دقیقاً با یک گره تعریف‌شده در تنظیمات سرور مطابقت داشته باشند."
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:31
+msgid "اطلاعات کتاب‌ها"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:31
+msgid "برای هر کتاب یک کادر جداگانه اضافه کنید."
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:32
+msgid "افزودن کتاب"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:38
+msgid "ارسال اطلاعات به سرور"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:39
+msgid "ارسال، رکوردها را در پایگاه داده همین UCS ثبت می‌کند."
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:47
+msgid "حذف این کتاب"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:47
+msgid "حذف کتاب"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:49
+msgid "عنوان کتاب *"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:49
+msgid "عنوان کامل کتاب"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:50
+msgid "نویسنده"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:50
+msgid "نام نویسنده؛ چند نام با ; جدا شوند"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:51
+msgid "موضوع"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:51
+msgid "موضوع؛ چند موضوع با ; جدا شوند"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:52
+msgid "شابک / ISSN"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:53
+msgid "ناشر"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:54
+msgid "سال انتشار"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:55
+msgid "محل نشر"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:56
+msgid "زبان"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:57
+msgid "کد زبان"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:58
+msgid "نوع مدرک"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:59
+msgid "کد نوع مدرک"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:60
+msgid "ویرایش"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:61
+msgid "شماره رده‌بندی"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:62
+msgid "شماره بازیابی"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:63
+msgid "مشخصات ظاهری"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:63
+msgid "مثلاً ۲۵۰ ص."
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:64
+msgid "یادداشت"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:81
+msgid "کتاب "
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:138
+msgid "اطلاعات ناقص است"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:138
+msgid "عنوان همه کتاب‌ها باید تکمیل شود."
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:176
+msgid "در حال ارسال…"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:188
+msgid "پاسخ سرور قابل خواندن نیست: "
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:195
+msgid "ارسال موفق"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:195
+msgid "ارسال ناموفق"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:196
+msgid "وضعیت سرور: "
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:199
+msgid "خطا در ارتباط با سرور"
+msgstr ""
+
+#: lib/contents/connection-test.inc.php:199
+msgid "درخواست ارسال نشد."
+msgstr ""
+
+#: lib/contents/default.inc.php:52
+msgid "The catalog search service is temporarily unavailable."
+msgstr ""
+
+#: lib/contents/default.inc.php:99
 msgid "Found  <strong>{biblio_list->num_rows}</strong> from your keywords"
 msgstr ""
 
-#: lib/contents/default.inc.php:153
-msgid "You currently on page <strong>{page}</strong> of <strong>{total_pages}</strong> page(s)"
+#: lib/contents/default.inc.php:126
+msgid "The catalog search could not be completed. Please try again later."
 msgstr ""
 
-#: lib/contents/common.inc.php:34
-msgid "All Collections"
-msgstr "كل المجموعة"
-
-#: lib/contents/member.inc.php:28
-msgid "Welcome to Member's Area where you can view your current loan information and view your membership status."
+#: lib/contents/default.inc.php:128
+msgid "The catalog search could not be completed."
 msgstr ""
 
-#: lib/contents/member.inc.php:54
-msgid "Please fill your Username and Password to Login!"
-msgstr "أدخل اسم المستخدم وكلمةالسر!"
+#: lib/contents/default.inc.php:132
+msgid "No results found. Please try a different search."
+msgstr ""
 
-#: lib/contents/member.inc.php:69
-msgid "Login FAILED! Wrong username or password!"
-msgstr "فشل فى الدخول! اسم المسثخدم وكلمةالسر غيرصحيحين!"
+#: lib/contents/default.inc.php:143
+msgid ""
+"You currently on page <strong>{page}</strong> of <strong>{total_pages}</strong> "
+"page(s)"
+msgstr ""
 
-#: lib/contents/member.inc.php:79
-msgid "Library Member Login"
-msgstr "اسم المستخدم للأعضاءالمكتبة"
+#: lib/contents/default.inc.php:152
+msgid "View Result in XML Format"
+msgstr ""
 
-#: lib/contents/member.inc.php:80
-msgid "Please insert your member ID and password given by library system administrator. If you are library's member and don't have a password yet, please contact library staff."
-msgstr "رجاءادخل تعريف الأعضاء وكلمةالسر يعطى من نظام إدارة بيانات للمكتبة. فإذاكنث اعضاءالمكتبة ولم تنال كلمةالسر, رجاء الإصال أمين المكتبة."
+#: lib/contents/default.inc.php:152
+msgid "XML Result"
+msgstr ""
 
-#: lib/contents/member.inc.php:84
+#: lib/contents/login.inc.php:55
+msgid "Please supply valid username and password"
+msgstr ""
+
+#: lib/contents/login.inc.php:96
+msgid "Welcome to Library Automation, "
+msgstr ""
+
+#: lib/contents/login.inc.php:107
+msgid "Wrong Username or Password. ACCESS DENIED"
+msgstr ""
+
+#: lib/contents/login.inc.php:118
+msgid ""
+"Your browser does not support Javascript or Javascript is disabled. Application "
+"won't run without Javascript!"
+msgstr ""
+
+#: lib/contents/login.inc.php:147
+msgid "Username"
+msgstr ""
+
+#: lib/contents/login.inc.php:149
 msgid "Password"
-msgstr "كلمة السر"
-
-#: lib/contents/member.inc.php:86
-msgid "Login"
-msgstr "تسجيل دخول"
-
-#: lib/contents/member.inc.php:103
-msgid "Current Password"
-msgstr "قائمة كلمة السر"
-
-#: lib/contents/member.inc.php:111
-msgid "Confirm Password"
-msgstr "تأكيد كلمة السر"
-
-#: lib/contents/member.inc.php:115
-#: lib/contents/member.inc.php:281
-msgid "Change Password"
-msgstr "تغيير كلمة السر"
-
-#: lib/contents/member.inc.php:174
-msgid "Your Membership Already EXPIRED! Please extend your membership."
-msgstr "إنهت ا لعضوية!"
-
-#: lib/contents/member.inc.php:177
-msgid "Membership currently in pending state, no loan transaction can be made yet."
 msgstr ""
 
-#: lib/contents/member.inc.php:210
-msgid "OVERDUED"
-msgstr "التأخير"
-
-#: lib/contents/member.inc.php:255
-msgid "item(s) currently on loan"
-msgstr "العناصرعلى الإعارةحالياً"
-
-#: lib/contents/member.inc.php:263
-msgid "Your password have been changed successfully."
-msgstr "تم تغييركلمةالسر"
-
-#: lib/contents/member.inc.php:266
-msgid "Current password entered WRONG! Please insert the right password!"
-msgstr "ادخال كلمةالسرغيرصحيحين!رجاءادخال كلمةالصحيحة"
-
-#: lib/contents/member.inc.php:268
-msgid "Password confirmation FAILED! Make sure to check undercase or uppercase letters!"
+#: lib/contents/login.inc.php:171
+msgid "Logon"
 msgstr ""
 
-#: lib/contents/member.inc.php:270
-msgid "Password update FAILED! ERROR ON DATABASE!"
+#: lib/contents/login.inc.php:172 themes/classic/index_template.inc.php:24
+#: themes/default/index_template.inc.php:41
+#: themes/default/login_template.inc.php:39
+#: themes/lightweight/index_template.inc.php:20
+#: themes/litevo-rtl/index_template.inc.php:18
+#: themes/litevo-rtl/index_template.inc.php:31
+#: themes/litevo/index_template.inc.php:18 themes/litevo/index_template.inc.php:31
+msgid "Home"
 msgstr ""
 
-#: lib/contents/member.inc.php:277
-msgid "Member Detail"
+#: lib/contents/show_detail.inc.php:58
+msgid "The book details could not be loaded. Please try again later."
 msgstr ""
 
-#: lib/contents/member.inc.php:279
-msgid "Your Current Loan"
-msgstr "اﻹعارةاحاالحالي"
-
-#: lib/contents/item_list.php:48
-msgid "There is no item/copy for this title yet"
-msgstr "ﻻ تجد عنصر لهذاالعنوان"
-
-#: lib/contents/item_list.php:65
-msgid "Currently On Loan (Due on"
+#: lib/contents/show_detail.inc.php:61
+msgid "The requested book could not be found."
 msgstr ""
 
-#: lib/contents/item_list.php:67
-msgid "Unavailable"
-msgstr "غير متاح"
+#: lib/detail.inc.php:181
+msgid "Click to view others documents with this author"
+msgstr ""
 
-#: lib/contents/attachment_list.php:48
-msgid "No Attachment"
-msgstr "المرفق غير متاح"
+#: lib/detail.inc.php:195
+msgid "Click to view others documents with this subject"
+msgstr ""
 
+#: lib/detail.inc.php:240
+msgid "View node catalog data"
+msgstr ""
+
+#: lib/lang/localisation.php:70
+msgid "Arabic"
+msgstr ""
+
+#: lib/lang/localisation.php:71
+msgid "German"
+msgstr ""
+
+#: lib/lang/localisation.php:72
+msgid "English"
+msgstr ""
+
+#: lib/lang/localisation.php:73
+msgid "Espanol"
+msgstr ""
+
+#: lib/lang/localisation.php:74
+msgid "Indonesian"
+msgstr ""
+
+#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:89
+msgid "DELETE"
+msgstr ""
+
+#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:90
+msgid "EDIT"
+msgstr ""
+
+#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:105
+msgid "Are You Sure Want to DELETE Selected Data?"
+msgstr ""
+
+#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:109
+msgid "Delete Selected Data"
+msgstr ""
+
+#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:137
+msgid "ascendingly"
+msgstr ""
+
+#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:146
+msgid "descendingly"
+msgstr ""
+
+#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:215
+msgid "Order list by"
+msgstr ""
+
+#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:372
+msgid "Check All"
+msgstr ""
+
+#: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:373
+msgid "Uncheck All"
+msgstr ""
+
+#: simbio2/simbio_GUI/form_maker/simbio_form_element.inc.php:267
+msgid "Date"
+msgstr ""
+
+#: simbio2/simbio_GUI/form_maker/simbio_form_table.inc.php:105
+#: simbio2/simbio_GUI/form_maker/simbio_form_table_AJAX.inc.php:98
+msgid "Delete Record"
+msgstr ""
+
+#: simbio2/simbio_GUI/form_maker/simbio_form_table.inc.php:106
+#: simbio2/simbio_GUI/form_maker/simbio_form_table_AJAX.inc.php:99
+msgid "Cancel"
+msgstr ""
+
+#: simbio2/simbio_GUI/paging/simbio_paging.inc.php:119
+msgid "First Page"
+msgstr ""
+
+#: simbio2/simbio_GUI/paging/simbio_paging.inc.php:121
+msgid "Previous"
+msgstr ""
+
+#: simbio2/simbio_GUI/paging/simbio_paging.inc.php:139
+msgid "Next"
+msgstr ""
+
+#: simbio2/simbio_GUI/paging/simbio_paging.inc.php:146
+msgid "Last Page"
+msgstr ""
+
+#: simbio2/simbio_GUI/table/simbio_table.inc.php:223
+msgid "No Data"
+msgstr ""
+
+#: themes/classic/custom_frontpage_record.inc.php:12
+#: themes/classic/detail_template.php:12
+#: themes/default/custom_frontpage_record.inc.php:12
+#: themes/default/detail_template.php:9 themes/lightweight/detail_template.php:12
+#: themes/litevo-rtl/detail_template.php:23 themes/litevo/detail_template.php:23
+msgid "Collection Location"
+msgstr ""
+
+#: themes/classic/detail_template.php:81 themes/default/detail_template.php:78
+#: themes/litevo-rtl/detail_template.php:10 themes/litevo/detail_template.php:10
+msgid "Back To Previous"
+msgstr ""
+
+#: themes/classic/index_template.inc.php:25
+msgid "Union Catalog Information"
+msgstr ""
+
+#: themes/classic/index_template.inc.php:26
+msgid "Help"
+msgstr ""
+
+#: themes/classic/index_template.inc.php:38
+msgid "Select Language"
+msgstr ""
+
+#: themes/classic/index_template.inc.php:47
+msgid "Advanced Search"
+msgstr ""
+
+#: themes/classic/index_template.inc.php:72
+msgid "License"
+msgstr ""
+
+#: themes/classic/index_template.inc.php:74
+msgid "This Software is Released Under"
+msgstr ""
+
+#: themes/classic/index_template.inc.php:74
+msgid "GNU GPL License"
+msgstr ""
+
+#: themes/classic/index_template.inc.php:88
+msgid "Quick Search"
+msgstr ""
+
+#: themes/default/index_template.inc.php:42
+msgid "UCS Information"
+msgstr ""
+
+#: themes/default/index_template.inc.php:54
+#: themes/default/index_template.inc.php:75
+#: themes/litevo-rtl/index_template.inc.php:34
+#: themes/litevo-rtl/index_template.inc.php:84
+#: themes/litevo-rtl/index_template.inc.php:118
+#: themes/litevo/index_template.inc.php:34 themes/litevo/index_template.inc.php:84
+#: themes/litevo/index_template.inc.php:118
+msgid "Advanced search"
+msgstr ""
+
+#: themes/default/login_template.inc.php:42
+#: themes/litevo-rtl/login_template.inc.php:11
+#: themes/litevo/login_template.inc.php:11
+msgid "Administrator Login"
+msgstr ""
+
+#: themes/lightweight/detail_template.php:81
+msgid "Press &quot;Back&quot; Button on your browser to back to previous result"
+msgstr ""
+
+#: themes/lightweight/index_template.inc.php:21
+msgid "Library Information"
+msgstr ""
+
+#: themes/lightweight/index_template.inc.php:22
+msgid "Help on Search"
+msgstr ""
+
+#: themes/lightweight/index_template.inc.php:23
+msgid "Full Site"
+msgstr ""
+
+#: themes/lightweight/index_template.inc.php:45
+msgid "Change Language"
+msgstr ""
+
+#: themes/litevo-rtl/detail_template.php:6 themes/litevo/detail_template.php:6
+msgid "Book cover and actions"
+msgstr ""
+
+#: themes/litevo-rtl/detail_template.php:8 themes/litevo/detail_template.php:8
+msgid "Record actions"
+msgstr ""
+
+#: themes/litevo-rtl/detail_template.php:13 themes/litevo/detail_template.php:13
+msgid "XML Detail"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:13
+#: themes/litevo/index_template.inc.php:13
+msgid "Skip to main content"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:16
+#: themes/litevo/index_template.inc.php:16
+msgid "Main navigation"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:20
+#: themes/litevo/index_template.inc.php:20
+msgid "Smart Library Workspace"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:22
+#: themes/litevo/index_template.inc.php:22
+msgid "Collapse sidebar"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:25
+#: themes/litevo-rtl/index_template.inc.php:26
+#: themes/litevo/index_template.inc.php:25 themes/litevo/index_template.inc.php:26
+msgid "New search"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:29
+#: themes/litevo/index_template.inc.php:29
+msgid "Library menu"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:30
+#: themes/litevo/index_template.inc.php:30
+msgid "Library"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:32
+#: themes/litevo/index_template.inc.php:32
+msgid "About the library"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:33
+#: themes/litevo/index_template.inc.php:33
+msgid "Search help"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:35
+#: themes/litevo/index_template.inc.php:35
+msgid "My list"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:36
+#: themes/litevo/index_template.inc.php:36
+msgid "Reading recommendations"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:40
+#: themes/litevo/index_template.inc.php:40
+msgid "Recent searches"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:40
+#: themes/litevo/index_template.inc.php:40
+msgid "Clear history"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:41
+#: themes/litevo-rtl/index_template.inc.php:210
+#: themes/litevo/index_template.inc.php:41
+#: themes/litevo/index_template.inc.php:210
+msgid "Your searches will appear here."
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:45
+#: themes/litevo/index_template.inc.php:45
+msgid "Sign in to save books and create a personal list."
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:46
+#: themes/litevo/index_template.inc.php:46
+msgid "User sign in"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:46
+#: themes/litevo/index_template.inc.php:46
+msgid "Sign in"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:47
+#: themes/litevo/index_template.inc.php:47
+msgid "User registration"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:47
+#: themes/litevo/index_template.inc.php:47
+msgid "Register"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:47
+#: themes/litevo/index_template.inc.php:47
+msgid "Create an account"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:48
+#: themes/litevo/index_template.inc.php:48
+msgid "Preview version"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:55
+#: themes/litevo/index_template.inc.php:55
+msgid "Open menu"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:60
+#: themes/litevo/index_template.inc.php:60
+msgid "XML export"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:63
+#: themes/litevo/index_template.inc.php:63
+msgid "XML details"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:65
+#: themes/litevo/index_template.inc.php:65
+msgid "Share"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:66
+#: themes/litevo/index_template.inc.php:66
+msgid "Print page"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:66
+#: themes/litevo/index_template.inc.php:66
+msgid "Print"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:67
+#: themes/litevo/index_template.inc.php:67
+msgid "Change color theme"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:67
+#: themes/litevo/index_template.inc.php:67
+msgid "Toggle light/dark mode"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:76
+#: themes/litevo/index_template.inc.php:76
+msgid "Welcome to the library"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:77
+#: themes/litevo/index_template.inc.php:77
+msgid "What are you looking for today?"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:78
+#: themes/litevo/index_template.inc.php:78
+msgid "Search library resources and find the book you are looking for."
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:81
+#: themes/litevo/index_template.inc.php:81
+msgid "Book title, author, subject, or keyword..."
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:81
+#: themes/litevo/index_template.inc.php:81
+msgid "Search query"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:85
+#: themes/litevo/index_template.inc.php:85
+msgid "Suggestions:"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:85
+#: themes/litevo/index_template.inc.php:85
+msgid "Persian literature"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:85
+#: themes/litevo/index_template.inc.php:85
+msgid "Artificial intelligence"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:85
+#: themes/litevo/index_template.inc.php:85
+msgid "Iranian history"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:104
+#: themes/litevo/index_template.inc.php:104
+msgid "Library content"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:116
+#: themes/litevo-rtl/index_template.inc.php:118
+#: themes/litevo/index_template.inc.php:116
+#: themes/litevo/index_template.inc.php:118
+msgid "Close"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:118
+#: themes/litevo/index_template.inc.php:118
+msgid "Refine your search"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:120
+#: themes/litevo/index_template.inc.php:120
+msgid "Book title"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:123
+#: themes/litevo/index_template.inc.php:123
+msgid "ISBN / ISSN"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:124
+#: themes/litevo/index_template.inc.php:124
+msgid "Document type"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:125
+#: themes/litevo/index_template.inc.php:125
+msgid "Holding location"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:126
+#: themes/litevo/index_template.inc.php:126
+msgid "Search resources"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:191
+#: themes/litevo/index_template.inc.php:191
+msgid "The “"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:191
+#: themes/litevo/index_template.inc.php:191
+msgid "” feature will be available in a future version."
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:195
+#: themes/litevo/index_template.inc.php:195
+msgid "View this page in the library catalog"
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:197
+#: themes/litevo/index_template.inc.php:197
+msgid "Page link copied."
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:197
+#: themes/litevo/index_template.inc.php:197
+msgid "Automatic copying is unavailable."
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:198
+#: themes/litevo/index_template.inc.php:198
+msgid "Page link: "
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:230
+#: themes/litevo/index_template.inc.php:230
+msgid "Search history cleared."
+msgstr ""
+
+#: themes/litevo-rtl/index_template.inc.php:244
+#: themes/litevo/index_template.inc.php:244
+msgid "Close message"
+msgstr ""
+
+#: themes/litevo-rtl/login_template.inc.php:10
+#: themes/litevo/login_template.inc.php:10
+msgid "Toggle color theme"
+msgstr ""
+
+#: ucsysconfig.inc.php:262
+msgid "Personal Name"
+msgstr ""
+
+#: ucsysconfig.inc.php:263
+msgid "Organizational Body"
+msgstr ""
+
+#: ucsysconfig.inc.php:264
+msgid "Conference"
+msgstr ""
+
+#: ucsysconfig.inc.php:267
+msgid "Topic"
+msgstr ""
+
+#: ucsysconfig.inc.php:268
+msgid "Geographic"
+msgstr ""
+
+#: ucsysconfig.inc.php:269
+msgid "Name"
+msgstr ""
+
+#: ucsysconfig.inc.php:270
+msgid "Temporal"
+msgstr ""
+
+#: ucsysconfig.inc.php:271
+msgid "Genre"
+msgstr ""
+
+#: ucsysconfig.inc.php:272
+msgid "Occupation"
+msgstr ""
+
+#: ucsysconfig.inc.php:275
+msgid "Primary Author"
+msgstr ""
+
+#: ucsysconfig.inc.php:276
+msgid "Additional Author"
+msgstr ""
+
+#: ucsysconfig.inc.php:277
+msgid "Editor"
+msgstr ""
+
+#: ucsysconfig.inc.php:278
+msgid "Translator"
+msgstr ""
+
+#: ucsysconfig.inc.php:279
+msgid "Director"
+msgstr ""
+
+#: ucsysconfig.inc.php:280
+msgid "Producer"
+msgstr ""
+
+#: ucsysconfig.inc.php:281
+msgid "Composer"
+msgstr ""
+
+#: ucsysconfig.inc.php:282
+msgid "Illustrator"
+msgstr ""
+
+#: ucsysconfig.inc.php:283
+msgid "Creator"
+msgstr ""
+
+#: ucsysconfig.inc.php:284
+msgid "Contributor"
+msgstr ""

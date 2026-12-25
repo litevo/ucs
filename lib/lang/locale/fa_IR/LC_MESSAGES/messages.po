@@ -43,23 +43,23 @@ msgstr ""
 
 #: admin/default/submenu.php:21
 msgid "Panel"
-msgstr ""
+msgstr "پنل"
 
 #: admin/default/submenu.php:22
 msgid "Change User Profiles"
-msgstr ""
+msgstr "تغییر نمایه‌های کاربران"
 
 #: admin/default/submenu.php:22
 msgid "Change Current User Profiles and Password"
-msgstr ""
+msgstr "تغییر نمایه و گذرواژه کاربر جاری"
 
 #: admin/default/submenu.php:24
 msgid "Bibliography List"
-msgstr ""
+msgstr "فهرست کتاب‌شناختی"
 
 #: admin/default/submenu.php:24
 msgid "View existing Union Server Catalog data"
-msgstr ""
+msgstr "مشاهده داده‌های موجود فهرست مشترک"
 
 #: admin/index.php:62
 msgid ""
@@ -85,27 +85,27 @@ msgstr ""
 
 #: admin/modules/bibliography/export.php:153
 msgid "Export Tool"
-msgstr ""
+msgstr "ابزار خروجی"
 
 #: admin/modules/bibliography/export.php:156
 msgid "Export bibliographics data to CSV file"
-msgstr ""
+msgstr "خروجی گرفتن از اطلاعات کتاب‌شناختی در فایل CSV"
 
 #: admin/modules/bibliography/export.php:164
 msgid "Export Now"
-msgstr ""
+msgstr "اکنون خروجی بگیر"
 
 #: admin/modules/bibliography/export.php:173
 msgid "Field Separator"
-msgstr ""
+msgstr "جداکننده فیلد"
 
 #: admin/modules/bibliography/export.php:175
 msgid "Field Enclosed With"
-msgstr ""
+msgstr "محصورکننده فیلد"
 
 #: admin/modules/bibliography/export.php:179
 msgid "Record Separator"
-msgstr ""
+msgstr "جداکننده رکورد"
 
 #: admin/modules/bibliography/export.php:181
 msgid "Number of Records To Export (0 for all records)"
@@ -113,7 +113,7 @@ msgstr ""
 
 #: admin/modules/bibliography/export.php:183
 msgid "Start From Record"
-msgstr ""
+msgstr "شروع از رکورد"
 
 #: admin/modules/bibliography/iframe_author.php:47
 msgid "Are you sure to remove selected author?"
@@ -160,11 +160,11 @@ msgstr ""
 
 #: admin/modules/bibliography/iframe_topic.php:100
 msgid "Delete"
-msgstr ""
+msgstr "حذف"
 
 #: admin/modules/bibliography/iframe_topic.php:124
 msgid "Remove"
-msgstr ""
+msgstr "برداشتن"
 
 #: admin/modules/bibliography/index.php:54
 msgid "Title can not be empty"
@@ -194,7 +194,7 @@ msgstr ""
 #: admin/modules/system/content.php:119 admin/modules/system/module.php:124
 #: admin/modules/system/user_group.php:147
 msgid "All Data Successfully Deleted"
-msgstr ""
+msgstr "همه داده‌ها با موفقیت حذف شدند"
 
 #: admin/modules/bibliography/index.php:188
 #: admin/modules/master_file/author.php:111
@@ -214,16 +214,16 @@ msgstr ""
 #: admin/modules/bibliography/submenu.php:23
 #: admin/modules/master_file/place.php:121
 msgid "Bibliographic"
-msgstr ""
+msgstr "کتاب‌شناختی"
 
 #: admin/modules/bibliography/index.php:204
 #: admin/modules/bibliography/submenu.php:24
 msgid "Bibliographic List"
-msgstr ""
+msgstr "فهرست کتاب‌شناختی"
 
 #: admin/modules/bibliography/index.php:205
 msgid "Add New Bibliography"
-msgstr ""
+msgstr "افزودن رکورد کتاب‌شناختی"
 
 #: admin/modules/bibliography/index.php:207
 #: admin/modules/bibliography/index.php:210
@@ -255,23 +255,23 @@ msgstr ""
 #: themes/litevo-rtl/index_template.inc.php:82
 #: themes/litevo/index_template.inc.php:82
 msgid "Search"
-msgstr ""
+msgstr "جستجو"
 
 #: admin/modules/bibliography/index.php:209
 msgid "All Fields"
-msgstr ""
+msgstr "همه فیلدها"
 
 #: admin/modules/bibliography/index.php:209
 msgid "Title/Series Title"
-msgstr ""
+msgstr "عنوان/عنوان مجموعه"
 
 #: admin/modules/bibliography/index.php:209
 msgid "Topics"
-msgstr ""
+msgstr "موضوعات"
 
 #: admin/modules/bibliography/index.php:209
 msgid "Authors"
-msgstr ""
+msgstr "نویسندگان"
 
 #: admin/modules/bibliography/index.php:209
 #: admin/modules/bibliography/index.php:287
@@ -285,7 +285,7 @@ msgstr ""
 #: themes/lightweight/detail_template.php:24
 #: themes/litevo-rtl/detail_template.php:26 themes/litevo/detail_template.php:26
 msgid "ISBN/ISSN"
-msgstr ""
+msgstr "شابک/شاپا"
 
 #: admin/modules/bibliography/index.php:209
 #: admin/modules/bibliography/index.php:296
@@ -295,7 +295,7 @@ msgstr ""
 #: themes/default/detail_template.php:49 themes/lightweight/detail_template.php:52
 #: themes/litevo-rtl/detail_template.php:33 themes/litevo/detail_template.php:33
 msgid "Publisher"
-msgstr ""
+msgstr "ناشر"
 
 #: admin/modules/bibliography/index.php:234
 #: admin/modules/master_file/author.php:151
@@ -308,7 +308,7 @@ msgstr ""
 #: admin/modules/system/content.php:162 admin/modules/system/module.php:164
 #: admin/modules/system/user_group.php:187
 msgid "Save"
-msgstr ""
+msgstr "ذخیره"
 
 #: admin/modules/bibliography/index.php:251
 #: admin/modules/master_file/author.php:166
@@ -321,7 +321,7 @@ msgstr ""
 #: admin/modules/system/content.php:178 admin/modules/system/module.php:179
 #: admin/modules/system/user_group.php:202
 msgid "Update"
-msgstr ""
+msgstr "به‌روزرسانی"
 
 #: admin/modules/bibliography/index.php:258
 #: admin/modules/bibliography/index.php:401
@@ -333,7 +333,7 @@ msgstr ""
 #: themes/litevo-rtl/index_template.inc.php:120
 #: themes/litevo/index_template.inc.php:120
 msgid "Title"
-msgstr ""
+msgstr "عنوان"
 
 #: admin/modules/bibliography/index.php:260
 #: themes/classic/custom_frontpage_record.inc.php:7
@@ -344,7 +344,7 @@ msgstr ""
 #: themes/lightweight/detail_template.php:16
 #: themes/litevo-rtl/detail_template.php:24 themes/litevo/detail_template.php:24
 msgid "Edition"
-msgstr ""
+msgstr "ویرایش"
 
 #: admin/modules/bibliography/index.php:262 themes/classic/detail_template.php:72
 #: themes/default/detail_template.php:69 themes/lightweight/detail_template.php:72
@@ -354,11 +354,11 @@ msgstr ""
 
 #: admin/modules/bibliography/index.php:264
 msgid "Authors/Roles"
-msgstr ""
+msgstr "نویسندگان/نقش‌ها"
 
 #: admin/modules/bibliography/index.php:264
 msgid "Add Author(s)"
-msgstr ""
+msgstr "افزودن نویسنده(ها)"
 
 #: admin/modules/bibliography/index.php:266 lib/biblio_list_model.inc.php:221
 #: themes/classic/detail_template.php:29 themes/classic/index_template.inc.php:51
@@ -366,7 +366,7 @@ msgstr ""
 #: themes/lightweight/detail_template.php:29
 #: themes/litevo-rtl/detail_template.php:27 themes/litevo/detail_template.php:27
 msgid "Author(s)"
-msgstr ""
+msgstr "نویسنده(ها)"
 
 #: admin/modules/bibliography/index.php:274
 #: admin/modules/master_file/submenu.php:24 themes/classic/detail_template.php:44
@@ -375,11 +375,11 @@ msgstr ""
 #: themes/lightweight/detail_template.php:44
 #: themes/litevo-rtl/detail_template.php:31 themes/litevo/detail_template.php:31
 msgid "GMD"
-msgstr ""
+msgstr "نوع عمومی مدرک"
 
 #: admin/modules/bibliography/index.php:278
 msgid "Not Applicable"
-msgstr ""
+msgstr "قابل اعمال نیست"
 
 #: admin/modules/bibliography/index.php:284
 msgid "Use this for Serial publication"
@@ -392,26 +392,26 @@ msgstr ""
 #: admin/modules/master_file/frequency.php:210
 #: admin/modules/master_file/submenu.php:30
 msgid "Frequency"
-msgstr ""
+msgstr "تناوب"
 
 #: admin/modules/bibliography/index.php:289 themes/classic/detail_template.php:37
 #: themes/default/detail_template.php:34 themes/lightweight/detail_template.php:37
 #: themes/litevo-rtl/detail_template.php:29 themes/litevo/detail_template.php:29
 msgid "Classification"
-msgstr ""
+msgstr "رده‌بندی"
 
 #: admin/modules/bibliography/index.php:303 themes/classic/detail_template.php:56
 #: themes/default/detail_template.php:53 themes/lightweight/detail_template.php:56
 #: themes/litevo-rtl/detail_template.php:34 themes/litevo/detail_template.php:34
 msgid "Publishing Year"
-msgstr ""
+msgstr "سال انتشار"
 
 #: admin/modules/bibliography/index.php:311
 #: admin/modules/bibliography/index.php:315 themes/classic/detail_template.php:60
 #: themes/default/detail_template.php:57 themes/lightweight/detail_template.php:60
 #: themes/litevo-rtl/detail_template.php:35 themes/litevo/detail_template.php:35
 msgid "Publishing Place"
-msgstr ""
+msgstr "محل انتشار"
 
 #: admin/modules/bibliography/index.php:317
 #: themes/classic/custom_frontpage_record.inc.php:9
@@ -422,7 +422,7 @@ msgstr ""
 #: themes/lightweight/detail_template.php:64
 #: themes/litevo-rtl/detail_template.php:36 themes/litevo/detail_template.php:36
 msgid "Collation"
-msgstr ""
+msgstr "مشخصات ظاهری"
 
 #: admin/modules/bibliography/index.php:319
 #: themes/classic/custom_frontpage_record.inc.php:10
@@ -433,7 +433,7 @@ msgstr ""
 #: themes/lightweight/detail_template.php:41
 #: themes/litevo-rtl/detail_template.php:30 themes/litevo/detail_template.php:30
 msgid "Series Title"
-msgstr ""
+msgstr "عنوان مجموعه"
 
 #: admin/modules/bibliography/index.php:321
 #: themes/classic/custom_frontpage_record.inc.php:11
@@ -444,15 +444,15 @@ msgstr ""
 #: themes/lightweight/detail_template.php:20
 #: themes/litevo-rtl/detail_template.php:25 themes/litevo/detail_template.php:25
 msgid "Call Number"
-msgstr ""
+msgstr "شماره بازیابی"
 
 #: admin/modules/bibliography/index.php:323
 msgid "Subjects/Topics"
-msgstr ""
+msgstr "موضوعات"
 
 #: admin/modules/bibliography/index.php:323
 msgid "Add Subject(s)"
-msgstr ""
+msgstr "افزودن موضوع(ها)"
 
 #: admin/modules/bibliography/index.php:325 themes/classic/detail_template.php:33
 #: themes/classic/index_template.inc.php:53 themes/default/detail_template.php:30
@@ -460,7 +460,7 @@ msgstr ""
 #: themes/lightweight/detail_template.php:33
 #: themes/litevo-rtl/detail_template.php:28 themes/litevo/detail_template.php:28
 msgid "Subject(s)"
-msgstr ""
+msgstr "موضوع(ها)"
 
 #: admin/modules/bibliography/index.php:333
 #: admin/modules/master_file/doc_language.php:174
@@ -475,31 +475,31 @@ msgstr ""
 #: themes/litevo-rtl/index_template.inc.php:109
 #: themes/litevo/detail_template.php:32 themes/litevo/index_template.inc.php:109
 msgid "Language"
-msgstr ""
+msgstr "زبان"
 
 #: admin/modules/bibliography/index.php:335 themes/classic/detail_template.php:68
 #: themes/default/detail_template.php:65 themes/lightweight/detail_template.php:68
 #: themes/litevo-rtl/detail_template.php:37 themes/litevo/detail_template.php:37
 msgid "Abstract/Notes"
-msgstr ""
+msgstr "چکیده/یادداشت‌ها"
 
 #: admin/modules/bibliography/index.php:340
 #: admin/modules/bibliography/index.php:345 themes/classic/detail_template.php:76
 #: themes/default/detail_template.php:73 themes/lightweight/detail_template.php:76
 msgid "Image"
-msgstr ""
+msgstr "تصویر"
 
 #: admin/modules/bibliography/index.php:348
 msgid "Show"
-msgstr ""
+msgstr "نمایش"
 
 #: admin/modules/bibliography/index.php:349
 msgid "Hide"
-msgstr ""
+msgstr "پنهان‌کردن"
 
 #: admin/modules/bibliography/index.php:350
 msgid "Hide in OPAC"
-msgstr ""
+msgstr "عدم نمایش در فهرست عمومی"
 
 #: admin/modules/bibliography/index.php:355
 msgid "You are going to edit biblio data"
@@ -508,12 +508,12 @@ msgstr ""
 #: admin/modules/bibliography/index.php:355 admin/modules/system/content.php:191
 #: admin/modules/system/content.php:218 admin/modules/system/content.php:222
 msgid "Last Updated"
-msgstr ""
+msgstr "آخرین به‌روزرسانی"
 
 #: admin/modules/bibliography/index.php:403
 #: admin/modules/bibliography/index.php:410 admin/modules/system/nodes_poll.php:94
 msgid "Node"
-msgstr ""
+msgstr "گره"
 
 #: admin/modules/bibliography/index.php:404
 #: admin/modules/bibliography/index.php:411
@@ -2008,7 +2008,7 @@ msgstr ""
 #: themes/litevo-rtl/index_template.inc.php:31
 #: themes/litevo/index_template.inc.php:18 themes/litevo/index_template.inc.php:31
 msgid "Home"
-msgstr ""
+msgstr "خانه"
 
 #: lib/contents/show_detail.inc.php:58
 msgid "The book details could not be loaded. Please try again later."
@@ -2052,11 +2052,11 @@ msgstr ""
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:89
 msgid "DELETE"
-msgstr ""
+msgstr "حذف"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:90
 msgid "EDIT"
-msgstr ""
+msgstr "ویرایش"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:105
 msgid "Are You Sure Want to DELETE Selected Data?"
@@ -2068,57 +2068,57 @@ msgstr ""
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:137
 msgid "ascendingly"
-msgstr ""
+msgstr "صعودی"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:146
 msgid "descendingly"
-msgstr ""
+msgstr "نزولی"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:215
 msgid "Order list by"
-msgstr ""
+msgstr "مرتب‌سازی فهرست بر اساس"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:372
 msgid "Check All"
-msgstr ""
+msgstr "انتخاب همه"
 
 #: simbio2/simbio_DB/datagrid/simbio_dbgrid.inc.php:373
 msgid "Uncheck All"
-msgstr ""
+msgstr "لغو انتخاب همه"
 
 #: simbio2/simbio_GUI/form_maker/simbio_form_element.inc.php:267
 msgid "Date"
-msgstr ""
+msgstr "تاریخ"
 
 #: simbio2/simbio_GUI/form_maker/simbio_form_table.inc.php:105
 #: simbio2/simbio_GUI/form_maker/simbio_form_table_AJAX.inc.php:98
 msgid "Delete Record"
-msgstr ""
+msgstr "حذف رکورد"
 
 #: simbio2/simbio_GUI/form_maker/simbio_form_table.inc.php:106
 #: simbio2/simbio_GUI/form_maker/simbio_form_table_AJAX.inc.php:99
 msgid "Cancel"
-msgstr ""
+msgstr "لغو"
 
 #: simbio2/simbio_GUI/paging/simbio_paging.inc.php:119
 msgid "First Page"
-msgstr ""
+msgstr "صفحه نخست"
 
 #: simbio2/simbio_GUI/paging/simbio_paging.inc.php:121
 msgid "Previous"
-msgstr ""
+msgstr "قبلی"
 
 #: simbio2/simbio_GUI/paging/simbio_paging.inc.php:139
 msgid "Next"
-msgstr ""
+msgstr "بعدی"
 
 #: simbio2/simbio_GUI/paging/simbio_paging.inc.php:146
 msgid "Last Page"
-msgstr ""
+msgstr "صفحه آخر"
 
 #: simbio2/simbio_GUI/table/simbio_table.inc.php:223
 msgid "No Data"
-msgstr ""
+msgstr "داده‌ای وجود ندارد"
 
 #: themes/classic/custom_frontpage_record.inc.php:12
 #: themes/classic/detail_template.php:12
@@ -2139,19 +2139,19 @@ msgstr ""
 
 #: themes/classic/index_template.inc.php:26
 msgid "Help"
-msgstr ""
+msgstr "راهنما"
 
 #: themes/classic/index_template.inc.php:38
 msgid "Select Language"
-msgstr ""
+msgstr "انتخاب زبان"
 
 #: themes/classic/index_template.inc.php:47
 msgid "Advanced Search"
-msgstr ""
+msgstr "جستجوی پیشرفته"
 
 #: themes/classic/index_template.inc.php:72
 msgid "License"
-msgstr ""
+msgstr "مجوز"
 
 #: themes/classic/index_template.inc.php:74
 msgid "This Software is Released Under"
@@ -2159,11 +2159,11 @@ msgstr ""
 
 #: themes/classic/index_template.inc.php:74
 msgid "GNU GPL License"
-msgstr ""
+msgstr "مجوز GNU GPL"
 
 #: themes/classic/index_template.inc.php:88
 msgid "Quick Search"
-msgstr ""
+msgstr "جستجوی سریع"
 
 #: themes/default/index_template.inc.php:42
 msgid "UCS Information"
@@ -2183,7 +2183,7 @@ msgstr ""
 #: themes/litevo-rtl/login_template.inc.php:11
 #: themes/litevo/login_template.inc.php:11
 msgid "Administrator Login"
-msgstr ""
+msgstr "ورود مدیر"
 
 #: themes/lightweight/detail_template.php:81
 msgid "Press &quot;Back&quot; Button on your browser to back to previous result"

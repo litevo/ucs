@@ -1936,16 +1936,16 @@ body.modal-open { overflow: hidden; }
 html[dir="rtl"] .atria-sidebar {
   right: 0;
   left: auto;
-  inset-inline-start: auto;
-  inset-inline-end: 0;
+  inset-inline-start: 0;
+  inset-inline-end: auto;
 }
 html[dir="rtl"] .atria-main {
-  margin-right: 0;
-  margin-left: var(--sidebar-width);
+  margin-right: var(--sidebar-width);
+  margin-left: 0;
 }
 html[dir="rtl"] .sidebar-collapsed .atria-main {
-  margin-right: 0;
-  margin-left: 76px;
+  margin-right: 76px;
+  margin-left: 0;
 }
 @media (max-width: 760px) {
   html[dir="rtl"] .atria-sidebar { transform: translateX(105%); }

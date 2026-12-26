@@ -72,7 +72,16 @@ class module extends simbio
                 $_formated_module_name = ucwords(str_replace('_', ' ', $_module['name']));
                 $_mod_dir = $_module['path'];
                 if (isset($_SESSION['priv'][$_module['path']]['r']) && $_SESSION['priv'][$_module['path']]['r'] && file_exists($this->modules_dir.$_mod_dir)) {
-                    $_menu .= '<li><a class="menu '.$_module['name'].( (isset($_GET['mod']) && $_GET['mod']==$_module['path'])?' menuCurrent':'' ).'" title="'.$_module['desc'].'" href="index.php?mod='.$_mod_dir.'"><span>'.__($_formated_module_name).'</span></a></li>';
+                    $_is_current = isset($_GET['mod']) && $_GET['mod'] == $_module['path'];
+                    $_menu .= '<li class="module-menu-item">'
+                        .'<a class="menu '.$_module['name'].($_is_current ? ' menuCurrent' : '').'" title="'.htmlspecialchars($_module['desc'], ENT_QUOTES, 'UTF-8').'" href="index.php?mod='.rawurlencode($_mod_dir).'"><span>'.__($_formated_module_name).'</span></a>';
+                    if ($_is_current) {
+                        $_submenu = $this->generateSubMenu($_mod_dir);
+                        if ($_submenu !== '') {
+                            $_menu .= '<ul class="module-submenu">'.$_submenu.'</ul>';
+                        }
+                    }
+                    $_menu .= '</li>';
                 }
             }
         }
@@ -102,14 +111,13 @@ class module extends simbio
         // iterate menu array
         foreach ($menu as $_list) {
             if ($_list[0] == 'Header') {
-                $_submenu .= '<div class="subMenuHeader">'.$_list[1].'</div>';
+                $_submenu .= '<li class="subMenuHeader" role="presentation">'.htmlspecialchars($_list[1], ENT_QUOTES, 'UTF-8').'</li>';
             } else {
-                $_submenu .= '<a class="subMenuItem" '
-                    .' href="'.$_list[1].'"'
-                    .' title="'.( isset($_list[2])?$_list[2]:$_list[0] ).'" href="#"><span>'.$_list[0].'</span></a>';
+                $_submenu .= '<li><a class="subMenuItem"'
+                    .' href="'.htmlspecialchars($_list[1], ENT_QUOTES, 'UTF-8').'"'
+                    .' title="'.htmlspecialchars(isset($_list[2]) ? $_list[2] : $_list[0], ENT_QUOTES, 'UTF-8').'"><span>'.htmlspecialchars($_list[0], ENT_QUOTES, 'UTF-8').'</span></a></li>';
             }
         }
-        $_submenu .= '&nbsp;';
         return $_submenu;
     }
 }

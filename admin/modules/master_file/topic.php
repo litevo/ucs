@@ -44,7 +44,7 @@ if (!$can_read) {
 
 /* RECORD OPERATION */
 if (isset($_POST['saveData']) AND $can_read AND $can_write) {
-    $topic = trim(strip_tags($_POST['topic']));
+    $topic = trim(strip_tags((string)($_POST['topic'] ?? '')));
     // check form validity
     if (empty($topic)) {
         utility::jsAlert(__('Subject can\'t be empty'));
@@ -52,7 +52,7 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
     } else {
         $data['topic'] = $dbs->escape_string($topic);
         $data['topic_type'] = trim($dbs->escape_string($_POST['subjectType']));
-        $data['auth_list'] = trim($dbs->escape_string(strip_tags($_POST['authList'])));
+        $data['auth_list'] = trim($dbs->escape_string(strip_tags((string)($_POST['authList'] ?? ''))));
         $data['input_date'] = date('Y-m-d');
         $data['last_update'] = date('Y-m-d');
 
@@ -63,7 +63,7 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
             // remove input date
             unset($data['input_date']);
             // filter update record ID
-            $updateRecordID = (integer)$_POST['updateRecordID'];
+            $updateRecordID = (int)$_POST['updateRecordID'];
             // update the data
             $update = $sql_op->update('mst_topic', $data, 'topic_id='.$updateRecordID);
             if ($update) {
@@ -94,11 +94,11 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
     $error_num = 0;
     if (!is_array($_POST['itemID'])) {
         // make an array
-        $_POST['itemID'] = array((integer)$_POST['itemID']);
+        $_POST['itemID'] = array((int)$_POST['itemID']);
     }
     // loop array
     foreach ($_POST['itemID'] as $itemID) {
-        $itemID = (integer)$itemID;
+        $itemID = (int)$itemID;
         if (!$sql_op->delete('mst_topic', 'topic_id='.$itemID)) {
             $error_num++;
         }
@@ -143,7 +143,7 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
         die('<div class="errorBox">'.__('You don\'t have enough privileges to access this area!').'</div>');
     }
     /* RECORD FORM */
-    $itemID = (integer)isset($_POST['itemID'])?$_POST['itemID']:0;
+    $itemID = (int)isset($_POST['itemID'])?$_POST['itemID']:0;
     $rec_q = $dbs->query('SELECT * FROM mst_topic WHERE topic_id='.$itemID);
     $rec_d = $rec_q->fetch_assoc();
 
@@ -209,7 +209,7 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
 
     // is there any search
     if (isset($_GET['keywords']) AND $_GET['keywords']) {
-        $keyword = $dbs->escape_string(trim($_GET['keywords']));
+        $keyword = $dbs->escape_string(trim((string)($_GET['keywords'] ?? '')));
         $words = explode(' ', $keyword);
         if (count($words) > 1) {
             $concat_sql = ' (';

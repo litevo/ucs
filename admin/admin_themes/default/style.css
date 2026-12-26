@@ -419,3 +419,166 @@ form table select, form table textarea) {
   .admin-content-wrap :where(input, select, textarea, button) { transition: none; }
 }
 
+
+
+/* ── Bibliography list: repair legacy search and datagrid layout ───────── */
+.admin-content-wrap #mainContent .menuBox {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 0 18px;
+  padding: 18px 20px;
+}
+.admin-content-wrap #mainContent .menuBoxInner {
+  min-width: 0;
+}
+.admin-content-wrap #mainContent .per_title {
+  margin: 0 0 12px;
+}
+.admin-content-wrap #mainContent .sub_section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+}
+.admin-content-wrap #mainContent .action_button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+.admin-content-wrap #mainContent .action_button a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 7px 11px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.admin-content-wrap #mainContent .action_button a:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.admin-content-wrap #mainContent form#search {
+  display: flex !important;
+  flex: 1 1 560px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  min-width: min(100%, 320px);
+  margin: 0;
+  direction: rtl;
+  color: var(--muted);
+  font-size: 11px;
+}
+.admin-content-wrap #mainContent form#search #keywords {
+  flex: 1 1 240px;
+  width: auto;
+  min-width: 160px;
+  max-width: none;
+}
+.admin-content-wrap #mainContent form#search select {
+  flex: 0 1 175px;
+  width: auto;
+  min-width: 140px;
+}
+.admin-content-wrap #mainContent form#search #doSearch {
+  flex: 0 0 auto;
+  min-width: 88px;
+  min-height: 36px;
+  padding-inline: 16px;
+}
+.admin-content-wrap #mainContent #dataList {
+  display: table !important;
+  width: 100% !important;
+  max-width: 100%;
+  table-layout: auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: visible !important;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+}
+.admin-content-wrap #mainContent #dataList thead th,
+.admin-content-wrap #mainContent #dataList tr.dataListHeader th {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2) !important;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.admin-content-wrap #mainContent #dataList tbody td,
+.admin-content-wrap #mainContent #dataList tr td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface) !important;
+  color: var(--text);
+  font-size: 12px;
+  vertical-align: middle;
+}
+.admin-content-wrap #mainContent #dataList tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--surface-2) 45%, var(--surface)) !important;
+}
+.admin-content-wrap #mainContent #dataList tbody tr:hover td {
+  background: color-mix(in srgb, var(--primary) 6%, var(--surface)) !important;
+}
+.admin-content-wrap #mainContent #dataList tbody tr:has(input[type="checkbox"]:checked) td {
+  background: color-mix(in srgb, var(--primary) 10%, var(--surface)) !important;
+}
+.admin-content-wrap #mainContent #dataList tr:last-child td {
+  border-bottom: 0;
+}
+.admin-content-wrap #mainContent #dataList td input[type="checkbox"] {
+  display: inline-block;
+  margin: 0;
+}
+.admin-content-wrap #mainContent #dataList td div[style*="float"] {
+  float: none !important;
+}
+.admin-content-wrap #mainContent #dataList td b {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--text);
+  font-weight: 650;
+}
+.admin-content-wrap #mainContent #dataList td i {
+  color: var(--muted);
+  font-size: 11px;
+}
+.admin-content-wrap #mainContent #dataList + br {
+  display: none;
+}
+.admin-content-wrap #mainContent .paging,
+.admin-content-wrap #mainContent .pagination,
+.admin-content-wrap #mainContent .dataListPaging {
+  margin-block: 12px;
+}
+@media (max-width: 760px) {
+  .admin-content-wrap #mainContent .menuBox { padding: 14px 12px; }
+  .admin-content-wrap #mainContent .sub_section { align-items: stretch; }
+  .admin-content-wrap #mainContent .action_button { width: 100%; }
+  .admin-content-wrap #mainContent form#search {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+  .admin-content-wrap #mainContent form#search #keywords {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+  .admin-content-wrap #mainContent form#search select {
+    flex: 1 1 150px;
+  }
+  .admin-content-wrap #mainContent #dataList {
+    min-width: 680px;
+  }
+}

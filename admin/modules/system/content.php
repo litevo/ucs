@@ -45,8 +45,8 @@ if (!$can_read) {
 
 /* RECORD OPERATION */
 if (isset($_POST['saveData'])) {
-    $contentTitle = trim(strip_tags($_POST['contentTitle']));
-    $contentPath = trim(strip_tags($_POST['contentPath']));
+    $contentTitle = trim(strip_tags((string)($_POST['contentTitle'] ?? '')));
+    $contentPath = trim(strip_tags((string)($_POST['contentPath'] ?? '')));
     // check form validity
     if (empty($contentTitle) OR empty($contentPath)) {
         utility::jsAlert(__('Title or Path can\'t be empty!'));
@@ -54,7 +54,7 @@ if (isset($_POST['saveData'])) {
     } else {
         $data['content_title'] = $dbs->escape_string(strip_tags(trim($contentTitle)));
         $data['content_path'] = strtolower($dbs->escape_string(strip_tags(trim($contentPath))));
-        $data['content_desc'] = $dbs->escape_string(trim($_POST['contentDesc']));
+        $data['content_desc'] = $dbs->escape_string(trim((string)($_POST['contentDesc'] ?? '')));
         $data['input_date'] = date('Y-m-d H:i:s');
         $data['last_update'] = date('Y-m-d H:i:s');
 
@@ -65,7 +65,7 @@ if (isset($_POST['saveData'])) {
             // remove input date
             unset($data['input_date']);
             // filter update record ID
-            $updateRecordID = (integer)$_POST['updateRecordID'];
+            $updateRecordID = (int)$_POST['updateRecordID'];
             // update the data
             $update = $sql_op->update('content', $data, 'content_id='.$updateRecordID);
             if ($update) {
@@ -98,11 +98,11 @@ if (isset($_POST['saveData'])) {
     $error_num = 0;
     if (!is_array($_POST['itemID'])) {
         // make an array
-        $_POST['itemID'] = array((integer)$_POST['itemID']);
+        $_POST['itemID'] = array((int)$_POST['itemID']);
     }
     // loop array
     foreach ($_POST['itemID'] as $itemID) {
-        $itemID = (integer)$itemID;
+        $itemID = (int)$itemID;
         // get content data
         $content_q = $dbs->query('SELECT content_title FROM content WHERE content_id='.$itemID);
         $content_d = $content_q->fetch_row();
@@ -153,7 +153,7 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
     }
     /* RECORD FORM */
     // try query
-    $itemID = (integer)isset($_POST['itemID'])?$_POST['itemID']:0;
+    $itemID = (int)isset($_POST['itemID'])?$_POST['itemID']:0;
     $rec_q = $dbs->query('SELECT * FROM content WHERE content_id='.$itemID);
     $rec_d = $rec_q->fetch_assoc();
 

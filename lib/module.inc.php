@@ -79,7 +79,7 @@ class module extends simbio
             foreach ($this->module_list as $_module) {
                 $_formated_module_name = ucwords(str_replace('_', ' ', $_module['name']));
                 $_mod_dir = $_module['path'];
-                $_module_key = trim(str_replace('\\\\', '/', $_mod_dir), '/');
+                $_module_key = trim(str_replace(chr(92), '/', $_mod_dir), '/');
                 // Module names stored in the database do not always match
                 // the gettext keys used by the submenu labels.
                 global $sysconf;

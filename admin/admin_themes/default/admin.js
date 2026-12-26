@@ -122,7 +122,8 @@
         var requestId = ++requestSequence;
 
         if (activeRequest) activeRequest.abort();
-        activeRequest = new AbortController();
+        var controller = new AbortController();
+        activeRequest = controller;
         showLoading(target, true);
 
         var headers = new Headers({ 'X-Requested-With': 'XMLHttpRequest' });
@@ -144,7 +145,7 @@
                 body: body,
                 headers: headers,
                 credentials: 'same-origin',
-                signal: activeRequest.signal,
+                signal: controller.signal,
                 redirect: 'follow'
             });
         }).then(function (response) {
@@ -166,7 +167,7 @@
                         return { url: item.url, elmt: target };
                     }));
                     if (options.pushState !== false) {
-                        window.history.pushState({ ucsAdmin: true, url: requestUrl }, '', requestUrl);
+                        window.history.pushState({ ucsAdmin: true, url: requestUrl }, '', window.location.pathname + window.location.search);
                     }
                 }
                 return target;

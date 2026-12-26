@@ -45,3 +45,177 @@ body.atria-app { min-width: 320px; }
   .admin-content-wrap { padding:16px 12px; }
   .admin-topbar-title small { display:none; }
 }
+
+/* Compact legacy module UI.
+   The public Litevo stylesheet has broad input/select rules intended for the
+   catalogue site. Re-scope their visual impact inside the administration area. */
+.admin-content-wrap,
+.admin-content-wrap * {
+  font-family: inherit;
+}
+.admin-content-wrap {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+}
+.admin-content-wrap :where(h1, h2, h3, h4, h5) {
+  line-height: 1.35;
+}
+.admin-content-wrap :where(h1) { font-size: 21px; }
+.admin-content-wrap :where(h2) { font-size: 18px; }
+.admin-content-wrap :where(h3) { font-size: 15px; }
+.admin-content-wrap :where(p) { margin-block: 7px; }
+
+/* Form fields: override the public theme's 12px/14px padded full-size inputs. */
+.admin-content-wrap :where(input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="hidden"]),
+select, textarea) {
+  width: auto;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 32px;
+  padding: 6px 9px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.4;
+  box-shadow: none;
+}
+.admin-content-wrap :where(textarea) {
+  width: min(100%, 680px);
+  min-height: 76px;
+  resize: vertical;
+}
+.admin-content-wrap :where(input[type="checkbox"], input[type="radio"]) {
+  width: auto;
+  min-width: 0;
+  min-height: 0;
+  margin: 0 5px 0 0;
+  padding: 0;
+  accent-color: var(--primary);
+  vertical-align: middle;
+}
+.admin-content-wrap :where(input[type="file"]) {
+  max-width: 100%;
+  padding: 5px;
+  font-size: 11px;
+}
+.admin-content-wrap :where(input:focus, select:focus, textarea:focus) {
+  border-color: var(--primary);
+  outline: 0;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary) 13%, transparent);
+}
+
+/* Buttons and legacy paging/navigation controls. */
+.admin-content-wrap :where(button, input[type="submit"], input[type="button"], input[type="reset"], .button, .btn) {
+  min-height: 31px;
+  padding: 6px 11px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 11px;
+  line-height: 1.35;
+  box-shadow: none;
+  cursor: pointer;
+}
+.admin-content-wrap :where(button:hover, input[type="submit"]:hover, input[type="button"]:hover, .button:hover, .btn:hover) {
+  border-color: var(--primary);
+  background: var(--surface);
+  color: var(--primary);
+}
+.admin-content-wrap :where(input[type="submit"], button.primary, .button.primary, .btn-primary) {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #fff;
+}
+.admin-content-wrap :where(.paging, .pagination, .biblioPaging, .navigation, .nav) {
+  font-size: 11px;
+  line-height: 1.4;
+}
+.admin-content-wrap :where(.paging a, .pagination a, .biblioPaging a, .paging strong, .pagination strong) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 28px;
+  margin: 2px;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--muted);
+  text-decoration: none;
+}
+.admin-content-wrap :where(.paging a:hover, .pagination a:hover, .biblioPaging a:hover) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* Legacy data grids and list tables. */
+.admin-content-wrap :where(table) {
+  max-width: 100%;
+  border-color: var(--border);
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.45;
+}
+.admin-content-wrap :where(th, td) {
+  padding: 7px 9px;
+  border-color: var(--border);
+  vertical-align: middle;
+}
+.admin-content-wrap :where(th) {
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 700;
+}
+.admin-content-wrap :where(tr:nth-child(even) td) {
+  background-color: color-mix(in srgb, var(--surface-2) 38%, transparent);
+}
+.admin-content-wrap :where(.alterCell, .alterCell2) {
+  padding: 7px 9px;
+  border-color: var(--border);
+  font-size: 12px;
+}
+.admin-content-wrap :where(.menuBox) {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: none;
+}
+.admin-content-wrap :where(.per_title) {
+  margin-bottom: 12px;
+}
+.admin-content-wrap :where(.per_title h2) {
+  margin: 0;
+  font-size: 18px;
+}
+
+/* Keep wide legacy tables usable without forcing the whole page wider. */
+.admin-content-wrap #mainContent {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.admin-content-wrap :where(table) {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.admin-content-wrap :where(table table) {
+  display: table;
+  width: auto;
+  overflow: visible;
+}
+@media (max-width: 760px) {
+  .admin-content-wrap :where(th, td) { padding: 6px 7px; }
+  .admin-content-wrap :where(input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), select) {
+    max-width: 100%;
+  }
+}
+

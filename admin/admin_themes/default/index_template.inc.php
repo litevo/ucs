@@ -33,7 +33,6 @@ window.UCS_ADMIN = {
       <span><strong><?php echo htmlspecialchars($sysconf['server']['name'], ENT_QUOTES, 'UTF-8'); ?></strong><small><?php echo __('Administration console'); ?></small></span>
     </div>
     <div class="admin-nav" id="mainMenu"><?php echo $main_menu; ?></div>
-    <div class="admin-nav" id="sidepan"><?php echo $sub_menu; ?></div>
     <div class="admin-sidebar-footer">
       <?php echo __('Signed in as'); ?> <strong><?php echo htmlspecialchars($_SESSION['realname'], ENT_QUOTES, 'UTF-8'); ?></strong>
     </div>

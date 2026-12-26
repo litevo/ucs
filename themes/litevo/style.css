@@ -1546,8 +1546,8 @@ body.modal-open { overflow: hidden; }
   position: fixed;
   z-index: 40;
   inset-block: 0;
-  inset-inline-start: auto;
-  inset-inline-end: 0;
+  inset-inline-start: 0;
+  inset-inline-end: auto;
   width: var(--sidebar-width);
   display: flex;
   flex-direction: column;
@@ -1561,7 +1561,7 @@ body.modal-open { overflow: hidden; }
 .atria-main {
   flex: 1;
   min-width: 0;
-  margin-inline-end: var(--sidebar-width);
+  margin-inline-start: var(--sidebar-width);
   transition: margin .22s ease;
 }
 .sidebar-brand-row {
@@ -1841,7 +1841,7 @@ body.modal-open { overflow: hidden; }
 
 .sidebar-scrim { display: none; }
 .sidebar-collapsed .atria-sidebar { width: 76px; padding-inline: 10px; }
-.sidebar-collapsed .atria-main { margin-inline-end: 76px; }
+.sidebar-collapsed .atria-main { margin-inline-start: 76px; }
 .sidebar-collapsed .atria-brand-copy,
 .sidebar-collapsed .sidebar-collapse,
 .sidebar-collapsed .sidebar-new-search span,
@@ -1865,9 +1865,9 @@ body.modal-open { overflow: hidden; }
 body.modal-open { overflow: hidden; }
 
 @media (max-width: 760px) {
-  .atria-sidebar { width: min(300px, 86vw); transform: translateX(105%); box-shadow: none; }
-  .atria-main, .sidebar-collapsed .atria-main { margin-inline-end: 0; }
-  .mobile-sidebar-open .atria-sidebar { transform: translateX(0); box-shadow: -16px 0 50px rgba(0,0,0,.16); }
+  .atria-sidebar { width: min(300px, 86vw); transform: translateX(-105%); box-shadow: none; }
+  .atria-main, .sidebar-collapsed .atria-main { margin-inline-start: 0; }
+  .mobile-sidebar-open .atria-sidebar { transform: translateX(0); box-shadow: 16px 0 50px rgba(0,0,0,.16); }
   .sidebar-scrim { position: fixed; z-index: 35; inset: 0; display: block; background: rgba(8,18,32,.42); opacity: 0; pointer-events: none; transition: opacity .2s ease; }
   .mobile-sidebar-open .sidebar-scrim { opacity: 1; pointer-events: auto; }
   .sidebar-collapse { display: none; }
@@ -1936,16 +1936,16 @@ body.modal-open { overflow: hidden; }
 html[dir="rtl"] .atria-sidebar {
   right: 0;
   left: auto;
-  inset-inline-start: 0;
-  inset-inline-end: auto;
+  inset-inline-start: auto;
+  inset-inline-end: 0;
 }
 html[dir="rtl"] .atria-main {
-  margin-right: var(--sidebar-width);
-  margin-left: 0;
+  margin-right: 0;
+  margin-left: var(--sidebar-width);
 }
 html[dir="rtl"] .sidebar-collapsed .atria-main {
-  margin-right: 76px;
-  margin-left: 0;
+  margin-right: 0;
+  margin-left: 76px;
 }
 @media (max-width: 760px) {
   html[dir="rtl"] .atria-sidebar { transform: translateX(105%); }

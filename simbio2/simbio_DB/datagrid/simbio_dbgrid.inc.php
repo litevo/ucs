@@ -73,6 +73,8 @@ class simbio_datagrid extends simbio_table
     public $using_AJAX = true;
     public $invisible_fields = array();
     public $disable_paging = false;
+    // Optional URL used by legacy datagrid delete actions.
+    public $delete_URL = '';
 
     /**
      * Method to create datagrid

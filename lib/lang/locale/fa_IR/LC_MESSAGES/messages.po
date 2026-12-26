@@ -1743,7 +1743,7 @@ msgstr "ساهـا / UCS"
 
 #: lib/contents/connection-test.inc.php:13
 msgid "آزمایش اتصال کتابخانه"
-msgstr ""
+msgstr "آزمایش اتصال کتابخانه"
 
 #: lib/contents/connection-test.inc.php:14
 msgid ""
@@ -1753,35 +1753,35 @@ msgstr ""
 
 #: lib/contents/connection-test.inc.php:19
 msgid "اطلاعات کتابخانه"
-msgstr ""
+msgstr "اطلاعات کتابخانه"
 
 #: lib/contents/connection-test.inc.php:21
 msgid "نام کتابخانه"
-msgstr ""
+msgstr "نام کتابخانه"
 
 #: lib/contents/connection-test.inc.php:21
 msgid "مثلاً کتابخانه مرکزی"
-msgstr ""
+msgstr "مثلاً کتابخانه مرکزی"
 
 #: lib/contents/connection-test.inc.php:22
 msgid "شناسه گره (Node ID)"
-msgstr ""
+msgstr "شناسه گره (Node ID)"
 
 #: lib/contents/connection-test.inc.php:22
 msgid "مثلاً node01"
-msgstr ""
+msgstr "مثلاً node01"
 
 #: lib/contents/connection-test.inc.php:23
 msgid "رمز اتصال"
-msgstr ""
+msgstr "رمز اتصال"
 
 #: lib/contents/connection-test.inc.php:23
 msgid "رمز تعریف‌شده برای این گره در تنظیمات UCS"
-msgstr ""
+msgstr "رمز تعریف‌شده برای این گره در تنظیمات UCS"
 
 #: lib/contents/connection-test.inc.php:24
 msgid "نشانی کتابخانه / سامانه"
-msgstr ""
+msgstr "نشانی کتابخانه / سامانه"
 
 #: lib/contents/connection-test.inc.php:26
 msgid ""
@@ -1790,151 +1790,151 @@ msgstr ""
 
 #: lib/contents/connection-test.inc.php:31
 msgid "اطلاعات کتاب‌ها"
-msgstr ""
+msgstr "اطلاعات کتاب‌ها"
 
 #: lib/contents/connection-test.inc.php:31
 msgid "برای هر کتاب یک کادر جداگانه اضافه کنید."
-msgstr ""
+msgstr "برای هر کتاب یک کادر جداگانه اضافه کنید."
 
 #: lib/contents/connection-test.inc.php:32
 msgid "افزودن کتاب"
-msgstr ""
+msgstr "افزودن کتاب"
 
 #: lib/contents/connection-test.inc.php:38
 msgid "ارسال اطلاعات به سرور"
-msgstr ""
+msgstr "ارسال اطلاعات به سرور"
 
 #: lib/contents/connection-test.inc.php:39
 msgid "ارسال، رکوردها را در پایگاه داده همین UCS ثبت می‌کند."
-msgstr ""
+msgstr "ارسال، رکوردها را در پایگاه داده همین UCS ثبت می‌کند."
 
 #: lib/contents/connection-test.inc.php:47
 msgid "حذف این کتاب"
-msgstr ""
+msgstr "حذف این کتاب"
 
 #: lib/contents/connection-test.inc.php:47
 msgid "حذف کتاب"
-msgstr ""
+msgstr "حذف کتاب"
 
 #: lib/contents/connection-test.inc.php:49
 msgid "عنوان کتاب *"
-msgstr ""
+msgstr "عنوان کتاب *"
 
 #: lib/contents/connection-test.inc.php:49
 msgid "عنوان کامل کتاب"
-msgstr ""
+msgstr "عنوان کامل کتاب"
 
 #: lib/contents/connection-test.inc.php:50
 msgid "نویسنده"
-msgstr ""
+msgstr "نویسنده"
 
 #: lib/contents/connection-test.inc.php:50
 msgid "نام نویسنده؛ چند نام با ; جدا شوند"
-msgstr ""
+msgstr "نام نویسنده؛ چند نام با ; جدا شوند"
 
 #: lib/contents/connection-test.inc.php:51
 msgid "موضوع"
-msgstr ""
+msgstr "موضوع"
 
 #: lib/contents/connection-test.inc.php:51
 msgid "موضوع؛ چند موضوع با ; جدا شوند"
-msgstr ""
+msgstr "موضوع؛ چند موضوع با ; جدا شوند"
 
 #: lib/contents/connection-test.inc.php:52
 msgid "شابک / ISSN"
-msgstr ""
+msgstr "شابک / ISSN"
 
 #: lib/contents/connection-test.inc.php:53
 msgid "ناشر"
-msgstr ""
+msgstr "ناشر"
 
 #: lib/contents/connection-test.inc.php:54
 msgid "سال انتشار"
-msgstr ""
+msgstr "سال انتشار"
 
 #: lib/contents/connection-test.inc.php:55
 msgid "محل نشر"
-msgstr ""
+msgstr "محل نشر"
 
 #: lib/contents/connection-test.inc.php:56
 msgid "زبان"
-msgstr ""
+msgstr "زبان"
 
 #: lib/contents/connection-test.inc.php:57
 msgid "کد زبان"
-msgstr ""
+msgstr "کد زبان"
 
 #: lib/contents/connection-test.inc.php:58
 msgid "نوع مدرک"
-msgstr ""
+msgstr "نوع مدرک"
 
 #: lib/contents/connection-test.inc.php:59
 msgid "کد نوع مدرک"
-msgstr ""
+msgstr "کد نوع مدرک"
 
 #: lib/contents/connection-test.inc.php:60
 msgid "ویرایش"
-msgstr ""
+msgstr "ویرایش"
 
 #: lib/contents/connection-test.inc.php:61
 msgid "شماره رده‌بندی"
-msgstr ""
+msgstr "شماره رده‌بندی"
 
 #: lib/contents/connection-test.inc.php:62
 msgid "شماره بازیابی"
-msgstr ""
+msgstr "شماره بازیابی"
 
 #: lib/contents/connection-test.inc.php:63
 msgid "مشخصات ظاهری"
-msgstr ""
+msgstr "مشخصات ظاهری"
 
 #: lib/contents/connection-test.inc.php:63
 msgid "مثلاً ۲۵۰ ص."
-msgstr ""
+msgstr "مثلاً ۲۵۰ ص."
 
 #: lib/contents/connection-test.inc.php:64
 msgid "یادداشت"
-msgstr ""
+msgstr "یادداشت"
 
 #: lib/contents/connection-test.inc.php:81
 msgid "کتاب "
-msgstr ""
+msgstr "کتاب "
 
 #: lib/contents/connection-test.inc.php:138
 msgid "اطلاعات ناقص است"
-msgstr ""
+msgstr "اطلاعات ناقص است"
 
 #: lib/contents/connection-test.inc.php:138
 msgid "عنوان همه کتاب‌ها باید تکمیل شود."
-msgstr ""
+msgstr "عنوان همه کتاب‌ها باید تکمیل شود."
 
 #: lib/contents/connection-test.inc.php:176
 msgid "در حال ارسال…"
-msgstr ""
+msgstr "در حال ارسال…"
 
 #: lib/contents/connection-test.inc.php:188
 msgid "پاسخ سرور قابل خواندن نیست: "
-msgstr ""
+msgstr "پاسخ سرور قابل خواندن نیست: "
 
 #: lib/contents/connection-test.inc.php:195
 msgid "ارسال موفق"
-msgstr ""
+msgstr "ارسال موفق"
 
 #: lib/contents/connection-test.inc.php:195
 msgid "ارسال ناموفق"
-msgstr ""
+msgstr "ارسال ناموفق"
 
 #: lib/contents/connection-test.inc.php:196
 msgid "وضعیت سرور: "
-msgstr ""
+msgstr "وضعیت سرور: "
 
 #: lib/contents/connection-test.inc.php:199
 msgid "خطا در ارتباط با سرور"
-msgstr ""
+msgstr "خطا در ارتباط با سرور"
 
 #: lib/contents/connection-test.inc.php:199
 msgid "درخواست ارسال نشد."
-msgstr ""
+msgstr "درخواست ارسال نشد."
 
 #: lib/contents/default.inc.php:52
 msgid "The catalog search service is temporarily unavailable."

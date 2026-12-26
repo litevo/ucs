@@ -145,7 +145,13 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
     /* RECORD FORM */
     $itemID = isset($_POST['itemID']) ? (int)$_POST['itemID'] : 0;
     $rec_q = $dbs->query('SELECT * FROM mst_topic WHERE topic_id='.$itemID);
-    $rec_d = $rec_q->fetch_assoc();
+    // Use empty defaults when adding a new record (no matching row exists).
+    $rec_d = array_merge(array(
+        'topic' => '',
+        'topic_type' => '',
+        'auth_list' => '',
+        'last_update' => ''
+    ), $rec_q->fetch_assoc() ?: array());
 
     // create new instance
     $form = new simbio_form_table_AJAX('mainForm', $_SERVER['PHP_SELF'].'?'.$_SERVER['QUERY_STRING'], 'post');

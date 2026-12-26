@@ -38,7 +38,7 @@ $page_title = 'Authority List';
 // check for biblioID in url
 $biblioID = 0;
 if (isset($_GET['biblioID']) AND $_GET['biblioID']) {
-    $biblioID = (integer)$_GET['biblioID'];
+    $biblioID = (int)$_GET['biblioID'];
 }
 
 // utility function to check author name
@@ -58,8 +58,8 @@ function checkAuthor($str_author_name)
 ob_start();
 /* main content */
 // biblio author save proccess
-if (isset($_POST['save']) AND (isset($_POST['authorID']) OR trim($_POST['search_str']))) {
-    $author_name = trim($dbs->escape_string(strip_tags($_POST['search_str'])));
+if (isset($_POST['save']) AND (isset($_POST['authorID']) OR trim((string)($_POST['search_str'] ?? '')))) {
+    $author_name = trim($dbs->escape_string(strip_tags((string)($_POST['search_str'] ?? ''))));
     // create new sql op object
     $sql_op = new simbio_dbop($dbs);
     // check if biblioID POST var exists

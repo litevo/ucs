@@ -145,7 +145,12 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
     /* RECORD FORM */
     $itemID = $dbs->escape_string(trim(isset($_POST['itemID'])?$_POST['itemID']:''));
     $rec_q = $dbs->query("SELECT * FROM mst_language WHERE language_id='$itemID'");
-    $rec_d = $rec_q->fetch_assoc();
+    // Use empty defaults when adding a new record (no matching row exists).
+    $rec_d = array_merge(array(
+        'language_id' => '',
+        'language_name' => '',
+        'last_update' => ''
+    ), $rec_q->fetch_assoc() ?: array());
 
     // create new instance
     $form = new simbio_form_table_AJAX('mainForm', $_SERVER['PHP_SELF'].'?'.$_SERVER['QUERY_STRING'], 'post');

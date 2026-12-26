@@ -36,7 +36,7 @@ $page_title = __('Subject List');
 // check for biblioID in url
 $biblioID = 0;
 if (isset($_GET['biblioID']) AND $_GET['biblioID']) {
-    $biblioID = (integer)$_GET['biblioID'];
+    $biblioID = (int)$_GET['biblioID'];
 }
 
 // utility function to check subject/topic
@@ -56,13 +56,13 @@ function checkSubject($str_subject)
 ob_start();
 /* main content */
 // biblio topic save proccess
-if (isset($_POST['save']) AND (isset($_POST['topicID']) OR trim($_POST['search_str']))) {
-    $subject = trim($dbs->escape_string(strip_tags($_POST['search_str'])));
+if (isset($_POST['save']) AND (isset($_POST['topicID']) OR trim((string)($_POST['search_str'] ?? '')))) {
+    $subject = trim($dbs->escape_string(strip_tags((string)($_POST['search_str'] ?? ''))));
     // create new sql op object
     $sql_op = new simbio_dbop($dbs);
     // check if biblioID POST var exists
     if (isset($_POST['biblioID']) AND !empty($_POST['biblioID'])) {
-        $data['biblio_id'] = (integer)$_POST['biblioID'];
+        $data['biblio_id'] = (int)$_POST['biblioID'];
         // check if the topic select list is empty or not
         if (!empty($_POST['topicID'])) {
             $data['topic_id'] = $_POST['topicID'];

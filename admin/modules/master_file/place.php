@@ -44,7 +44,7 @@ if (!$can_read) {
 
 /* RECORD OPERATION */
 if (isset($_POST['saveData']) AND $can_read AND $can_write) {
-    $placeName = trim(strip_tags($_POST['placeName']));
+    $placeName = trim(strip_tags((string)($_POST['placeName'] ?? '')));
     // check form validity
     if (empty($placeName)) {
         utility::jsAlert(__('Place Name can\'t be empty')); //mfc

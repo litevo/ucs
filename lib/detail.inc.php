@@ -135,6 +135,8 @@ class detail extends content_list
         global $sysconf;
 
         foreach ($this->record_detail as $idx => $data) {
+            // Database fields may be NULL; normalize them before string functions.
+            $data = (string)($data ?? '');
             if ($idx == 'notes') {
                 $data = nl2br($data);
             } else {
@@ -157,7 +159,7 @@ class detail extends content_list
         $this->metadata .= '<meta name="Publish Year" content="'.$this->record_detail['publish_year'].'" />';
         $this->metadata .= '<meta name="Publish Place" content="'.$this->record_detail['publish_place'].'" />';
         $this->metadata .= '<meta name="Physical Description" content="'.$this->record_detail['collation'].'" />';
-        $this->metadata .= '<meta name="Notes" content="'.strip_tags($this->record_detail['notes']).'" />';
+        $this->metadata .= '<meta name="Notes" content="'.strip_tags((string)($this->record_detail['notes'] ?? '')).'" />';
 
         // Use the catalogue cover only when its file is actually present on disk.
         $cover_name = !empty($this->record_detail['image'])

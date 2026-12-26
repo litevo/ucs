@@ -884,7 +884,7 @@ body.modal-open { overflow: hidden; }
 
 /* Saha library connection test page. */
 .connection-test {
-  direction: rtl;
+  direction: inherit;
   max-width: 900px;
   margin: 12px auto 36px;
   color: var(--text);
@@ -1285,7 +1285,7 @@ body.modal-open { overflow: hidden; }
   align-items: start;
   gap: clamp(20px, 3vw, 36px);
   margin: 4px 0 28px;
-  direction: rtl;
+  direction: inherit;
 }
 .record-detail-sidebar {
   position: sticky;
@@ -1531,7 +1531,7 @@ body.modal-open { overflow: hidden; }
   min-height: 100vh;
   background: var(--bg);
   color: var(--text);
-  direction: rtl;
+  direction: inherit;
   font-family: Tahoma, "Segoe UI", system-ui, sans-serif;
 }
 .atria-app button, .atria-app input, .atria-app select { font-family: inherit; }
@@ -1641,7 +1641,7 @@ body.modal-open { overflow: hidden; }
   background: transparent;
   color: var(--text);
   font-size: 12px;
-  text-align: right;
+  text-align: start;
   text-decoration: none;
   cursor: pointer;
 }

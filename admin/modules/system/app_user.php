@@ -185,7 +185,7 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
     }
     /* RECORD FORM */
     // try query
-    $itemID = (int)isset($_POST['itemID'])?$_POST['itemID']:0;
+    $itemID = isset($_POST['itemID']) ? (int)$_POST['itemID'] : 0;
     if ($changecurrent) {
         $itemID = (int)$_SESSION['uid'];
     }

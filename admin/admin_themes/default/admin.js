@@ -213,7 +213,7 @@
     function loadInitialModule() {
         var target = document.querySelector('#mainContent[data-initial-url]');
         if (target && target.dataset.initialUrl) {
-            navigate(target.dataset.initialUrl, { history: false, pushState: false }).catch(function () {});
+            navigate(target.dataset.initialUrl, { pushState: false }).catch(function () {});
         }
     }
 

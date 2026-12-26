@@ -79,10 +79,25 @@ class module extends simbio
             foreach ($this->module_list as $_module) {
                 $_formated_module_name = ucwords(str_replace('_', ' ', $_module['name']));
                 $_mod_dir = $_module['path'];
+                // Module names stored in the database do not always match
+                // the gettext keys used by the submenu labels.
+                global $sysconf;
+                $_module_label = __($_formated_module_name);
+                if ($_mod_dir === 'bibliography') {
+                    $_module_label = __('Bibliographic');
+                } elseif ($_mod_dir === 'master_file') {
+                    if (isset($sysconf['default_lang']) && $sysconf['default_lang'] === 'fa_IR') {
+                        $_module_label = 'اطلاعات پایه';
+                    } elseif (isset($sysconf['default_lang']) && $sysconf['default_lang'] === 'ar_AR') {
+                        $_module_label = 'الملفات الرئيسية';
+                    } else {
+                        $_module_label = __('Master File');
+                    }
+                }
                 if (isset($_SESSION['priv'][$_module['path']]['r']) && $_SESSION['priv'][$_module['path']]['r'] && file_exists($this->modules_dir.$_mod_dir)) {
                     $_is_current = isset($_GET['mod']) && $_GET['mod'] == $_module['path'];
                     $_menu .= '<li class="module-menu-item">'
-                        .'<a class="menu '.$_module['name'].($_is_current ? ' menuCurrent' : '').'" title="'.htmlspecialchars($_module['desc'], ENT_QUOTES, 'UTF-8').'" href="index.php?mod='.rawurlencode($_mod_dir).'"><span>'.__($_formated_module_name).'</span></a>';
+                        .'<a class="menu '.$_module['name'].($_is_current ? ' menuCurrent' : '').'" title="'.htmlspecialchars($_module['desc'], ENT_QUOTES, 'UTF-8').'" href="index.php?mod='.rawurlencode($_mod_dir).'"><span>'.htmlspecialchars($_module_label, ENT_QUOTES, 'UTF-8').'</span></a>';
                     $_submenu = $this->generateSubMenu($_mod_dir);
                     if ($_submenu !== '') {
                         $_menu .= '<ul class="module-submenu"'.($_is_current ? '' : ' hidden').'>'.$_submenu.'</ul>';

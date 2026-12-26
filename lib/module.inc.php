@@ -33,7 +33,7 @@ class module extends simbio
     private $modules_dir = 'modules';
     private $module_table = 'mst_module';
     public $module_list = array();
-    public $appended_first = '<li><a class="menu home" href="index.php"><span>Home</a></li><li><a class="menu opac" href="../index.php" title="View OPAC in New Window" target="_blank"><span>OPAC</span></a></li>';
+    public $appended_first = '<li><a class="menu home" href="index.php"><span>Home</span></a></li><li><a class="menu opac" href="../index.php" title="View OPAC in New Window" target="_blank"><span>OPAC</span></a></li>';
     public $appended_last = '<li><a class="menu logout" href="logout.php"><span>LOGOUT</span></a></li>';
 
 
@@ -63,9 +63,17 @@ class module extends simbio
             $this->module_list[] = array('name' => $_mods_d['module_name'], 'path' => $_mods_d['module_path'], 'desc' => $_mods_d['module_desc']);
         }
 
-        // create the HTML Hyperlinks
+        // create the HTML Hyperlinks. Keep Home anchored to the admin
+        // entry point because AJAX navigation may put a module URL in
+        // the address bar; a relative index.php would then resolve inside
+        // /admin/modules/<module>/ and bypass the main admin template.
+        $_home_menu = str_replace(
+            'href="index.php"',
+            'href="'.htmlspecialchars(ADMIN_WEB_ROOT_DIR.'index.php', ENT_QUOTES, 'UTF-8').'"',
+            $this->appended_first
+        );
         $_menu = '<ul id="menuList">';
-        $_menu .= $this->appended_first;
+        $_menu .= $_home_menu;
         // sort modules
         if ($this->module_list) {
             foreach ($this->module_list as $_module) {

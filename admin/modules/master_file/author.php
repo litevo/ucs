@@ -44,15 +44,15 @@ if (!$can_read) {
 
 /* RECORD OPERATION */
 if (isset($_POST['saveData']) AND $can_read AND $can_write) {
-    $authorName = trim(strip_tags($_POST['authorName']));
+    $authorName = trim(strip_tags((string)($_POST['authorName'] ?? '')));
     // check form validity
     if (empty($authorName)) {
         utility::jsAlert(__('Author name can\'t be empty'));
         exit();
     } else {
         $data['author_name'] = $dbs->escape_string($authorName);
-        $data['authority_type'] = trim($dbs->escape_string(strip_tags($_POST['authorityType'])));
-        $data['auth_list'] = trim($dbs->escape_string(strip_tags($_POST['authList'])));
+        $data['authority_type'] = trim($dbs->escape_string(strip_tags((string)($_POST['authorityType'] ?? ''))));
+        $data['auth_list'] = trim($dbs->escape_string(strip_tags((string)($_POST['authList'] ?? ''))));
         $data['input_date'] = date('Y-m-d');
         $data['last_update'] = date('Y-m-d');
 
@@ -63,7 +63,7 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
             // remove input date
             unset($data['input_date']);
             // filter update record ID
-            $updateRecordID = (integer)$_POST['updateRecordID'];
+            $updateRecordID = (int)$_POST['updateRecordID'];
             // update the data
             $update = $sql_op->update('mst_author', $data, 'author_id='.$updateRecordID);
             if ($update) {
@@ -93,11 +93,11 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
     $error_num = 0;
     if (!is_array($_POST['itemID'])) {
         // make an array
-        $_POST['itemID'] = array((integer)$_POST['itemID']);
+        $_POST['itemID'] = array((int)$_POST['itemID']);
     }
     // loop array
     foreach ($_POST['itemID'] as $itemID) {
-        $itemID = (integer)$itemID;
+        $itemID = (int)$itemID;
         if (!$sql_op->delete('mst_author', 'author_id='.$itemID)) {
             $error_num++;
         }
@@ -142,7 +142,7 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
         die('<div class="errorBox">'.__('You don\'t have enough privileges to access this area!').'</div>');
     }
     /* RECORD FORM */
-    $itemID = (integer)isset($_POST['itemID'])?$_POST['itemID']:0;
+    $itemID = (int)isset($_POST['itemID'])?$_POST['itemID']:0;
     $rec_q = $dbs->query('SELECT * FROM mst_author WHERE author_id='.$itemID);
     $rec_d = $rec_q->fetch_assoc();
 

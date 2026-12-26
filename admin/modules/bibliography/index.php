@@ -396,18 +396,30 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
     /* BIBLIOGRAPHY LIST */
     // callback function to show title and authors in datagrid
     function showTitleAuthors($obj_db, $array_data) {
+        global $can_write;
         // biblio author detail
         $_biblio_q = $obj_db->query('SELECT b.title, a.author_name FROM biblio AS b
             LEFT JOIN biblio_author AS ba ON b.biblio_id=ba.biblio_id
             LEFT JOIN mst_author AS a ON ba.author_id=a.author_id
-            WHERE b.biblio_id='.$array_data[0]);
+            WHERE b.biblio_id='.(int)$array_data[0]);
         $_authors = '';
+        $_title = '';
         while ($_biblio_d = $_biblio_q->fetch_row()) {
             $_title = $_biblio_d[0];
-            $_authors .= $_biblio_d[1].' - ';
+            if ($_biblio_d[1] !== null && $_biblio_d[1] !== '') {
+                $_authors .= $_biblio_d[1].' - ';
+            }
         }
         $_authors = substr_replace($_authors, '', -3);
-        $_output = '<div style="float: left;"><b>'.$_title.'</b><br /><i>'.$_authors.'</i></div>';
+        $_safe_title = htmlspecialchars((string)$_title, ENT_QUOTES, 'UTF-8');
+        if ($can_write) {
+            $_edit_url = htmlspecialchars($_SERVER['PHP_SELF'], ENT_QUOTES, 'UTF-8')
+                .'?itemID='.(int)$array_data[0].'&detail=true';
+            $_title_html = '<a class="editLink" href="'.$_edit_url.'" title="'.htmlspecialchars(__('Edit'), ENT_QUOTES, 'UTF-8').'"><b>'.$_safe_title.'</b></a>';
+        } else {
+            $_title_html = '<b>'.$_safe_title.'</b>';
+        }
+        $_output = '<div class="biblio-row-title">'.$_title_html.'<br /><i>'.htmlspecialchars($_authors, ENT_QUOTES, 'UTF-8').'</i></div>';
         return $_output;
     }
 
@@ -437,6 +449,8 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
         $datagrid->modifyColumnContent(3, 'callback{showNodeName}');
     }
     $datagrid->invisible_fields = array(0);
+    // The title cell itself is the edit affordance; avoid an empty legacy edit column.
+    $datagrid->edit_property = false;
     $datagrid->setSQLorder('biblio.input_date DESC');
 
     // is there any search

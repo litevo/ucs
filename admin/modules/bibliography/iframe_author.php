@@ -35,7 +35,7 @@ $page_title = 'Authority List';
 // get id from url
 $biblioID = 0;
 if (isset($_GET['biblioID']) AND !empty($_GET['biblioID'])) {
-    $biblioID = (integer)$_GET['biblioID'];
+    $biblioID = (int)$_GET['biblioID'];
 }
 
 // start the output buffer
@@ -67,8 +67,8 @@ if (isset($_GET['removesess'])) {
 }
 
 if (isset($_POST['remove'])) {
-    $id = (integer)$_POST['remove'];
-    $bid = (integer)$_POST['bid'];
+    $id = (int)$_POST['remove'];
+    $bid = (int)$_POST['bid'];
     $sql_op = new simbio_dbop($dbs);
     $sql_op->delete('biblio_author', 'author_id='.$id.' AND biblio_id='.$bid);
     echo '<script type="text/javascript">';

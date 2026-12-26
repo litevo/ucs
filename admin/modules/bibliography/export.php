@@ -67,8 +67,8 @@ if (isset($_POST['doExport'])) {
         }
 
         // limit
-        $sep = trim($_POST['fieldSep']);
-        $encloser = trim($_POST['fieldEnc']);
+        $sep = trim((string)($_POST['fieldSep'] ?? ''));
+        $encloser = trim((string)($_POST['fieldEnc'] ?? ''));
         $limit = intval($_POST['recordNum']);
         $offset = intval($_POST['recordOffset']);
         if ($_POST['recordSep'] === 'NEWLINE') {
@@ -76,7 +76,7 @@ if (isset($_POST['doExport'])) {
         } else if ($_POST['recordSep'] === 'RETURN') {
             $rec_sep = "\r";
         } else {
-            $rec_sep = trim($_POST['recordSep']);
+            $rec_sep = trim((string)($_POST['recordSep'] ?? ''));
         }
         // fetch all data from biblio table
         $sql = "SELECT

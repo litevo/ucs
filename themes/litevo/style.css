@@ -1929,3 +1929,30 @@ body.modal-open { overflow: hidden; }
   .sidebar-collapsed .sidebar-collapse { display: none; }
 }
 
+
+
+/* Language-aware RTL layout. The document direction is set from the active
+   catalog language in index_template.inc.php. */
+html[dir="rtl"] .atria-sidebar {
+  right: 0;
+  left: auto;
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+}
+html[dir="rtl"] .atria-main {
+  margin-right: var(--sidebar-width);
+  margin-left: 0;
+}
+html[dir="rtl"] .sidebar-collapsed .atria-main {
+  margin-right: 76px;
+  margin-left: 0;
+}
+@media (max-width: 760px) {
+  html[dir="rtl"] .atria-sidebar { transform: translateX(105%); }
+  html[dir="rtl"] .mobile-sidebar-open .atria-sidebar { transform: translateX(0); }
+  html[dir="rtl"] .atria-main,
+  html[dir="rtl"] .sidebar-collapsed .atria-main {
+    margin-right: 0;
+    margin-left: 0;
+  }
+}

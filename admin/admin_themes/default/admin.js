@@ -189,7 +189,7 @@
     }
 
     document.addEventListener('click', function (event) {
-        var link = event.target.closest('a.subMenuItem, #mainMenu a.menu[href*="mod="], #mainContent a:not(.notAJAX)');
+        var link = event.target.closest('a.subMenuItem, #mainContent a:not(.notAJAX)');
         if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         var href = link.getAttribute('href');
         if (!href || href.charAt(0) === '#' || /^javascript:/i.test(href) || link.target || link.hasAttribute('download')) return;
@@ -203,7 +203,7 @@
 
     document.addEventListener('submit', function (event) {
         var form = event.target;
-        if (!form.matches('#mainContent .menuBox form:not(.notAJAX), #mainContent form[data-ajax]')) return;
+        if (event.defaultPrevented || !form.matches('#mainContent .menuBox form:not(.notAJAX), #mainContent form[data-ajax]')) return;
         if (form.target) return;
         event.preventDefault();
         var method = (form.method || 'GET').toUpperCase();

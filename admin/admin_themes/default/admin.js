@@ -49,9 +49,34 @@
         var root = config.jsRoot || '../js/';
         return Promise.all([
             loadScript(root + 'gui.js'),
-            loadScript(root + 'form.js'),
-            loadScript(root + 'calendar.js')
+            loadScript(root + 'form.js')
         ]);
+    }
+
+    function loadPageAssets(html) {
+        var root = config.jsRoot || '../js/';
+        var assets = [];
+        if (/Calendar\\.setup|calendar\\.js|showCalendar|datePicker/i.test(html)) {
+            assets.push(loadScript(root + 'calendar.js'));
+        }
+        if (/tinyMCE|tiny_mce/i.test(html)) {
+            assets.push(loadScript(root + 'tiny_mce/tiny_mce.js'));
+        }
+        return Promise.all(assets);
+    }
+
+    function executeStylesheets(container) {
+        Array.prototype.slice.call(container.querySelectorAll('link[rel="stylesheet"]')).forEach(function (link) {
+            var href = link.href;
+            if (href && !document.querySelector('link[data-ucs-admin-style="' + href.replace(/"/g, '&quot;') + '"]')) {
+                var stylesheet = document.createElement('link');
+                stylesheet.rel = 'stylesheet';
+                stylesheet.href = href;
+                stylesheet.setAttribute('data-ucs-admin-style', href);
+                document.head.appendChild(stylesheet);
+            }
+            link.remove();
+        });
     }
 
     function executeScripts(container) {
@@ -152,10 +177,13 @@
             if (!response.ok) throw new Error('HTTP ' + response.status + ' ' + response.statusText);
             return response.text();
         }).then(function (html) {
+            return loadPageAssets(html).then(function () { return html; });
+        }).then(function (html) {
             if (requestId !== requestSequence) return target;
             var template = document.createElement('template');
             template.innerHTML = html;
             target.replaceChildren(template.content);
+            executeStylesheets(target);
             return executeScripts(target).then(function () {
                 showLoading(target, false);
                 registerLegacyEvents(target);

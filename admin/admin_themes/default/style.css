@@ -629,7 +629,7 @@ form table select, form table textarea) {
 
 /* The datagrid emits two presentational tables around #dataList. Its inline
    gray background and generic table rules were making the action bars huge. */
-.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) {
+.admin-content-wrap #mainContent form#datagrid > table:not(#dataList) {
   display: block !important;
   width: 100% !important;
   margin: 10px 0;
@@ -641,18 +641,18 @@ form table select, form table textarea) {
   background: var(--surface-2) !important;
   box-sizing: border-box;
 }
-.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) > tbody {
+.admin-content-wrap #mainContent form#datagrid > table:not(#dataList) > tbody {
   display: block;
   width: 100%;
 }
-.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) > tbody > tr {
+.admin-content-wrap #mainContent form#datagrid > table:not(#dataList) > tbody > tr {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   width: 100%;
 }
-.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) td {
+.admin-content-wrap #mainContent form#datagrid > table:not(#dataList) td {
   display: flex;
   flex: 0 1 auto;
   flex-wrap: wrap;
@@ -663,11 +663,11 @@ form table select, form table textarea) {
   border: 0;
   background: transparent !important;
 }
-.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) td[align="right"] {
+.admin-content-wrap #mainContent form#datagrid > table:not(#dataList) td[align="right"] {
   margin-inline-start: auto;
 }
-.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) input[type="button"],
-.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) button {
+.admin-content-wrap #mainContent form#datagrid > table:not(#dataList) input[type="button"],
+.admin-content-wrap #mainContent form#datagrid > table:not(#dataList) button {
   display: inline-flex;
   flex: 0 0 auto;
   align-items: center;
@@ -705,13 +705,13 @@ form table select, form table textarea) {
     flex: 1 1 150px;
     width: auto !important;
   }
-  .admin-content-wrap #mainContent form#mainForm > table:not(#dataList) {
+  .admin-content-wrap #mainContent form#datagrid > table:not(#dataList) {
     padding: 8px;
   }
-  .admin-content-wrap #mainContent form#mainForm > table:not(#dataList) td {
+  .admin-content-wrap #mainContent form#datagrid > table:not(#dataList) td {
     flex: 1 1 100%;
   }
-  .admin-content-wrap #mainContent form#mainForm > table:not(#dataList) input[type="button"] {
+  .admin-content-wrap #mainContent form#datagrid > table:not(#dataList) input[type="button"] {
     flex: 1 1 auto;
   }
 }

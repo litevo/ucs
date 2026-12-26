@@ -38,28 +38,28 @@ $page_title = 'File Attachment Upload';
 // check for biblio ID in url
 $biblioID = 0;
 if (isset($_GET['biblioID']) AND $_GET['biblioID']) {
-    $biblioID = (integer)$_GET['biblioID'];
+    $biblioID = (int)$_GET['biblioID'];
 }
 // check for file ID in url
 $fileID = 0;
 if (isset($_GET['fileID']) AND $_GET['fileID']) {
-    $fileID = (integer)$_GET['fileID'];
+    $fileID = (int)$_GET['fileID'];
 }
 
 // start the output buffer
 ob_start();
 /* main content */
 // biblio topic save proccess
-if (isset($_POST['upload']) AND trim(strip_tags($_POST['fileTitle'])) != '') {
+if (isset($_POST['upload']) AND trim(strip_tags((string)($_POST['fileTitle'] ?? ''))) != '') {
     $uploaded_file_id = 0;
-    $title = trim(strip_tags($_POST['fileTitle']));
-    $url = trim(strip_tags($_POST['fileURL']));
+    $title = trim(strip_tags((string)($_POST['fileTitle'] ?? '')));
+    $url = trim(strip_tags((string)($_POST['fileURL'] ?? '')));
     // create new sql op object
     $sql_op = new simbio_dbop($dbs);
     // FILE UPLOADING
     if (isset($_FILES['file2attach']) AND $_FILES['file2attach']['size']) {
         // create upload object
-        $file_dir = trim($_POST['fileDir']);
+        $file_dir = trim((string)($_POST['fileDir'] ?? ''));
         $file_upload = new simbio_file_upload();
         $file_upload->setAllowableFormat($sysconf['allowed_file_att']);
         $file_upload->setMaxSize($sysconf['max_upload']*1024);
@@ -72,7 +72,7 @@ if (isset($_POST['upload']) AND trim(strip_tags($_POST['fileTitle'])) != '') {
             $fdata['file_name'] = $dbs->escape_string($file_upload->new_filename);
             $fdata['file_url'] = $dbs->escape_string($url);
             $fdata['file_dir'] = $dbs->escape_string($file_dir);
-            $fdata['file_desc'] = $dbs->escape_string(trim(strip_tags($_POST['fileDesc'])));
+            $fdata['file_desc'] = $dbs->escape_string(trim(strip_tags((string)($_POST['fileDesc'] ?? ''))));
             $fdata['mime_type'] = $sysconf['mimetype'][$file_ext];
             $fdata['input_date'] = date('Y-m-d H:i:s');
             $fdata['last_update'] = $fdata['input_date'];
@@ -94,7 +94,7 @@ if (isset($_POST['upload']) AND trim(strip_tags($_POST['fileTitle'])) != '') {
             $fdata['file_name'] = $dbs->escape_string($url);
             $fdata['file_url'] = $dbs->escape_string($fdata['file_name']);
             $fdata['file_dir'] = 'literal{NULL}';
-            $fdata['file_desc'] = $dbs->escape_string(trim(strip_tags($_POST['fileDesc'])));
+            $fdata['file_desc'] = $dbs->escape_string(trim(strip_tags((string)($_POST['fileDesc'] ?? ''))));
             $fdata['mime_type'] = 'text/uri-list';
             $fdata['input_date'] = date('Y-m-d H:i:s');
             $fdata['last_update'] = $fdata['input_date'];
@@ -107,10 +107,10 @@ if (isset($_POST['upload']) AND trim(strip_tags($_POST['fileTitle'])) != '') {
     // BIBLIO FILE RELATION DATA UPDATE
     // check if biblio_id POST var exists
     if (isset($_POST['updateBiblioID']) AND !empty($_POST['updateBiblioID'])) {
-        $updateBiblioID = (integer)$_POST['updateBiblioID'];
+        $updateBiblioID = (int)$_POST['updateBiblioID'];
         $data['biblio_id'] = $updateBiblioID;
         $data['file_id'] = $uploaded_file_id;
-        $data['access_type'] = trim($_POST['accessType']);
+        $data['access_type'] = trim((string)($_POST['accessType'] ?? ''));
         $data['access_limit'] = 'literal{NULL}';
         // parsing member type data
         if ($data['access_type'] == 'public') {
@@ -124,11 +124,11 @@ if (isset($_POST['upload']) AND trim(strip_tags($_POST['fileTitle'])) != '') {
         }
 
         if (isset($_POST['updateFileID'])) {
-            $fileID = (integer)$_POST['updateFileID'];
+            $fileID = (int)$_POST['updateFileID'];
             // file biblio access update
             $update1 = $sql_op->update('biblio_attachment', array('access_type' => $data['access_type'], 'access_limit' => $data['access_limit']), 'biblio_id='.$updateBiblioID.' AND file_id='.$fileID);
             // file description update
-            $update2 = $sql_op->update('files', array('file_title' => $title, 'file_url' => $url, 'file_desc' => $dbs->escape_string(trim($_POST['fileDesc']))), 'file_id='.$fileID);
+            $update2 = $sql_op->update('files', array('file_title' => $title, 'file_url' => $url, 'file_desc' => $dbs->escape_string(trim((string)($_POST['fileDesc'] ?? '')))), 'file_id='.$fileID);
             if ($update1) {
                 echo '<script type="text/javascript">';
                 echo 'alert(\''.__('File Attachment data updated!').'\');';
@@ -152,7 +152,7 @@ if (isset($_POST['upload']) AND trim(strip_tags($_POST['fileTitle'])) != '') {
         if ($uploaded_file_id) {
             // add to session array
             $fdata['file_id'] = $uploaded_file_id;
-            $fdata['access_type'] = trim($_POST['accessType']);
+            $fdata['access_type'] = trim((string)($_POST['accessType'] ?? ''));
             $_SESSION['biblioAttach'][$uploaded_file_id] = $fdata;
             echo '<script type="text/javascript">';
             echo 'alert(\''.__('File Attachment uploaded succesfully!').'\');';

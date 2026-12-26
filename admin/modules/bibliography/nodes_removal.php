@@ -35,7 +35,7 @@ if (isset($_SESSION['formID']) && isset($_POST['nodeID']) && isset($_POST['remov
 		echo '<div class="errorBox">'.__('ERROR ON PROCESSING DATA REMOVAL REQUEST').'</div>';
 		exit();
 	}
-	$node_ID = trim($dbs->escape_string(strip_tags($_POST['nodeID'])));
+	$node_ID = trim($dbs->escape_string(strip_tags((string)($_POST['nodeID'] ?? ''))));
 	if (isset($sysconf['node'][$node_ID])) {
 		$node = $sysconf['node'][$node_ID];
 		// remove all data
@@ -78,7 +78,7 @@ $_SESSION['formID'] = null;
 
 // nodes removal confirmation
 if (isset($_POST['node']) && isset($_POST['doRemove'])) {
-	$node_ID = trim($dbs->escape_string(strip_tags($_POST['node'])));
+	$node_ID = trim($dbs->escape_string(strip_tags((string)($_POST['node'] ?? ''))));
 	if (isset($sysconf['node'][$node_ID])) {
 		$node = $sysconf['node'][$node_ID];
 		$node_data_num_q = $dbs->query('SELECT COUNT(*) FROM biblio WHERE node_id=\''.$node_ID.'\'');

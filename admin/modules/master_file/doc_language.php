@@ -43,8 +43,8 @@ if (!$can_read) {
 
 /* language_name update process */
 if (isset($_POST['saveData']) AND $can_read AND $can_write) {
-    $langID = trim(strip_tags($_POST['langID']));
-    $langName = trim(strip_tags($_POST['langName']));
+    $langID = trim(strip_tags((string)($_POST['langID'] ?? '')));
+    $langName = trim(strip_tags((string)($_POST['langName'] ?? '')));
     // check form validity
     if (empty($langName) OR empty($langID)) {
         utility::jsAlert(__('Language ID or Name can\'t be empty'));
@@ -62,7 +62,7 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
             // remove input date
             unset($data['input_date']);
             // filter update record ID
-            $updateRecordID = $dbs->escape_string(trim($_POST['updateRecordID']));
+            $updateRecordID = $dbs->escape_string(trim((string)($_POST['updateRecordID'] ?? '')));
             // update the data
             $update = $sql_op->update('mst_language', $data, 'language_id=\''.$updateRecordID.'\'');
             if ($update) {
@@ -94,7 +94,7 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
     $error_num = 0;
     if (!is_array($_POST['itemID'])) {
         // make an array
-        $_POST['itemID'] = array($dbs->escape_string(trim($_POST['itemID'])));
+        $_POST['itemID'] = array($dbs->escape_string(trim((string)($_POST['itemID'] ?? ''))));
     }
     // loop array
     foreach ($_POST['itemID'] as $itemID) {

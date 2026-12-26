@@ -61,13 +61,7 @@ ob_start();
 // info
 $info = __('Union Catalog Server administration console. you are currently logged in as').' <strong>'.$_SESSION['realname'].'</strong>'; //mfc
 
-if ($current_module AND $can_read) {
-    // get content of module default content with AJAX
-    $sysconf['page_footer'] .= "\n"
-        .'<script type="text/javascript">'
-        .'jQuery(document).ready(function() { jQuery(\'#mainContent\').simbioAJAX(\''.MODULES_WEB_ROOT_DIR.$current_module.'/index.php\', {method: \'get\'}); });'
-        .'</script>';
-} else {
+if (!($current_module AND $can_read)) {
     include 'default/home.php';
 }
 // page content

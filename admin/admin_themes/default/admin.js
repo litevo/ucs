@@ -56,7 +56,7 @@
     function loadPageAssets(html) {
         var root = config.jsRoot || '../js/';
         var assets = [];
-        if (/Calendar\\.setup|calendar\\.js|showCalendar|datePicker/i.test(html)) {
+        if (/Calendar\.setup|calendar\.js|showCalendar|datePicker/i.test(html)) {
             assets.push(loadScript(root + 'calendar.js'));
         }
         if (/tinyMCE|tiny_mce/i.test(html)) {
@@ -236,7 +236,27 @@
     }
 
     document.addEventListener('click', function (event) {
-        var link = event.target.closest('#mainMenu a.menu, a.subMenuItem, #mainContent a:not(.notAJAX)');
+        var moduleTitle = event.target.closest('#mainMenu li.module-menu-item > a.menu');
+        if (moduleTitle && !event.defaultPrevented && event.button === 0 &&
+            !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+            event.preventDefault();
+            var parentItem = moduleTitle.closest('li.module-menu-item');
+            var submenu = parentItem.querySelector(':scope > .module-submenu');
+            if (!submenu) return;
+            var shouldOpen = submenu.hidden;
+            var menu = parentItem.parentNode;
+            Array.prototype.forEach.call(menu.querySelectorAll(':scope > li.module-menu-item > .module-submenu'), function (item) {
+                item.hidden = true;
+            });
+            Array.prototype.forEach.call(menu.querySelectorAll(':scope > li.module-menu-item > a.menu'), function (item) {
+                item.setAttribute('aria-expanded', 'false');
+            });
+            submenu.hidden = !shouldOpen;
+            moduleTitle.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
+            return;
+        }
+
+        var link = event.target.closest('#mainMenu a.subMenuItem, #mainContent a:not(.notAJAX)');
         if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         if (link.closest('#mainMenu') && !link.closest('li.module-menu-item')) return;
         var href = link.getAttribute('href');

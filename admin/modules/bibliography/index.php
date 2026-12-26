@@ -227,7 +227,30 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
         LEFT JOIN mst_publisher AS p ON b.publisher_id=p.publisher_id
         LEFT JOIN mst_place AS pl ON b.publish_place_id=pl.place_id
         WHERE biblio_id='.$itemID);
-    $rec_d = $rec_q->fetch_assoc();
+    // Use empty defaults when adding a new record (no matching row exists).
+    $rec_d = array_merge(array(
+        'title' => '',
+        'edition' => '',
+        'spec_detail_info' => '',
+        'biblio_id' => 0,
+        'gmd_id' => '',
+        'frequency_id' => 0,
+        'isbn_issn' => '',
+        'classification' => '',
+        'publisher_name' => '',
+        'publisher_id' => 0,
+        'publish_year' => '',
+        'place_name' => '',
+        'publish_place_id' => 0,
+        'collation' => '',
+        'series_title' => '',
+        'call_number' => '',
+        'language_id' => '',
+        'notes' => '',
+        'image' => '',
+        'opac_hide' => 0,
+        'last_update' => ''
+    ), $rec_q->fetch_assoc() ?: array());
 
     // create new instance
     $form = new simbio_form_table_AJAX('mainForm', $_SERVER['PHP_SELF'].'?'.$_SERVER['QUERY_STRING'], 'post');

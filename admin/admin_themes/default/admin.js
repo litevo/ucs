@@ -7,6 +7,12 @@
     'use strict';
 
     var config = window.UCS_ADMIN || {};
+    var adminScriptUrl = document.currentScript && document.currentScript.src
+        ? document.currentScript.src
+        : window.location.href;
+    // Resolve shared JavaScript from the application root, not the current
+    // module URL (which may be /admin/modules/<module>/index.php).
+    var defaultJsRoot = new URL('../../../js/', adminScriptUrl).toString();
     var containerSelector = '#mainContent';
     var activeRequest = null;
     var requestSequence = 0;
@@ -46,7 +52,7 @@
     }
 
     function ensureCoreAssets() {
-        var root = config.jsRoot || '../js/';
+        var root = defaultJsRoot;
         return Promise.all([
             loadScript(root + 'gui.js'),
             loadScript(root + 'form.js')
@@ -54,7 +60,7 @@
     }
 
     function loadPageAssets(html) {
-        var root = config.jsRoot || '../js/';
+        var root = defaultJsRoot;
         var assets = [];
         if (/Calendar\.setup|calendar\.js|showCalendar|datePicker/i.test(html)) {
             assets.push(loadScript(root + 'calendar.js'));

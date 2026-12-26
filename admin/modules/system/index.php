@@ -57,11 +57,11 @@ require SIMBIO_BASE_DIR.'simbio_DB/simbio_dbop.inc.php';
 if (isset($_POST['updateData'])) {
     // reset/truncate setting table content
     // library name
-    $library_name = $dbs->escape_string(strip_tags(trim($_POST['library_name'])));
+    $library_name = $dbs->escape_string(strip_tags(trim((string)($_POST['library_name'] ?? ''))));
     $dbs->query('UPDATE setting SET setting_value=\''.$dbs->escape_string(serialize($library_name)).'\' WHERE setting_name=\'library_name\'');
 
     // library subname
-    $library_subname = $dbs->escape_string(strip_tags(trim($_POST['library_subname'])));
+    $library_subname = $dbs->escape_string(strip_tags(trim((string)($_POST['library_subname'] ?? ''))));
     $dbs->query('UPDATE setting SET setting_value=\''.$dbs->escape_string(serialize($library_subname)).'\' WHERE setting_name=\'library_subname\'');
 
     // initialize template arrays

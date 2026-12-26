@@ -334,7 +334,7 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
     // biblio note
     $form->addTextField('textarea', 'notes', __('Abstract/Notes'), $rec_d['notes'], 'style="width: 100%;" rows="2"');
     // biblio cover image
-    if (!trim($rec_d['image'])) {
+    if (!trim((string)($rec_d['image'] ?? ''))) {
         $str_input = simbio_form_element::textField('file', 'image');
         $str_input .= ' Maximum '.$sysconf['max_image_upload'].' KB';
         $form->addAnything(__('Image'), $str_input);

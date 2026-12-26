@@ -582,3 +582,136 @@ form table select, form table textarea) {
     min-width: 680px;
   }
 }
+
+
+/* ── Bibliography datagrid: normalize legacy bulk-action bars ─────── */
+.admin-content-wrap #mainContent .sub_section {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 12px;
+}
+.admin-content-wrap #mainContent .action_button {
+  justify-content: flex-start;
+  width: 100%;
+}
+.admin-content-wrap #mainContent form#search {
+  display: flex !important;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  gap: 9px;
+  margin: 0;
+  direction: rtl;
+}
+.admin-content-wrap #mainContent form#search #keywords {
+  flex: 1 1 auto;
+  width: auto !important;
+  min-width: 0;
+  max-width: none;
+}
+.admin-content-wrap #mainContent form#search select {
+  flex: 0 0 175px;
+  width: 175px !important;
+  min-width: 0;
+}
+.admin-content-wrap #mainContent form#search #doSearch {
+  flex: 0 0 auto;
+  width: auto !important;
+  min-width: 92px;
+  min-height: 36px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* The datagrid emits two presentational tables around #dataList. Its inline
+   gray background and generic table rules were making the action bars huge. */
+.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) {
+  display: block !important;
+  width: 100% !important;
+  margin: 10px 0;
+  padding: 9px 12px;
+  overflow: visible !important;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  border-spacing: 0;
+  background: var(--surface-2) !important;
+  box-sizing: border-box;
+}
+.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) > tbody {
+  display: block;
+  width: 100%;
+}
+.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) > tbody > tr {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) td {
+  display: flex;
+  flex: 0 1 auto;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  padding: 0;
+  border: 0;
+  background: transparent !important;
+}
+.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) td[align="right"] {
+  margin-inline-start: auto;
+}
+.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) input[type="button"],
+.admin-content-wrap #mainContent form#mainForm > table:not(#dataList) button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: auto !important;
+  min-width: 104px;
+  min-height: 34px;
+  margin: 0;
+  padding: 7px 12px;
+  white-space: nowrap;
+}
+.admin-content-wrap #mainContent #dataList {
+  display: table !important;
+  width: 100% !important;
+  overflow: visible !important;
+  table-layout: auto;
+}
+.admin-content-wrap #mainContent #dataList th {
+  white-space: nowrap;
+}
+.admin-content-wrap #mainContent #dataList th:first-child,
+.admin-content-wrap #mainContent #dataList td:first-child {
+  width: 58px;
+  min-width: 58px;
+  text-align: center;
+}
+@media (max-width: 760px) {
+  .admin-content-wrap #mainContent form#search {
+    flex-wrap: wrap;
+  }
+  .admin-content-wrap #mainContent form#search #keywords {
+    flex: 1 1 100%;
+  }
+  .admin-content-wrap #mainContent form#search select {
+    flex: 1 1 150px;
+    width: auto !important;
+  }
+  .admin-content-wrap #mainContent form#mainForm > table:not(#dataList) {
+    padding: 8px;
+  }
+  .admin-content-wrap #mainContent form#mainForm > table:not(#dataList) td {
+    flex: 1 1 100%;
+  }
+  .admin-content-wrap #mainContent form#mainForm > table:not(#dataList) input[type="button"] {
+    flex: 1 1 auto;
+  }
+}

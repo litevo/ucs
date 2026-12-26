@@ -11,6 +11,7 @@ body.atria-app { min-width: 320px; }
 .admin-nav #menuList { list-style:none; margin:0; padding:0; }
 .admin-nav #menuList > li { margin:3px 0; }
 .admin-nav .module-submenu { list-style:none; margin:4px 0 8px; padding:4px 0 4px 12px; border-left:1px solid var(--border, rgba(120,130,150,.22)); }
+.admin-nav .module-submenu[hidden] { display:none; }
 .admin-nav .module-submenu > li { margin:2px 0; }
 .admin-nav #menuList a.menu,
 .admin-nav .subMenuItem { display:flex; align-items:center; gap:10px; min-height:42px; padding:10px 12px; border-radius:10px; color:var(--muted, inherit); text-decoration:none; font-size:13px; transition:background .18s ease,color .18s ease; }

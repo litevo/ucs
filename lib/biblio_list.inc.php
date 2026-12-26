@@ -239,7 +239,7 @@ class biblio_list extends biblio_list_model
         if (!isset($_GET['page']) OR $_GET['page'] < 1){
             $_page = 1;
         } else{
-            $_page = (integer)$_GET['page'];
+            $_page = (int)$_GET['page'];
         }
         $this->current_page = $_page;
 

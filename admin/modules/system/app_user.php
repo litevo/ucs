@@ -53,10 +53,10 @@ if (!$changecurrent) {
 
 /* RECORD OPERATION */
 if (isset($_POST['saveData'])) {
-    $userName = trim(strip_tags($_POST['userName']));
-    $realName = trim(strip_tags($_POST['realName']));
-    $passwd1 = trim($_POST['passwd1']);
-    $passwd2 = trim($_POST['passwd2']);
+    $userName = trim(strip_tags((string)($_POST['userName'] ?? '')));
+    $realName = trim(strip_tags((string)($_POST['realName'] ?? '')));
+    $passwd1 = trim((string)($_POST['passwd1'] ?? ''));
+    $passwd2 = trim((string)($_POST['passwd2'] ?? ''));
     // check form validity
     if (empty($userName) OR empty($realName)) {
         utility::jsAlert(__('User Name or Real Name can\'t be empty'));
@@ -93,7 +93,7 @@ if (isset($_POST['saveData'])) {
             // remove input date
             unset($data['input_date']);
             // filter update record ID
-            $updateRecordID = (integer)$_POST['updateRecordID'];
+            $updateRecordID = (int)$_POST['updateRecordID'];
             // update the data
             $update = $sql_op->update('user', $data, 'user_id='.$updateRecordID);
             if ($update) {
@@ -126,11 +126,11 @@ if (isset($_POST['saveData'])) {
     $error_num = 0;
     if (!is_array($_POST['itemID'])) {
         // make an array
-        $_POST['itemID'] = array((integer)$_POST['itemID']);
+        $_POST['itemID'] = array((int)$_POST['itemID']);
     }
     // loop array
     foreach ($_POST['itemID'] as $itemID) {
-        $itemID = (integer)$itemID;
+        $itemID = (int)$itemID;
         // get user data
         $user_q = $dbs->query('SELECT username, realname FROM user WHERE user_id='.$itemID);
         $user_d = $user_q->fetch_row();
@@ -185,9 +185,9 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
     }
     /* RECORD FORM */
     // try query
-    $itemID = (integer)isset($_POST['itemID'])?$_POST['itemID']:0;
+    $itemID = (int)isset($_POST['itemID'])?$_POST['itemID']:0;
     if ($changecurrent) {
-        $itemID = (integer)$_SESSION['uid'];
+        $itemID = (int)$_SESSION['uid'];
     }
     $rec_q = $dbs->query('SELECT * FROM user WHERE user_id='.$itemID);
     $rec_d = $rec_q->fetch_assoc();

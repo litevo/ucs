@@ -43,16 +43,16 @@ if (!$can_read) {
 
 /* RECORD OPERATION */
 if (isset($_POST['saveData']) AND $can_read AND $can_write) {
-    $frequency = trim(strip_tags($_POST['frequencyName']));
+    $frequency = trim(strip_tags((string)($_POST['frequencyName'] ?? '')));
     // check form validity
     if (empty($frequency)) {
         utility::jsAlert(__('Required fields (*)  must be filled correctly!'));
         exit();
     } else {
         $data['frequency'] = $dbs->escape_string($frequency);
-        $data['language_prefix'] = $dbs->escape_string(strip_tags(trim($_POST['languagePrefix'])));
-        $data['time_increment'] = $dbs->escape_string(strip_tags(trim($_POST['timeIncrement'])));
-        $data['time_unit'] = $dbs->escape_string(strip_tags(trim($_POST['timeUnit'])));
+        $data['language_prefix'] = $dbs->escape_string(strip_tags(trim((string)($_POST['languagePrefix'] ?? ''))));
+        $data['time_increment'] = $dbs->escape_string(strip_tags(trim((string)($_POST['timeIncrement'] ?? ''))));
+        $data['time_unit'] = $dbs->escape_string(strip_tags(trim((string)($_POST['timeUnit'] ?? ''))));
         $data['input_date'] = date('Y-m-d');
         $data['last_update'] = date('Y-m-d');
 
@@ -63,7 +63,7 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
             // remove input date
             unset($data['input_date']);
             // filter update record ID
-            $updateRecordID = $dbs->escape_string(trim($_POST['updateRecordID']));
+            $updateRecordID = $dbs->escape_string(trim((string)($_POST['updateRecordID'] ?? '')));
             // update the data
             $update = $sql_op->update('mst_frequency', $data, 'frequency_id='.$updateRecordID);
             if ($update) {

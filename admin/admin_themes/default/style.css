@@ -219,3 +219,203 @@ select, textarea) {
   }
 }
 
+/* ── Administration form system: quiet, compact and consistent ─────────── */
+.admin-content-wrap {
+  --form-control-bg: var(--surface);
+  --form-control-border: color-mix(in srgb, var(--border) 88%, var(--text) 12%);
+  --form-control-hover: color-mix(in srgb, var(--border) 72%, var(--text) 28%);
+  --form-focus-ring: color-mix(in srgb, var(--primary) 15%, transparent);
+  --form-radius: 7px;
+  --form-height: 36px;
+}
+.admin-content-wrap :where(form) {
+  color: var(--text);
+  font-size: 12px;
+}
+.admin-content-wrap :where(fieldset) {
+  min-width: 0;
+  margin: 0 0 16px;
+  padding: 14px 16px 16px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+}
+.admin-content-wrap :where(legend) {
+  padding: 0 7px;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 650;
+}
+.admin-content-wrap :where(label) {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 550;
+}
+.admin-content-wrap :where(input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="hidden"]):not([type="image"]),
+select, textarea) {
+  box-sizing: border-box;
+  min-height: var(--form-height);
+  padding: 8px 10px;
+  border: 1px solid var(--form-control-border);
+  border-radius: var(--form-radius);
+  background: var(--form-control-bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+  box-shadow: none;
+  transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+.admin-content-wrap :where(input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="hidden"]):not([type="image"])) {
+  max-width: 100%;
+}
+.admin-content-wrap :where(select) {
+  min-width: 120px;
+  padding-inline-end: 28px;
+  cursor: pointer;
+}
+.admin-content-wrap :where(textarea) {
+  min-height: 88px;
+  width: min(100%, 720px);
+  resize: vertical;
+}
+.admin-content-wrap :where(input::placeholder, textarea::placeholder) {
+  color: color-mix(in srgb, var(--muted) 72%, transparent);
+  opacity: 1;
+}
+.admin-content-wrap :where(input:hover, select:hover, textarea:hover) {
+  border-color: var(--form-control-hover);
+}
+.admin-content-wrap :where(input:focus, select:focus, textarea:focus) {
+  border-color: var(--primary);
+  outline: 0;
+  box-shadow: 0 0 0 3px var(--form-focus-ring);
+}
+.admin-content-wrap :where(input:disabled, select:disabled, textarea:disabled) {
+  opacity: .58;
+  background: var(--surface-2);
+  cursor: not-allowed;
+}
+.admin-content-wrap :where(input[type="checkbox"], input[type="radio"]) {
+  width: 15px;
+  height: 15px;
+  min-width: 15px;
+  min-height: 15px;
+  margin: 0 6px 0 0;
+  padding: 0;
+  accent-color: var(--primary);
+  vertical-align: -2px;
+  cursor: pointer;
+}
+.admin-content-wrap :where(input[type="file"]) {
+  min-height: auto;
+  padding: 6px;
+  font-size: 11px;
+}
+.admin-content-wrap :where(input[type="color"]) {
+  width: 42px;
+  min-height: 34px;
+  padding: 3px;
+}
+.admin-content-wrap :where(input[type="range"]) {
+  min-height: auto;
+  padding: 0;
+  accent-color: var(--primary);
+}
+.admin-content-wrap :where(input[type="submit"], input[type="button"], input[type="reset"], button, .button, .btn) {
+  min-height: 33px;
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.25;
+  box-shadow: none;
+  cursor: pointer;
+  transition: color .15s ease, background-color .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+.admin-content-wrap :where(button:hover, input[type="button"]:hover, input[type="reset"]:hover, .button:hover, .btn:hover) {
+  border-color: var(--form-control-hover);
+  background: var(--surface-2);
+  color: var(--text);
+}
+.admin-content-wrap :where(input[type="submit"], button[type="submit"], .button.primary, .btn-primary) {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #fff;
+}
+.admin-content-wrap :where(input[type="submit"]:hover, button[type="submit"]:hover, .button.primary:hover, .btn-primary:hover) {
+  border-color: var(--primary-strong);
+  background: var(--primary-strong);
+  color: #fff;
+}
+.admin-content-wrap :where(button:focus-visible, input[type="submit"]:focus-visible, input[type="button"]:focus-visible, .button:focus-visible, .btn:focus-visible) {
+  outline: 0;
+  box-shadow: 0 0 0 3px var(--form-focus-ring);
+}
+.admin-content-wrap :where(button:disabled, input[type="submit"]:disabled, input[type="button"]:disabled) {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+/* Reduce the visual weight of legacy form tables without changing their layout. */
+.admin-content-wrap :where(form table) {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 12px;
+}
+.admin-content-wrap :where(form table th, form table td) {
+  padding: 7px 9px;
+  background: transparent;
+  border-color: var(--border);
+}
+.admin-content-wrap :where(form table th) {
+  color: var(--muted);
+  font-weight: 600;
+}
+.admin-content-wrap :where(form table tr:nth-child(even) td) {
+  background: transparent;
+}
+.admin-content-wrap :where(form table input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="hidden"]),
+form table select, form table textarea) {
+  width: min(100%, 520px);
+}
+.admin-content-wrap :where(form table input[type="checkbox"], form table input[type="radio"]) {
+  width: 15px;
+  min-width: 15px;
+}
+.admin-content-wrap :where(form > p, form > div) {
+  margin-block: 8px;
+}
+.admin-content-wrap :where(form .submit, form .form-actions, form .button-group) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-top: 14px;
+}
+.admin-content-wrap :where(.required, .mandatory) {
+  color: #c44b55;
+}
+.admin-content-wrap :where(.hint, .help, .description, .small) {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.55;
+}
+@media (max-width: 760px) {
+  .admin-content-wrap { --form-height: 38px; }
+  .admin-content-wrap :where(fieldset) { padding: 11px 10px 13px; }
+  .admin-content-wrap :where(form table input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="hidden"]),
+  form table select, form table textarea) {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .admin-content-wrap :where(input, select, textarea, button) { transition: none; }
+}
+

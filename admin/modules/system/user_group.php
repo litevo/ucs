@@ -43,7 +43,7 @@ require SIMBIO_BASE_DIR.'simbio_DB/simbio_dbop.inc.php';
 
 /* RECORD OPERATION */
 if (isset($_POST['saveData'])) {
-    $groupName = trim(strip_tags($_POST['groupName']));
+    $groupName = trim(strip_tags((string)($_POST['groupName'] ?? '')));
     // check form validity
     if (empty($groupName)) {
         utility::jsAlert(__('Group name can\'t be empty')); //mfc
@@ -59,7 +59,7 @@ if (isset($_POST['saveData'])) {
             // remove input date
             unset($data['input_date']);
             // filter update record ID
-            $updateRecordID = (integer)$_POST['updateRecordID'];
+            $updateRecordID = (int)$_POST['updateRecordID'];
             // update the data
             $update = $sql_op->update('user_group', $data, 'group_id='.$updateRecordID);
             if ($update) {
@@ -123,11 +123,11 @@ if (isset($_POST['saveData'])) {
     $error_num = 0;
     if (!is_array($_POST['itemID'])) {
         // make an array
-        $_POST['itemID'] = array((integer)$_POST['itemID']);
+        $_POST['itemID'] = array((int)$_POST['itemID']);
     }
     // loop array
     foreach ($_POST['itemID'] as $itemID) {
-        $itemID = (integer)$itemID;
+        $itemID = (int)$itemID;
         // get group data
         $group_q = $dbs->query('SELECT group_name FROM user_group WHERE group_id='.$itemID);
         $group_d = $group_q->fetch_row();
@@ -178,7 +178,7 @@ if (isset($_POST['saveData'])) {
 /* main content */
 if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'detail')) {
     /* RECORD FORM */
-    $itemID = (integer)isset($_POST['itemID'])?$_POST['itemID']:0;
+    $itemID = (int)isset($_POST['itemID'])?$_POST['itemID']:0;
     $rec_q = $dbs->query('SELECT * FROM user_group WHERE group_id='.$itemID);
     $rec_d = $rec_q->fetch_assoc();
 

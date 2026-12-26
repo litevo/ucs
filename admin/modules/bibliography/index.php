@@ -48,23 +48,23 @@ if (!$can_read) {
 
 /* RECORD OPERATION */
 if (isset($_POST['saveData']) AND $can_read AND $can_write) {
-    $title = trim(strip_tags($_POST['title']));
+    $title = trim(strip_tags((string)($_POST['title'] ?? '')));
     // check form validity
     if (empty($title)) {
         utility::jsAlert(__('Title can not be empty'));
         exit();
     } else {
         $data['title'] = $dbs->escape_string($title);
-        $data['edition'] = trim($dbs->escape_string(strip_tags($_POST['edition'])));
+        $data['edition'] = trim($dbs->escape_string(strip_tags((string)($_POST['edition'] ?? ''))));
         $data['gmd_id'] = $_POST['gmdID'];
-        $data['isbn_issn'] = trim($dbs->escape_string(strip_tags($_POST['isbn_issn'])));
-        $data['classification'] = trim($dbs->escape_string(strip_tags($_POST['class'])));
+        $data['isbn_issn'] = trim($dbs->escape_string(strip_tags((string)($_POST['isbn_issn'] ?? ''))));
+        $data['classification'] = trim($dbs->escape_string(strip_tags((string)($_POST['class'] ?? ''))));
         // check publisher
         if ($_POST['publisherID'] != '0') {
             $data['publisher_id'] = intval($_POST['publisherID']);
         } else {
             if (!empty($_POST['publ_search_str'])) {
-                $new_publisher = trim(strip_tags($_POST['publ_search_str']));
+                $new_publisher = trim(strip_tags((string)($_POST['publ_search_str'] ?? '')));
                 $new_id = utility::getID($dbs, 'mst_publisher', 'publisher_id', 'publisher_name', $new_publisher);
                 if ($new_id) {
                     $data['publisher_id'] = $new_id;
@@ -75,17 +75,17 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
                 $data['publisher_id'] = 'literal{NULL}';
             }
         }
-        $data['publish_year'] = trim($dbs->escape_string(strip_tags($_POST['year'])));
-        $data['collation'] = trim($dbs->escape_string(strip_tags($_POST['collation'])));
-        $data['series_title'] = trim($dbs->escape_string(strip_tags($_POST['seriesTitle'])));
-        $data['call_number'] = trim($dbs->escape_string(strip_tags($_POST['callNumber'])));
-        $data['language_id'] = trim($dbs->escape_string(strip_tags($_POST['languageID'])));
+        $data['publish_year'] = trim($dbs->escape_string(strip_tags((string)($_POST['year'] ?? ''))));
+        $data['collation'] = trim($dbs->escape_string(strip_tags((string)($_POST['collation'] ?? ''))));
+        $data['series_title'] = trim($dbs->escape_string(strip_tags((string)($_POST['seriesTitle'] ?? ''))));
+        $data['call_number'] = trim($dbs->escape_string(strip_tags((string)($_POST['callNumber'] ?? ''))));
+        $data['language_id'] = trim($dbs->escape_string(strip_tags((string)($_POST['languageID'] ?? ''))));
         // check place
         if ($_POST['placeID'] != '0') {
             $data['publish_place_id'] = intval($_POST['placeID']);
         } else {
             if (!empty($_POST['plc_search_str'])) {
-                $new_place = trim(strip_tags($_POST['plc_search_str']));
+                $new_place = trim(strip_tags((string)($_POST['plc_search_str'] ?? '')));
                 $new_id = utility::getID($dbs, 'mst_place', 'place_id', 'place_name', $new_place);
                 if ($new_id) {
                     $data['publish_place_id'] = $new_id;
@@ -96,10 +96,10 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
                 $data['publish_place_id'] = 'literal{NULL}';
             }
         }
-        $data['notes'] = trim($dbs->escape_string(strip_tags($_POST['notes'])));
+        $data['notes'] = trim($dbs->escape_string(strip_tags((string)($_POST['notes'] ?? ''))));
         $data['opac_hide'] = ($_POST['opacHide'] == '0')?'literal{0}':'1';
-        $data['frequency_id'] = ($_POST['frequencyID'] == '0')?'literal{0}':(integer)$_POST['frequencyID'];
-        $data['spec_detail_info'] = trim($dbs->escape_string(strip_tags($_POST['specDetailInfo'])));
+        $data['frequency_id'] = ($_POST['frequencyID'] == '0')?'literal{0}':(int)$_POST['frequencyID'];
+        $data['spec_detail_info'] = trim($dbs->escape_string(strip_tags((string)($_POST['specDetailInfo'] ?? ''))));
         $data['input_date'] = date('Y-m-d H:i:s');
         $data['last_update'] = date('Y-m-d H:i:s');
         // image uploading
@@ -130,7 +130,7 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
             // remove input date
             unset($data['input_date']);
             // filter update record ID
-            $updateRecordID = (integer)$_POST['updateRecordID'];
+            $updateRecordID = (int)$_POST['updateRecordID'];
             // update the data
             $update = $sql_op->update('biblio', $data, 'biblio_id='.$updateRecordID);
             // send an alert
@@ -140,7 +140,7 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
                 utility::writeLogs($dbs, 'staff', $_SESSION['uid'], 'bibliography', $_SESSION['realname'].' update bibliographic data ('.$data['title'].') with biblio_id ('.$_POST['itemID'].')');
                 // close window OR redirect main page
                 if ($in_pop_up) {
-                    $itemCollID = (integer)$_POST['itemCollID'];
+                    $itemCollID = (int)$_POST['itemCollID'];
                     echo '<script type="text/javascript">top.$(\'#mainContent\').simbioAJAX(parent.parent.getLatestAJAXurl(), \'post\', \''.( $itemCollID?'itemID='.$itemCollID.'&detail=true':'' ).'\');</script>';
                     echo '<script type="text/javascript">top.closeHTMLpop();</script>';
                 } else {
@@ -163,11 +163,11 @@ if (isset($_POST['saveData']) AND $can_read AND $can_write) {
     $still_have_item = array();
     if (!is_array($_POST['itemID'])) {
         // make an array
-        $_POST['itemID'] = array((integer)$_POST['itemID']);
+        $_POST['itemID'] = array((int)$_POST['itemID']);
     }
     // loop array
     foreach ($_POST['itemID'] as $itemID) {
-        $itemID = (integer)$itemID;
+        $itemID = (int)$itemID;
         if (!$sql_op->delete('biblio', "biblio_id=$itemID")) {
             $error_num++;
         } else {
@@ -222,7 +222,7 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
     }
     /* RECORD FORM */
     // try query
-    $itemID = (integer)isset($_POST['itemID'])?$_POST['itemID']:0;
+    $itemID = (int)isset($_POST['itemID'])?$_POST['itemID']:0;
     $rec_q = $dbs->query('SELECT b.*, p.publisher_name, pl.place_name FROM biblio AS b
         LEFT JOIN mst_publisher AS p ON b.publisher_id=p.publisher_id
         LEFT JOIN mst_place AS pl ON b.publish_place_id=pl.place_id
@@ -418,7 +418,7 @@ if (isset($_POST['detail']) OR (isset($_GET['action']) AND $_GET['action'] == 'd
 
     // is there any search
     if (isset($_GET['keywords']) AND $_GET['keywords']) {
-        $keywords = $dbs->escape_string(trim($_GET['keywords']));
+        $keywords = $dbs->escape_string(trim((string)($_GET['keywords'] ?? '')));
         $searchable_fields = array('title', 'author', 'subject', 'isbn', 'publisher', 'notes');
         if ($_GET['field'] != '0' AND in_array($_GET['field'], $searchable_fields)) {
             $field = $_GET['field'];

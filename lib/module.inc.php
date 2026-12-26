@@ -79,13 +79,14 @@ class module extends simbio
             foreach ($this->module_list as $_module) {
                 $_formated_module_name = ucwords(str_replace('_', ' ', $_module['name']));
                 $_mod_dir = $_module['path'];
+                $_module_key = trim(str_replace('\\\\', '/', $_mod_dir), '/');
                 // Module names stored in the database do not always match
                 // the gettext keys used by the submenu labels.
                 global $sysconf;
                 $_module_label = __($_formated_module_name);
-                if ($_mod_dir === 'bibliography') {
+                if ($_module_key === 'bibliography') {
                     $_module_label = __('Bibliographic');
-                } elseif ($_mod_dir === 'master_file') {
+                } elseif ($_module_key === 'master_file') {
                     if (isset($sysconf['default_lang']) && $sysconf['default_lang'] === 'fa_IR') {
                         $_module_label = 'اطلاعات پایه';
                     } elseif (isset($sysconf['default_lang']) && $sysconf['default_lang'] === 'ar_AR') {

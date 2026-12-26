@@ -196,7 +196,7 @@
                         return { url: item.url, elmt: target };
                     }));
                     if (options.pushState !== false) {
-                        window.history.pushState({ ucsAdmin: true, url: requestUrl }, '', window.location.pathname + window.location.search);
+                        window.history.pushState({ ucsAdmin: true, url: requestUrl }, '', requestUrl);
                     }
                 }
                 return target;

@@ -102,7 +102,7 @@ $datagrid->modifyColumnContent(4, 'callback{showStatus}');
 
 // is there any search
 if (isset($_GET['keywords']) AND $_GET['keywords']) {
-    $keyword = $dbs->escape_string(trim($_GET['keywords']));
+    $keyword = $dbs->escape_string(trim((string)($_GET['keywords'] ?? '')));
     $words = explode(' ', $keyword);
     if (count($words) > 1) {
         $concat_sql = ' (';

@@ -75,11 +75,9 @@ class module extends simbio
                     $_is_current = isset($_GET['mod']) && $_GET['mod'] == $_module['path'];
                     $_menu .= '<li class="module-menu-item">'
                         .'<a class="menu '.$_module['name'].($_is_current ? ' menuCurrent' : '').'" title="'.htmlspecialchars($_module['desc'], ENT_QUOTES, 'UTF-8').'" href="index.php?mod='.rawurlencode($_mod_dir).'"><span>'.__($_formated_module_name).'</span></a>';
-                    if ($_is_current) {
-                        $_submenu = $this->generateSubMenu($_mod_dir);
-                        if ($_submenu !== '') {
-                            $_menu .= '<ul class="module-submenu">'.$_submenu.'</ul>';
-                        }
+                    $_submenu = $this->generateSubMenu($_mod_dir);
+                    if ($_submenu !== '') {
+                        $_menu .= '<ul class="module-submenu"'.($_is_current ? '' : ' hidden').'>'.$_submenu.'</ul>';
                     }
                     $_menu .= '</li>';
                 }

@@ -9,7 +9,9 @@ body.atria-app { min-width: 320px; }
 .admin-brand-mark small { display:block; opacity:.65; font-size:11px; margin-top:3px; }
 .admin-nav { padding: 8px 14px 22px; }
 .admin-nav #menuList { list-style:none; margin:0; padding:0; }
-.admin-nav #menuList li { margin:3px 0; }
+.admin-nav #menuList > li { margin:3px 0; }
+.admin-nav .module-submenu { list-style:none; margin:4px 0 8px; padding:4px 0 4px 12px; border-left:1px solid var(--border, rgba(120,130,150,.22)); }
+.admin-nav .module-submenu > li { margin:2px 0; }
 .admin-nav #menuList a.menu,
 .admin-nav .subMenuItem { display:flex; align-items:center; gap:10px; min-height:42px; padding:10px 12px; border-radius:10px; color:var(--muted, inherit); text-decoration:none; font-size:13px; transition:background .18s ease,color .18s ease; }
 .admin-nav #menuList a.menu:hover,
@@ -18,8 +20,8 @@ body.atria-app { min-width: 320px; }
 .admin-nav .subMenuItem.curModuleLink { background:var(--surface-2, rgba(120,130,150,.12)); color:var(--text, inherit); }
 .admin-nav #menuList a.menu span,
 .admin-nav .subMenuItem span { overflow:hidden; text-overflow:ellipsis; }
-.admin-nav .subMenuHeader { padding:18px 12px 6px; color:var(--muted, #888); font-size:10px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
-.admin-nav .subMenuItem { min-height:36px; margin:2px 0; font-size:12px; }
+.admin-nav .subMenuHeader { padding:10px 12px 5px; color:var(--muted, #888); font-size:10px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+.admin-nav .module-submenu .subMenuItem { min-height:34px; margin:0; padding:8px 10px; font-size:12px; }
 .admin-sidebar-footer { margin-top:auto; padding:16px 20px; border-top:1px solid var(--border, rgba(120,130,150,.18)); font-size:11px; opacity:.7; }
 .admin-topbar-title { min-width:0; font-weight:650; }
 .admin-topbar-title small { display:block; margin-top:3px; font-size:11px; font-weight:400; opacity:.65; }

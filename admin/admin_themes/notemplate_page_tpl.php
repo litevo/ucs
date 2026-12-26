@@ -4,17 +4,14 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, post-check=0, pre-check=0" /><meta http-equiv="Expires" content="Sat, 26 Jul 1997 05:00:00 GMT" />
 <link rel="stylesheet" type="text/css" href="<?php echo UCS_WEB_ROOT_DIR.'admin/admin_themes/default/style.css'; ?>" />
 <?php if (isset($css)) { echo $css; } ?>
-<style type="text/css">
-body { background: #FFFFFF; }
-</style>
 <script type="text/javascript" src="<?php echo JS_WEB_ROOT_DIR; ?>prototype.js"></script>
 <script type="text/javascript" src="<?php echo JS_WEB_ROOT_DIR; ?>updater.js"></script>
 <script type="text/javascript" src="<?php echo JS_WEB_ROOT_DIR; ?>form.js"></script>
 <script type="text/javascript" src="<?php echo JS_WEB_ROOT_DIR; ?>gui.js"></script>
 <?php if (isset($js)) { echo $js; } ?>
 </head>
-<body>
-<div id="pageContent">
+<body class="atria-app">
+<div id="pageContent" class="admin-content-wrap">
 <?php echo $content; ?>
 </div>
 <?php if (isset($_GET['block'])) { ?>

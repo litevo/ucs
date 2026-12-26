@@ -18,7 +18,6 @@
  * $('.datagrid').simbioTable({ mouseoverCol: '#bcd4ec', highlightCol: 'yellow' });
  */
 jQuery.fn.simbioTable = function(params) {
-    // set some options
     var options = {
         mouseoverCol: '#6dff77',
         highlightCol: 'yellow'
@@ -26,63 +25,33 @@ jQuery.fn.simbioTable = function(params) {
     jQuery.extend(options, params);
 
     var tableRows = $(this).children('thead,tbody,tfoot').children('tr');
-    // try straight search to TR
-    if (tableRows.length < 1) { tableRows = $(this).children('tr'); }
-    // add non-standar 'row' attribute to indicate row position
-    tableRows.each(function(i) {
-            $(this).attr('row', i);
-        });
+    if (tableRows.length < 1) tableRows = $(this).children('tr');
 
-    // event register
+    tableRows.each(function(i) {
+        $(this).attr('row', i);
+    });
+
     tableRows.mouseover(function() {
-        // on mouse over change background color
         if (!this.highlighted) {
             this.originColor = $(this).css('background-color');
             $(this).css('background-color', options.mouseoverCol);
         }
     }).mouseout(function() {
-        // on mouse over revert background color to original
         if (!this.highlighted) {
             $(this).css('background-color', this.originColor);
         }
-    }).click(function(evt) {
+    }).off('click.ucsSelection').on('click.ucsSelection', function(evt) {
+        // Row clicks are reserved for opening the record. Only the checkbox
+        // itself changes bulk-selection state.
+        if (!$(evt.target).is('input:checkbox[name="itemID[]"]')) return;
         var currRow = $(this);
-        if (!this.originColor) {
-            this.originColor = currRow.css('background-color');
-        }
-        // on click highlight row with new background color
-        if (this.highlighted) {
-            this.highlighted = false;
-            currRow.removeClass('highlighted last-highlighted').css({'background-color': this.originColor}).find('td');
-            // uncheck the checkbox on row if exists
-            currRow.find('input:checkbox[name=itemID\[\]]').removeAttr('checked');
+        var selected = $(evt.target).prop('checked');
+        this.highlighted = selected;
+        currRow.toggleClass('highlighted', selected).toggleClass('last-highlighted', selected);
+        if (selected) {
+            currRow.css('background-color', options.highlightCol);
         } else {
-            // set highlighted flag
-            this.highlighted = true;
-            // check the checkbox on row if exists
-            currRow.find('input:checkbox[name=itemID\[\]]').attr('checked', 'checked');
-            currRow.find('input:text,textarea,select').first().focus();
-
-            // get parent table of row
-            var parentTable = $( currRow.parents('table')[0] );
-
-            // get last highlighted row index
-            var lastRow = parseInt(parentTable.find('.last-highlighted').attr('row'));
-            // get current row index
-            var currentRow = parseInt(currRow.attr('row'));
-
-            if (evt.shiftKey) {
-                var start = Math.min(currentRow, lastRow);
-                var end = Math.max(currentRow, lastRow);
-                for (var r = start+1; r <= end-1; r++) {
-                    parentTable.find('tr[row=' + r + ']').trigger('click');
-                }
-            }
-
-            // remove all last-highlighted row class
-            parentTable.find('.last-highlighted').removeClass('last-highlighted');
-            // highlight current clicked row
-            currRow.addClass('highlighted last-highlighted').css({'background-color': options.highlightCol}).find('td');
+            currRow.css('background-color', this.originColor || '');
         }
     });
 
@@ -217,22 +186,45 @@ jQuery.fn.registerAdminEvents = function(params) {
     container.find('table.datagrid,#dataList').each(function() {
         var datagrid = $(this);
         datagrid.simbioTable();
-        // register uncheck click event
-        $('.uncheck-all').click(function() {
-            jQuery.unCheckAll('.datagrid,#dataList');
-        });
-        // register check click event
-        $('.check-all').click(function() {
-            jQuery.checkAll('.datagrid,#dataList');
-        });
-        // set all row to show detail when double clicked
-        datagrid.children('thead,tbody,tfoot').children('tr').each( function() {
+
+        // A single click on a data row opens its record. Interactive controls
+        // (especially the bulk-selection checkbox) keep their own behaviour.
+        datagrid.children('tbody').children('tr').each(function() {
             var tRow = $(this);
-            var rowLink = tRow.css({'cursor' : 'pointer'}).find('.editLink');
-            if (rowLink[0] != undefined) {
-                tRow.dblclick(function() {$(rowLink[0]).trigger('click')});
+            var rowLink = tRow.find('a.editLink').first();
+            if (rowLink.length) {
+                tRow.css('cursor', 'pointer')
+                    .off('click.ucsEditRow')
+                    .on('click.ucsEditRow', function(evt) {
+                        if ($(evt.target).closest('a,button,input,select,textarea,label').length) return;
+                        rowLink.trigger('click');
+                    });
             }
         });
+
+        // Keep bulk actions scoped to this datagrid instead of simulating
+        // row clicks (which used to toggle unpredictably).
+        var gridForm = container.find('form#datagrid');
+        var rowChecks = gridForm.find('table#dataList input:checkbox[name="itemID[]"]');
+        container.find('.check-all').off('click.ucsBulk').on('click.ucsBulk', function(evt) {
+            evt.preventDefault();
+            rowChecks.prop('checked', true).each(function() {
+                $(this).closest('tr').addClass('highlighted').each(function() {
+                    this.highlighted = true;
+                    this.originColor = this.originColor || $(this).css('background-color');
+                    $(this).css('background-color', 'yellow');
+                });
+            });
+        });
+        container.find('.uncheck-all').off('click.ucsBulk').on('click.ucsBulk', function(evt) {
+            evt.preventDefault();
+            rowChecks.prop('checked', false).each(function() {
+                var row = $(this).closest('tr');
+                this.closest('tr').highlighted = false;
+                row.removeClass('highlighted last-highlighted').css('background-color', '');
+            });
+        });
+
         // unregister event for table-header
         $('.table-header', datagrid).parent().unbind();
     });

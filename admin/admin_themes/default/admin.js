@@ -186,6 +186,7 @@
             executeStylesheets(target);
             return executeScripts(target).then(function () {
                 showLoading(target, false);
+                if (method === 'GET') syncModuleNavigation(requestUrl);
                 registerLegacyEvents(target);
                 if (options.history !== false && method === 'GET') {
                     var state = { url: requestUrl, container: options.container || containerSelector };
@@ -210,6 +211,23 @@
         });
     }
 
+    function syncModuleNavigation(url) {
+        var parsed = new URL(url, window.location.href);
+        var modulePath = parsed.searchParams.get('mod');
+        if (!modulePath) return;
+        var menu = document.querySelector('#mainMenu #menuList');
+        if (!menu) return;
+        Array.prototype.forEach.call(menu.querySelectorAll(':scope > li.module-menu-item'), function (item) {
+            var moduleLink = item.querySelector(':scope > a.menu');
+            var submenu = item.querySelector(':scope > .module-submenu');
+            var itemUrl;
+            try { itemUrl = new URL(moduleLink.href, window.location.href); } catch (ignore) { return; }
+            var isCurrent = itemUrl.searchParams.get('mod') === modulePath;
+            moduleLink.classList.toggle('menuCurrent', isCurrent);
+            if (submenu) submenu.hidden = !isCurrent;
+        });
+    }
+
     function loadInitialModule() {
         var target = document.querySelector('#mainContent[data-initial-url]');
         if (target && target.dataset.initialUrl) {
@@ -218,8 +236,9 @@
     }
 
     document.addEventListener('click', function (event) {
-        var link = event.target.closest('a.subMenuItem, #mainContent a:not(.notAJAX)');
+        var link = event.target.closest('#mainMenu a.menu, a.subMenuItem, #mainContent a:not(.notAJAX)');
         if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        if (link.closest('#mainMenu') && !link.closest('li.module-menu-item')) return;
         var href = link.getAttribute('href');
         if (!href || href.charAt(0) === '#' || /^javascript:/i.test(href) || link.target || link.hasAttribute('download')) return;
         var parsed = new URL(href, window.location.href);

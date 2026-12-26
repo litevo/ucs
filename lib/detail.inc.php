@@ -310,7 +310,7 @@ class detail extends content_list
         $_xml_output .= '<place><placeTerm type="text">'.$this->record_detail['publish_place'].'</placeTerm></place>'."\n"
           .'<publisher>'.$this->record_detail['publisher_name'].'</publisher>'."\n"
           .'<dateIssued>'.$this->record_detail['publish_year'].'</dateIssued>'."\n";
-        if ((integer)$this->record_detail['frequency_id'] > 0) {
+        if ((int)$this->record_detail['frequency_id'] > 0) {
             $_xml_output .= '<issuance>continuing</issuance>'."\n";
             $_xml_output .= '<frequency>'.$this->record_detail['frequency'].'</frequency>'."\n";
         } else {

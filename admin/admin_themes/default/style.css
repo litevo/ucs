@@ -11,14 +11,14 @@ body.atria-app { min-width: 320px; }
 .admin-nav #menuList { list-style:none; margin:0; padding:0; }
 .admin-nav #menuList li { margin:3px 0; }
 .admin-nav #menuList a.menu,
-.admin-nav .subMenuItem { display:flex; align-items:center; gap:10px; min-height:42px; padding:10px 12px; border-radius:10px; color:var(--text-secondary, inherit); text-decoration:none; font-size:13px; transition:background .18s ease,color .18s ease; }
+.admin-nav .subMenuItem { display:flex; align-items:center; gap:10px; min-height:42px; padding:10px 12px; border-radius:10px; color:var(--muted, inherit); text-decoration:none; font-size:13px; transition:background .18s ease,color .18s ease; }
 .admin-nav #menuList a.menu:hover,
 .admin-nav #menuList a.menu.menuCurrent,
 .admin-nav .subMenuItem:hover,
-.admin-nav .subMenuItem.curModuleLink { background:var(--surface-hover, rgba(120,130,150,.12)); color:var(--text-primary, inherit); }
+.admin-nav .subMenuItem.curModuleLink { background:var(--surface-2, rgba(120,130,150,.12)); color:var(--text, inherit); }
 .admin-nav #menuList a.menu span,
 .admin-nav .subMenuItem span { overflow:hidden; text-overflow:ellipsis; }
-.admin-nav .subMenuHeader { padding:18px 12px 6px; color:var(--text-muted, #888); font-size:10px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+.admin-nav .subMenuHeader { padding:18px 12px 6px; color:var(--muted, #888); font-size:10px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
 .admin-nav .subMenuItem { min-height:36px; margin:2px 0; font-size:12px; }
 .admin-sidebar-footer { margin-top:auto; padding:16px 20px; border-top:1px solid var(--border, rgba(120,130,150,.18)); font-size:11px; opacity:.7; }
 .admin-topbar-title { min-width:0; font-weight:650; }

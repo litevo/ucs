@@ -70,8 +70,8 @@ if (isset($_GET['removesess'])) {
 }
 
 if (isset($_POST['remove'])) {
-    $id = (integer)$_POST['remove'];
-    $bid = (integer)$_POST['bid'];
+    $id = (int)$_POST['remove'];
+    $bid = (int)$_POST['bid'];
     $sql_op = new simbio_dbop($dbs);
     $sql_op->delete('biblio_topic', 'topic_id='.$id.' AND biblio_id='.$bid);
     echo '<script type="text/javascript">';
